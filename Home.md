@@ -7,4 +7,4 @@
 
 ### Deutsche Seiten
 [Installation](https://github.com/HackerHarry/mffbashbot/wiki/DE:Installation)<br>
-more to come...
+[Manual](https://github.com/HackerHarry/mffbashbot/wiki/DE:Installation)
