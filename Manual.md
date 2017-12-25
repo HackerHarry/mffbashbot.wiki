@@ -31,30 +31,34 @@ The bot needs to be started in the bot's program folder using this syntax:<br>
 Password, server-no. & language have to be set in config.ini within your
 farm folder.
 
-A start procedure might look like this:<br>
-`harry@testbox:~$ cd ~/mffbashbot`<br>
-`harry@testbox:~/mffbashbot$ ./mffbashbot.sh farm0815`<br>
-
-Or like this:<br>
-`harry@testbox:~$ cd`<br>
-`harry@testbox:~$ ./startallbots.sh`<br>
-
+A start procedure might look like this:
+```
+harry@testbox:~$ cd ~/mffbashbot
+harry@testbox:~/mffbashbot$ ./mffbashbot.sh farm0815
+```
+Or like this:
+```
+harry@testbox:~$ cd
+harry@testbox:~$ ./startallbots.sh
+```
 The bot can handle multiple farms. The 'screen' program can help you operate
 multiple farms on one screen. Find info on what 'screen' is and how to use it
 on the internet.
-My ~/.screenrc looks like this:<br>
-`hardstatus alwayslastline`<br>
-`hardstatus string "%{.bW}%-w%{.rW}%n %t%{-}%+w %=%{..G} %H %{..Y}"`<br>
-
+My ~/.screenrc looks like this:
+```
+hardstatus alwayslastline
+hardstatus string "%{.bW}%-w%{.rW}%n %t%{-}%+w %=%{..G} %H %{..Y}"
+```
 Starting multiple farms may look like so:<br>
 `harry@testbox:~$ screen -t FarmName1`<br>
 
-then, in the screen shell...<br>
-`harry@testbox:~$ cd ~/mffbashbot`<br>
-`harry@testbox:~/mffbashbot$ screen -t FarmName2 ./mffbashbot.sh FarmName2`<br>
-`harry@testbox:~/mffbashbot$ screen -t FarmName3 ./mffbashbot.sh FarmName3`<br>
-`harry@testbox:~/mffbashbot$ ./mffbashbot.sh FarmName1`<br>
-
+then, in the screen shell...
+```
+harry@testbox:~$ cd ~/mffbashbot
+harry@testbox:~/mffbashbot$ screen -t FarmName2 ./mffbashbot.sh FarmName2
+harry@testbox:~/mffbashbot$ screen -t FarmName3 ./mffbashbot.sh FarmName3
+harry@testbox:~/mffbashbot$ ./mffbashbot.sh FarmName1
+```
 Switch between farms using CTRL-A, then the space bar.
 
 ## The bot's control elements (GUI in browser)
