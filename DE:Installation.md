@@ -2,7 +2,7 @@ A) Debian-basierte Distributionen<br>
 B) Windows (mit Cygwin)<br>
 C) Bash auf Windows 10<br>
 
-A)<br>
+### A)
 Grundsätzliches Linux-Wissen wird an dieser Stelle vorausgesetzt.
 Solltest Du über dieses Wissen nicht verfügen, ist es empfehlenswert, sich
 dieses anzueignen oder im Zweifel von einer Installation des Bots abzusehen.
@@ -41,7 +41,7 @@ harry@testbox:~$ cd ~/mffbashbot
 harry@testbox:~/mffbashbot$ cp -a dummy/ inge05
 ```
 ***
-B)<br>
+### B)
 Getestet unter Windows 7 SP1 x64
 
 Lade das Setup-Programm herunter<br>
@@ -63,7 +63,7 @@ Hinweise zum Starten des Bots stehen in der MANUAL_DE Datei.
 
 Wer mehrere Farmen betreiben will, findet in der MANUAL_DE Datei wertvolle Infos.
 ***
-C)<br>
+### C)
 Getestet unter Windows 10 x64 Version 1703 Build 15063.0
 
 Die Installation der Bash wird hier nicht erklärt.
