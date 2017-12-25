@@ -11,10 +11,12 @@ how to edit files.
 Packages like sudo, sed, wget, (p)grep etc. should be already on your box.
 And as the product name suggests, you'll also need the Bash ;)
 
-Start a terminal and enter<br>
-`wget https://raw.githubusercontent.com/HackerHarry/mffbashbot/master/install.sh`<br>
-`chmod +x install.sh`<br>
-`./install.sh`<br>
+Start a terminal and enter
+```
+wget https://raw.githubusercontent.com/HackerHarry/mffbashbot/master/install.sh
+chmod +x install.sh
+./install.sh
+```
 This script does most of the work for you.
 A wizard will guide you through the initial bot setup.
 
@@ -33,8 +35,10 @@ http://localhost/mffbashbot/
 If you want to operate more than one farm, you can use an existing farm as a
 template. The new farm's name in the example is 'inge05' :
 
-`harry@testbox:~$ cd ~/mffbashbot`<br>
-`harry@testbox:~/mffbashbot$ cp -a dummy/ inge05`<br>
+```
+harry@testbox:~$ cd ~/mffbashbot
+harry@testbox:~/mffbashbot$ cp -a dummy/ inge05
+```
 ***
 ### B)
 Tested on Windows 7 SP1 x64
