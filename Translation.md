@@ -23,6 +23,3 @@ a little guidance.
 - ZIP (or gzip) the new files and send'em to me. Don't forget to tell me what
   name you'd like to be credited with and if you wish for me to publish your
   eMail address or not.
-
-Harry Basalamah, November 2016<br>
-hackerharry [dot] oss [at] arcor [dot] de
