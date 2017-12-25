@@ -1,6 +1,6 @@
-A) Debian-basierte Distributionen<br>
-B) Windows (mit Cygwin)<br>
-C) Bash auf Windows 10<br>
+A) [Debian-basierte Distributionen](https://github.com/HackerHarry/mffbashbot/wiki/DE:Installation#a)<br>
+B) [Windows (mit Cygwin)](https://github.com/HackerHarry/mffbashbot/wiki/DE:Installation#b)<br>
+C) [Bash auf Windows 10](https://github.com/HackerHarry/mffbashbot/wiki/DE:Installation#c)<br>
 
 ### A)
 Grundsätzliches Linux-Wissen wird an dieser Stelle vorausgesetzt.
