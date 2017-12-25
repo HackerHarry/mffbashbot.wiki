@@ -24,7 +24,7 @@ the exclamation mark (!) for your first character of your password. Please also
 don't use the single quote (') _within_ your password.
 
 Congrats: The bot is now installed.
-Find info on how to start the bot in the MANUAL file.
+Find info on how to start the bot in the [manual](https://github.com/HackerHarry/mffbashbot/wiki/Manual).
 
 You can access the bots GUI where you've installed your web server.
 Just use http://IP-or-Hostname/mffbashbot/ or, if it's running locally, 
@@ -54,10 +54,10 @@ The address is http://localhost/mffbashbot/
 For manual configuration of the password, server-no. and language, see the
 notes in the Linux-install section.
 
-The MANUAL file gives you an insight on how to start the bot.
+The [manual](https://github.com/HackerHarry/mffbashbot/wiki/Manual) gives you an insight on how to start the bot.
 
 If you want to operate more than one farm, find some info on that in the
-MANUAL file.
+[manual](https://github.com/HackerHarry/mffbashbot/wiki/Manual) as well.
 ***
 ### C)
 Tested on Windows 10 x64 Version 1703 Build 15063.0
