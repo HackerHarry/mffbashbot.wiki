@@ -1,7 +1,3 @@
-# Harry's My Free Farm Bash Bot
-
-## TRANSLATION
-
 If you want to help translate the bot's GUI to another language, here's
 a little guidance.
 
