@@ -27,7 +27,7 @@ Zeichen des Passwortes darf kein Ausrufezeichen (!) sein! Auch das Hochkomma (')
 sollte innerhalb des Passwortes vermieden werden.
 
 Im Prinzip ist der Bot nun fertig installiert.
-Wie man den Bot startet, steht in der MANUAL_DE Datei.
+Wie man den Bot startet, steht im [Manual](https://github.com/HackerHarry/mffbashbot/wiki/DE:Manual).
 
 Die GUI zum steuern des Bots erreichst Du dort, wo Dein lighttpd Webserver
 läuft. Dort unter http://IP-oder-Hostname/mffbashbot/ oder wenn er auf Deinem
@@ -59,9 +59,9 @@ Firefox) konfigurieren. Die Adresse lautet http://localhost/mffbashbot/
 Zum manuellen Einstellen von Passwort, Servernummer, etc. siehe Hinweise im
 Linux-Installationsbereich.
 
-Hinweise zum Starten des Bots stehen in der MANUAL_DE Datei.
+Hinweise zum Starten des Bots stehen im [Manual](https://github.com/HackerHarry/mffbashbot/wiki/DE:Manual).
 
-Wer mehrere Farmen betreiben will, findet in der MANUAL_DE Datei wertvolle Infos.
+Wer mehrere Farmen betreiben will, findet ebenfalls im [Manual](https://github.com/HackerHarry/mffbashbot/wiki/DE:Manual) wertvolle Infos.
 ***
 ### C)
 Getestet unter Windows 10 x64 Version 1703 Build 15063.0
@@ -71,7 +71,7 @@ Es gibt zahlreiche Anleitungen im Internet, welche die Installation
 anschaulich darstellen. Zum Beispiel diese:
 www.pcwelt.de/ratgeber/Windows-10-Linux-Bash-Powershell-10026342.html
 
-Sobald die Bash installiert ist, starte sie und fahre fort bei A).
+Sobald die Bash installiert ist, starte sie und fahre fort bei [A)](https://github.com/HackerHarry/mffbashbot/wiki/DE:Installation#a).
 
 Hinweis: Der lighttpd server startet nicht automatisch zusammen mit der Bash.
 Du mußt also ggf. einen Befehl wie<br>
