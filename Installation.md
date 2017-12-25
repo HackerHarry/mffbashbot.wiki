@@ -1,7 +1,3 @@
-# Harry's My Free Farm Bash Bot
-
-## Installation
-
 A) Debian-based distributions<br>
 B) Windows (using Cygwin)<br>
 C) Bash on Windows 10<br>
