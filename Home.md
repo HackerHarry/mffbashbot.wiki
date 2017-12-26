@@ -8,3 +8,4 @@
 ### Deutsche Seiten
 [Installation](https://github.com/HackerHarry/mffbashbot/wiki/DE:Installation)<br>
 [Manual](https://github.com/HackerHarry/mffbashbot/wiki/DE:Installation)
+[Forum](http://myfreefarm-berater.forumprofi.de/forumdisplay.php?fid=15)
