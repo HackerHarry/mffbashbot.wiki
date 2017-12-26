@@ -33,7 +33,7 @@ betroffen - alle andere funktionieren weiter.
 
 Der Bot MUSS im Bot-Programmordner gestartet werden. Der Aufruf hat folgende
 Syntax:<br>
-`mffbashbot.sh Farmname`
+`./mffbashbot.sh Farmname`
 
 Passwort, Server-Nr. & Sprache müssen in der config.ini im Farmordner hinterlegt
 werden.
