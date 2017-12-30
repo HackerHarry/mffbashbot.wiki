@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| jbond47 | 30.12.2017 | v2.02 | code cosmetics (issues 3 and 4) |
 | HB | 23.12.2017 | v2.01 | new option: collect bonuses from seed box (thanks to jbond47 for the code), minor changes |
 | HB | 22.12.2017 | v2.00 | new option: basic handling of olympia / winter sport event | 
 | HB | 19.12.2017 | v1.99 | new feature: activation of power-ups | 
