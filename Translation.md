@@ -18,6 +18,8 @@ a little guidance.
   Please don't forget translating and appending "998":"Bonus Plant" to
   productlist.txt, which is not an official My Free Farm item.
 
+- Change the lang.php file to reflect the new language code.
+
 - TEST your new language files before transmitting them to me, for i won't be
   testing them!
 
