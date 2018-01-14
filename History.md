@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| HB | 14.01.2018 | v2.04 | code cosmetics, Bulgarian translation (untested, thanks to Tooway!), check for missing directories on update |
 | jbond47 | 09.01.2018 | v2.03 | new feature: Claim munchies sitting on tables on farmers market |
 | jbond47 | 30.12.2017 | v2.02 | code cosmetics (issues 3 and 4) |
 | HB | 23.12.2017 | v2.01 | new option: collect bonuses from seed box (thanks to jbond47 for the code), minor changes |
