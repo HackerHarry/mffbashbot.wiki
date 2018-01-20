@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| HB | 20.01.2018 | v2.06 | improved update process, harvest 2nd windmill slot only if it's not blocked |
 | jbond47 | 16.01.2018 | v2.05 | Skip several bot operations if player level is too low |
 | HB | 14.01.2018 | v2.04 | code cosmetics, Bulgarian translation (untested, thanks to Tooway!), check for missing directories on update |
 | jbond47 | 09.01.2018 | v2.03 | new feature: Claim munchies sitting on tables in picnic area |
