@@ -158,6 +158,9 @@ Ein automatisierter Einsatz von Dünge-Maschinen ist nicht vorgesehen.
 Wenn das gewählte Erntegerät aufgebraucht ist, versucht der Bot ein neues
 Gerät der selben Art zu kaufen. Vorsicht: Das könnte Coins kosten!
 
+Waltraud wird, sofern selektiert, bei jedem (Neu)Start des Bots, danach alle
+24 Std. aktiviert.
+
 Ob die Bäume in der Bäumerei fertig sind, stellt der Bot an nur einem einzigen
 Baum fest - An dem in der oberen linken Ecke. Misch-Anpflanzungen kann der Bot
 also nicht abhandeln.
