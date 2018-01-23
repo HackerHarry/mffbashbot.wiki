@@ -147,6 +147,9 @@ left-to-right order. Fertilising machines can not be automated by the bot.
 If your harvesting device uses up all its durability, the bot will try and buy
 a new one. Careful: This might cost Coins!
 
+The Lucky Donkey Luke is collected (if selected) upon every bot (re)start,
+and afterwards every 24 hrs.
+
 The bot determines plucking-readiness of trees only by one single tree:
 The top left one. That's why you can not have the bot plant different trees
 in one go.
