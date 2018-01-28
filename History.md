@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| HB | 28.01.2018 | v2.08 | prevent vehicle-rebuy during harvest phase on megafield more reliably, updated Bulgarian translation, code cosmetics |
 | HB | 23.01.2018 | v2.07 | activate Lucky Donkey Luke on a regular basis (untested) |
 | HB | 20.01.2018 | v2.06 | improved update process, harvest 2nd windmill slot only if it's not blocked |
 | jbond47 | 16.01.2018 | v2.05 | Skip several bot operations if player level is too low |
