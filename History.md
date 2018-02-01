@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| HB | 01.02.2018 | v2.09 | wait for other bot iterations to finish before performing an update, code cosmetics |
 | HB | 28.01.2018 | v2.08 | prevent vehicle-rebuy during harvest phase on megafield more reliably, updated Bulgarian translation, code cosmetics |
 | HB | 23.01.2018 | v2.07 | activate Lucky Donkey Luke on a regular basis (untested) |
 | HB | 20.01.2018 | v2.06 | improved update process, harvest 2nd windmill slot only if it's not blocked |
