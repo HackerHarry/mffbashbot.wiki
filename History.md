@@ -2,10 +2,11 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| HB | 05.02.2018 | v2.10 | fixed bug where wind mill wouldn't start on non-premium farms |
 | HB | 01.02.2018 | v2.09 | wait for other bot iterations to finish before performing an update, code cosmetics |
 | HB | 28.01.2018 | v2.08 | prevent vehicle-rebuy during harvest phase on megafield more reliably, updated Bulgarian translation, code cosmetics |
 | HB | 23.01.2018 | v2.07 | activate Lucky Donkey Luke on a regular basis (untested) |
-| HB | 20.01.2018 | v2.06 | improved update process, harvest 2nd windmill slot only if it's not blocked |
+| HB | 20.01.2018 | v2.06 | improved update process, harvest 2nd wind mill slot only if it's not blocked |
 | jbond47 | 16.01.2018 | v2.05 | Skip several bot operations if player level is too low |
 | HB | 14.01.2018 | v2.04 | code cosmetics, Bulgarian translation (untested, thanks to Tooway!), check for missing directories on update |
 | jbond47 | 09.01.2018 | v2.03 | new feature: Claim munchies sitting on tables in picnic area |
