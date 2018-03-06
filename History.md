@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| HB | 06.03.2018 | v2.20 | refurbished GUI |
 | HB | 15.02.2018 | v2.11 | timeout on wget requests, tools for guild jobs, code cosmetics |
 | HB | 05.02.2018 | v2.10 | fixed bug where wind mill wouldn't start on non-premium farms |
 | HB | 01.02.2018 | v2.09 | wait for other bot iterations to finish before performing an update, code cosmetics |
