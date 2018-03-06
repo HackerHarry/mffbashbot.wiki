@@ -9,4 +9,10 @@
 ### Deutsche Seiten
 [Installation](https://github.com/HackerHarry/mffbashbot/wiki/DE:Installation)<br>
 [Manual](https://github.com/HackerHarry/mffbashbot/wiki/DE:Manual)<br>
-[Forum](http://myfreefarm-berater.forumprofi.de/forumdisplay.php?fid=15)
+[Forum](http://myfreefarm-berater.forumprofi.de/forumdisplay.php?fid=15)<br>
+
+***
+
+This software uses Twitter's [Bootstrap](https://getbootstrap.com/)<br>
+'Running bot' picture courtesy of [maxpixel.freegreatpicture.com](http://maxpixel.freegreatpicture.com)<br>
+Close, rewind and fast forward icons made by ICI courtesy of [aiconica.net](http://aiconica.net)
