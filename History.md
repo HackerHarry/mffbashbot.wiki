@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| HB | 08.03.2018 | v2.21 | fixed bug where logon could fail when it should be successful |
 | HB | 06.03.2018 | v2.20 | refurbished GUI |
 | HB | 15.02.2018 | v2.11 | timeout on wget requests, tools for guild jobs, code cosmetics |
 | HB | 05.02.2018 | v2.10 | fixed bug where wind mill wouldn't start on non-premium farms |
