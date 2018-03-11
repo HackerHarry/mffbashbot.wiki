@@ -2,6 +2,8 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| HB | 11.03.2018 | v2.23 | really test if saving was successful or not |
+| HB | 10.03.2018 | v2.22 | nicer logon messages |
 | HB | 08.03.2018 | v2.21 | fixed bug where logon could fail when it should be successful |
 | HB | 06.03.2018 | v2.20 | refurbished GUI |
 | HB | 15.02.2018 | v2.11 | timeout on wget requests, tools for guild jobs, code cosmetics |
