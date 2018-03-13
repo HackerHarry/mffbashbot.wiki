@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| HB | 13.03.2018 | v2.24 | massive GUI code optimisation |
 | HB | 11.03.2018 | v2.23 | really test if saving was successful or not |
 | HB | 10.03.2018 | v2.22 | nicer logon messages |
 | HB | 08.03.2018 | v2.21 | fixed bug where logon could fail when it should be successful |
