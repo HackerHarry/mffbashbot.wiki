@@ -20,6 +20,10 @@ a little guidance.
 
 - Change the lang.php file to reflect the new language code.
 
+- Edit the install.sh and install-cygwin.sh files by adding the proper
+  STRINGS_xx variable. You can use an online JSON Editor like
+  https://jsoneditoronline.org/ for this task.
+
 - TEST your new language files before transmitting them to me, for i won't be
   testing them!
 
