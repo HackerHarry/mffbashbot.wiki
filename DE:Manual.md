@@ -23,6 +23,10 @@ Fehlende oder überzählige Warteschlangen auf den Farmen können mithilfe der
 'Anzahl Warteschlangen einmalig korrigieren' Option passend erzeugt bzw.
 gelöscht werden.
 
+Falls Deine Farm ein Leerzeichen im Namen hat, stelle sicher, dieses
+im Ordnernamen durch '%20' zu ersetzen. Dein Farmname würde dann etwa so
+aussehen: 'Meine%20Farm'
+
 Der Bot ist nur schwer "aus der Ruhe" zu bringen. Damit ist gemeint, dass wenn
 es ein Problem bei der Abarbeitung von Vorgängen gibt, der Bot nicht gleich
 komplett stehen bleibt. Im Allgemeinen ist dann nur die fehlerhafte Position
