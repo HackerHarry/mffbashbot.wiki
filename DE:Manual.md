@@ -147,7 +147,7 @@ die schnellste Heilung bringen und keine Coins kosten.
 Ein Autostart der Praxis erfolgt NICHT.
 
 Schmetterlinge werden automatisch gefüttert. Stelle sicher, dass genug Futter
-vorhanden ist; den Bot kümmert's nämlich nicht. Die Fütterung wird durch
+vorhanden ist; den Bot kümmert es nämlich nicht. Die Fütterung wird durch
 Überführung des Tieres ins Aussengehege beendet. Eier werden NICHT automatisch
 gekauft.
 
