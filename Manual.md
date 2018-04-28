@@ -79,7 +79,7 @@ to add or delete items to/from the queue, which can be found at the bottom.
 Please note, that you need to fill in TWO text boxes with the stables.
 The bot needs to know how many grain, corn, ... need to be fed.
 
-"BOT START" forces the bot to end its pause (defined as PAUSETIME in the bot
+The "GO!" Button forces the bot to end its pause (defined as PAUSETIME in the bot
 script) and to start an iteration.
 
 
