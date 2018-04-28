@@ -87,7 +87,7 @@ darunterliegende Warteschlange(n) manipulieren kann.
 Was man für die Ställe wissen sollte, ist, dass immer mit angegeben werden muss,
 wieviel man an die Tiere verfüttern will. Ställe haben ZWEI Eingabefelder.
 
-"BOT START" erzwingt eine vorzeitige Beendigung der unter PAUSETIME definierten
+Der "GO!" Knopf erzwingt eine vorzeitige Beendigung der unter PAUSETIME definierten
 Pause zwischen zwei Bot-Durchläufen.
 
 
