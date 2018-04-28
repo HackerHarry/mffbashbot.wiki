@@ -8,7 +8,7 @@ automatisieren.
 Den Bot interessiert es grundsätzlich nicht, ob der Benutzer einen Fehler
 bei seinem Spiel macht. Wenn der Spieler beispielsweise einen Acker mit Mais
 bestellen will, er aber keinen Mais mehr im Stock hat, dann wird der Bot dennoch
-versuchen, die Aktion ausführen. Diese schlägt dann fehl und die Position
+versuchen die Aktion ausführen. Diese schlägt dann fehl und die Position
 wird im nächsten Durchlauf nicht mehr bedient (bis der Benutzer seinen Fehler
 korrigiert und die Position neu startet).
 
