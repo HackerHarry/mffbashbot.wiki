@@ -2,6 +2,8 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| HB | 15.05.2018 | v2.27 | new forestry products | 
+| HB | 22.03.2018 | v2.26 | resolve issues #16 and #17 |
 | HB | 18.03.2018 | v2.25 | less cluttered multilingual install process, resolved issue #12 | 
 | HB | 13.03.2018 | v2.24 | massive GUI code optimisation |
 | HB | 11.03.2018 | v2.23 | really test if saving was successful or not |
