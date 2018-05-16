@@ -9,14 +9,14 @@ a little guidance.
 
 - Translate all contained strings in the newly created lang.xx.php
 
-- In the GUI's data folder, copy the en folder to a new folder xx, using above
-  mentioned requirements.
+- ~~In the GUI's data folder, copy the en folder to a new folder xx, using above
+  mentioned requirements.~~
 
-- Change all files to reflect your language. The *.txt files' contents can be
+- ~~Change all files to reflect your language. The *.txt files' contents can be
   extracted from your game servers source code, after you log in to MFF
   (look for 'var produkt_name =').
   Please don't forget translating and appending "998":"Bonus Plant" to
-  productlist.txt, which is not an official My Free Farm item.
+  productlist.txt, which is not an official My Free Farm item.~~
 
 - Change the lang.php file to reflect the new language code.
 
