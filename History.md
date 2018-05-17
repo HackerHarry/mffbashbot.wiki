@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| HB | 17.05.2018 | v2.28 | relsolve issue #18, updated Bulgarian translation (thx Tooway) |
 | HB | 15.05.2018 | v2.27 | new forestry products | 
 | HB | 22.03.2018 | v2.26 | resolve issues #16 and #17 |
 | HB | 18.03.2018 | v2.25 | less cluttered multilingual install process, resolved issue #12 | 
