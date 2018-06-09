@@ -2,7 +2,7 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
-| HB | 09.06.2018 | v2.29 | new feature: autostart of vets' treatment, resolved issue #19 |
+| HB | 09.06.2018 | v2.29 | new feature: auto-restart of vets' treatment, resolved issue #19 |
 | HB | 17.05.2018 | v2.28 | relsolved issue #18, updated Bulgarian translation (thx Tooway) |
 | HB | 15.05.2018 | v2.27 | new forestry products | 
 | HB | 22.03.2018 | v2.26 | resolved issues #16 and #17 |
