@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| HB | 17.06.2018 | v2.30 | slightly more robust install process, updated x86 setup for win, added x64 setup for win, added .gitattributes and .gitignore files |
 | HB | 09.06.2018 | v2.29 | new feature: auto-restart of vets' treatment, resolved issue #19 |
 | HB | 17.05.2018 | v2.28 | relsolved issue #18, updated Bulgarian translation (thx Tooway) |
 | HB | 15.05.2018 | v2.27 | new forestry products | 
