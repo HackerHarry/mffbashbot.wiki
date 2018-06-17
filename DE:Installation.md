@@ -44,9 +44,7 @@ harry@testbox:~/mffbashbot$ cp -a dummy/ inge05
 ### B)
 Getestet unter Windows 7 SP1 x64
 
-Lade das Setup-Programm herunter<br>
-https://github.com/HackerHarry/mffbashbot/raw/master/mffbashbot-setup.exe<br>
-und starte es.
+Lade das [Setup-Programm](https://github.com/HackerHarry/mffbashbot/raw/master/mffbashbot-setup.exe) oder das [64 bit Setup](https://raw.githubusercontent.com/HackerHarry/mffbashbot/master/mffbashbot-setup-x64.exe) herunter und starte es.<br>
 Im Verlauf der Installation wird Cygwin heruntergeladen und installiert.
 Anschliessend wird der Bot innerhalb Cygwin installiert dann führt ein Assistent
 durch die Ersteinrichtung des Bots.
