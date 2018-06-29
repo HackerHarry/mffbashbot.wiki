@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| HB | 29.06.2018 | v2.31 | more efficient PAUSETIME scheme, quicker test for harvestable plots on mega field, code cosmetics |
 | HB | 17.06.2018 | v2.30 | slightly more robust install process, updated x86 setup for win, added x64 setup for win, added .gitattributes and .gitignore files |
 | HB | 09.06.2018 | v2.29 | new feature: auto-restart of vets' treatment, resolved issue #19 |
 | HB | 17.05.2018 | v2.28 | relsolved issue #18, updated Bulgarian translation (thx Tooway) |
@@ -16,7 +17,7 @@
 | HB | 15.02.2018 | v2.11 | timeout on wget requests, tools for guild jobs, code cosmetics |
 | HB | 05.02.2018 | v2.10 | fixed bug where wind mill wouldn't start on non-premium farms |
 | HB | 01.02.2018 | v2.09 | wait for other bot iterations to finish before performing an update, code cosmetics |
-| HB | 28.01.2018 | v2.08 | prevent vehicle-rebuy during harvest phase on megafield more reliably, updated Bulgarian translation, code cosmetics |
+| HB | 28.01.2018 | v2.08 | prevent vehicle-rebuy during harvest phase on mega field more reliably, updated Bulgarian translation, code cosmetics |
 | HB | 23.01.2018 | v2.07 | activate Lucky Donkey Luke on a regular basis (untested) |
 | HB | 20.01.2018 | v2.06 | improved update process, harvest 2nd wind mill slot only if it's not blocked |
 | jbond47 | 16.01.2018 | v2.05 | Skip several bot operations if player level is too low |
