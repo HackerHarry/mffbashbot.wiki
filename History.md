@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| HB | 06.08.2018 | v2.33 | new feature: production and feeding for cow racing, code cosmetics |
 | HB | 18.07.2018 | v2.32 | added missing herb, code cosmetics |
 | HB | 29.06.2018 | v2.31 | more efficient PAUSETIME scheme, quicker test for harvestable plots on mega field, code cosmetics |
 | HB | 17.06.2018 | v2.30 | slightly more robust install process, updated x86 setup for win, added x64 setup for win, added .gitattributes and .gitignore files |
