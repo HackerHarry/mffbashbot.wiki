@@ -139,6 +139,12 @@ Butterflies are fed automagically. Make sure you have enough food for the
 animals, 'cause the bot won't. The feeding stops by you sending the butterfly
 to the larger compound. Eggs are NOT bought automatically.
 
+Cow races can be started without user-interaction. Use the appropriate option
+from the options menu. This (only) works for all cows you own. Environmental
+conditions (heat, rain, mud...) are taken into account. Prior to the race, the
+bot tries to put benificial equipment on the race cow. These may be items
+you bought using coins. Cow's equipment will NOT be bought by the bot.
+
 If you want to help produce stuff for a guild job, you first need to feed
 or provide the proper goods from the guilds' stock to a position. After that,
 the bot will notice that circumstance and treat that position as a guild job.
