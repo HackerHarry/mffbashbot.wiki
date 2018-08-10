@@ -151,6 +151,12 @@ vorhanden ist; den Bot kümmert es nämlich nicht. Die Fütterung wird durch
 Überführung des Tieres ins Aussengehege beendet. Eier werden NICHT automatisch
 gekauft.
 
+Kuhrennen können (nur) für alle vorhandenen Rennkühe automatisiert über die
+Optionen gestartet werden. Dabei werden die Rennbedingungen (Hitze, Regen,
+Schlamm, ...) berücksichtigt und es wird versucht, der Rennkuh vorteilhafte
+Ausrüstungsgegenstände an Kopf, Körper und Hufen anzulegen. Das können auch
+Coin-Gegenstände sein. Ausrüstungsgegenstände werden NICHT automatisch gekauft.
+
 Material, das für Klub-Aufträge hergestellt werden soll, wird vom Bot dann als
 Klub-Auftrag behandelt, wenn vom Spieler zuvor Material für den Klub-Auftrag
 produziert wurde. Der Bot erkennt dann den "Klub-Auftragsstatus".
