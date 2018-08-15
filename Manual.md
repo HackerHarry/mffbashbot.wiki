@@ -128,8 +128,8 @@ emtpy.
 Flower arrangements on display will be watered automatically, exept those
 that don't need (any more) water.
 
-The bot will take care of things to do for a running speed eating contest.
-Rewards will be collected automatically as well as the cash desk bonus.
+The speed eating contestant will be fed if the proper option is set.
+However, rewards will be collected automatically as well as the cash desk bonus.
 
 Animals treated at the veterinary clinic, will be cured automagically.
 Only those tinctures are used, that don't cost coins and heal the quickest.
