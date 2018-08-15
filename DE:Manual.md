@@ -137,8 +137,8 @@ leer zurückgeschickt.
 Ausgestellte Gestecke auf dem Bauernmarkt, werden automatisch gegossen.
 Ausgenommen sind Gestecke, die kein Wasser (mehr) benötigen.
 
-Der Bot bedient den Teilnehmer eines (laufenden) "Wettmampfens" automatisch.
-Belohnungen werden automatisch eingesammelt. Auch die Kassenauswertung erfolgt
+Der Bot bedient den Teilnehmer eines (laufenden) "Wettmampfens" sofern die passende Option gesetzt ist.
+Belohnungen hingegen werden automatisch eingesammelt. Auch die Kassenauswertung erfolgt
 automatisiert.
 
 Tiere in der Tierklinik werden ebenfalls während eines laufenden Behandlungs-
