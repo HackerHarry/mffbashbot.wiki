@@ -2,6 +2,8 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| HB | 19.08.2018 | v2.36 | feed race cow slots individually, code cosmetics |
+| HB | 15.08.2018 | v2.35 | resolve tickets #16 (hopefully final) and #20 |
 | HB | 10.08.2018 | v2.34 | new feature: cow race auto-start, updated check_PanBonus() function courtesy of maiblume & jbond47 |
 | HB | 06.08.2018 | v2.33 | new feature: production and feeding for cow racing, code cosmetics |
 | HB | 18.07.2018 | v2.32 | added missing herb, code cosmetics |
