@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| HB | 29.08.2018 | v2.38 | code cosmetics, more intelligent watering of flower pots |
 | HB | 21.08.2018 | v2.37 | fix bug in race cow feeding, code cosmetics |
 | HB | 19.08.2018 | v2.36 | feed race cow slots individually, code cosmetics |
 | HB | 15.08.2018 | v2.35 | resolve tickets #16 (hopefully final) and #20 |
