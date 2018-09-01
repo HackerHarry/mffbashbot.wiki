@@ -13,7 +13,10 @@ wird im nächsten Durchlauf nicht mehr bedient (bis der Benutzer seinen Fehler
 korrigiert und die Position neu startet).
 
 Wenn man auf seiner Farm baulich etwas verändert, ist eine Neuanmeldung (Knopf
-'Anmeldung') in der GUI ERFORDERLICH. Die Änderung wird sonst nicht abgebildet.
+'Anmeldung') in der GUI **erforderlich**. Die Änderung wird sonst nicht abgebildet.
+Nachdem man ein Gebäude abreißt und am selben Platz ein neues errichtet,
+sollte die passende Warteschlange (sofern vorhanden) **geleert** und neu
+befüllt werden. So werden mögliche Probleme vermieden.
 
 Bei Positionen die mehrere Slots haben, werden keine Slots bedient, die durch
 Coins angemietet sind. Ausnahmen bilden das Wettmampfen, die Windmühle und der
@@ -144,18 +147,18 @@ automatisiert.
 Tiere in der Tierklinik werden ebenfalls während eines laufenden Behandlungs-
 zyklus automatisch geheilt. Hierbei werden nur die Tinkturen verwendet, die
 die schnellste Heilung bringen und keine Coins kosten.
-Ein Autostart der Praxis erfolgt NICHT.
+Ein Autostart der Praxis erfolgt **nicht**.
 
 Schmetterlinge werden automatisch gefüttert. Stelle sicher, dass genug Futter
 vorhanden ist; den Bot kümmert es nämlich nicht. Die Fütterung wird durch
-Überführung des Tieres ins Aussengehege beendet. Eier werden NICHT automatisch
+Überführung des Tieres ins Aussengehege beendet. Eier werden **nicht** automatisch
 gekauft.
 
 Kuhrennen können (nur) für alle vorhandenen Rennkühe automatisiert über die
 Optionen gestartet werden. Dabei werden die Rennbedingungen (Hitze, Regen,
 Schlamm, ...) berücksichtigt und es wird versucht, der Rennkuh vorteilhafte
 Ausrüstungsgegenstände an Kopf, Körper und Hufen anzulegen. Das können auch
-Coin-Gegenstände sein. Ausrüstungsgegenstände werden NICHT vom Bot gekauft.
+Coin-Gegenstände sein. Ausrüstungsgegenstände werden **nicht** vom Bot gekauft.
 
 Material, das für Klub-Aufträge hergestellt werden soll, wird vom Bot dann als
 Klub-Auftrag behandelt, wenn vom Spieler zuvor Material für den Klub-Auftrag
