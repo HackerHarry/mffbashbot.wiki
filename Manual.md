@@ -10,7 +10,9 @@ station won't be served any further until the player corrects the mistake and
 restarts that station.
 
 When you buy or change any building, you'll have to re-login using the "Back to
-logon" button. Otherwise the change can't be reflected with the GUI.
+logon" button. Otherwise the change can't be reflected with the GUI. If you tear
+down a building and build a new one on that very spot, it's recommended to clear
+out the associated queue in order to avoid problems.
 
 If a station has multiple slots, only those will be served that aren't rented
 using coins. Exceptions are the speed eating, the wind mill and the pony farm.
