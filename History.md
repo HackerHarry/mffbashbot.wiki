@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| HB | 19.09.2018 | v2.40 | resolve issue #21 |
 | HB | 09.09.2018 | v2.39 | bugfix in pony farm handling, code cosmetics |
 | HB | 29.08.2018 | v2.38 | code cosmetics, more intelligent watering of flower pots |
 | HB | 21.08.2018 | v2.37 | fix bug in race cow feeding, code cosmetics |
