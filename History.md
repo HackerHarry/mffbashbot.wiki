@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 | --- | ---- | ------- | ---- |
+| HB | 31.10.2018 | v2.41 | collect daily login bonus and activate points bonus on 7th day, code cosmetics |
 | HB | 19.09.2018 | v2.40 | resolve issue #21 |
 | HB | 09.09.2018 | v2.39 | bugfix in pony farm handling, code cosmetics |
 | HB | 29.08.2018 | v2.38 | code cosmetics, more intelligent watering of flower pots |
