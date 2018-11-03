@@ -1,5 +1,5 @@
 A) [Debian-based distributions](https://github.com/HackerHarry/mffbashbot/wiki/Installation#a)<br>
-B) [Windows (using Cygwin)](https://github.com/HackerHarry/mffbashbot/wiki/Installation#b) **GUI doesn't work at the moment**<br>
+B) [Windows (using Cygwin)](https://github.com/HackerHarry/mffbashbot/wiki/Installation#b) **GUI doesn't work with Cygwin at the moment**<br>
 C) [Bash on Windows 10](https://github.com/HackerHarry/mffbashbot/wiki/Installation#c)<br>
 
 ### A)
