@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| ---- |:-------:| ---- |
+| HB | 26.11.2018 | v2.42 | new option: exclude cows ranked 1st from race, code cosmetics |
 | HB | 31.10.2018 | v2.41 | collect daily login bonus and activate points bonus on 7th day, code cosmetics |
 | HB | 19.09.2018 | v2.40 | resolve issue #21 |
 | HB | 09.09.2018 | v2.39 | bugfix in pony farm handling, code cosmetics |
