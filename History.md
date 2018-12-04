@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| ---- |:-------:| ---- |
+| HB | 04.12.2018 | v2.43 | more flexible delivery event |
 | HB | 26.11.2018 | v2.42 | new option: exclude cows ranked 1st from race, code cosmetics |
 | HB | 31.10.2018 | v2.41 | collect daily login bonus and activate points bonus on 7th day, code cosmetics |
 | HB | 19.09.2018 | v2.40 | resolve issue #21 |
