@@ -41,12 +41,11 @@ harry@testbox:~/mffbashbot$ cp -a dummy/ inge05
 ```
 ***
 ### B)
-Tested on Windows 7 SP1 x64
+Tested on Windows 7 SP1 x86 and Windows 10 x64
 
-Donwload and start the [setup](https://github.com/HackerHarry/mffbashbot/raw/master/mffbashbot-setup.exe) program or, if you prefer, the [64 bit](https://github.com/HackerHarry/mffbashbot/raw/master/mffbashbot-setup-x64.exe
-) version of the setup.
+Donwload and start one of the [setup](https://github.com/HackerHarry/mffbashbot/releases) binaries.
 
-Cygwin will be downloaded and installed during setup.
+Cygwin, the basis for the bot, will be installed during setup.
 After that, the bot will be installed within Cygwin then a wizard will guide you
 through the initial bot setup.
 
