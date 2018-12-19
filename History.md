@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| ---- |:-------:| ---- |
+| HB | 19.12.2018 | v2.45 | bugfix harvest vehicle buying |
 | HB | 15.12.2018 | v2.44 | resolve issue #22, code cosmetics |
 | HB | 04.12.2018 | v2.43 | more flexible delivery event |
 | HB | 26.11.2018 | v2.42 | new option: exclude cows ranked 1st from race, code cosmetics |
