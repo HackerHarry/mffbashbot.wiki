@@ -17,6 +17,10 @@ wget https://raw.githubusercontent.com/HackerHarry/mffbashbot/master/install.sh
 chmod +x install.sh
 ./install.sh
 ```
+or, if you're feeling keen today, paste this into your terminal
+```
+bash -c "$(wget https://raw.githubusercontent.com/HackerHarry/mffbashbot/master/install.sh -O -)"
+```
 This script does most of the work for you.
 A wizard will guide you through the initial bot setup.
 
