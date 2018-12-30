@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| ---- |:-------:| ---- |
+| HB | 30.12.2018 | v2.47 | resolve issue #23, code cosmetics |
 | HB | 28.12.2018 | v2.46 | more efficient transport off farms 5 & 6, bugfix non-premium harvesting of Mega Field, re-buy of race cow equipment (thanks Niknak for the idea), bugfix harvest vehicle buying yet again, code cosmetics |
 | HB | 19.12.2018 | v2.45 | bugfix harvest vehicle buying |
 | HB | 15.12.2018 | v2.44 | resolve issue #22, code cosmetics |
