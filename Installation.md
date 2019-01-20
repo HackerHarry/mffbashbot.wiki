@@ -22,7 +22,7 @@ or, if you're feeling keen today, paste this into your terminal
 bash -c "$(wget https://raw.githubusercontent.com/HackerHarry/mffbashbot/master/install.sh -O -)"
 ```
 This script does most of the work for you.
-A wizard will guide you through the initial bot setup.
+After installation, use your browser to add farms using the address mentioned below.
 
 If you need to make manual changes to the config.ini, make sure to leave the
 white spaces in front and behind the equal sign. Make also sure you don't use
@@ -35,14 +35,6 @@ Find info on how to start the bot in the [manual](https://github.com/HackerHarry
 You can access the bots GUI where you've installed your web server.
 Just use http://IP-or-Hostname/mffbashbot/ or, if it's running locally, 
 http://localhost/mffbashbot/
-
-If you want to operate more than one farm, you can use an existing farm as a
-template. The new farm's name in the example is 'inge05' :
-
-```
-harry@testbox:~$ cd ~/mffbashbot
-harry@testbox:~/mffbashbot$ cp -a dummy/ inge05
-```
 ***
 ### B)
 Tested on Windows 7 SP1 x86 and Windows 10 x64
@@ -50,8 +42,7 @@ Tested on Windows 7 SP1 x86 and Windows 10 x64
 Donwload and start one of the [setup](https://github.com/HackerHarry/mffbashbot/releases) binaries.
 
 Cygwin, the basis for the bot, will be installed during setup.
-After that, the bot will be installed within Cygwin then a wizard will guide you
-through the initial bot setup.
+After installation, use your browser to add farms using the address mentioned below.
 
 You can start or control the bot using the appropriate icons on your desktop
 or the start menu.
@@ -62,9 +53,6 @@ For manual configuration of the password, server-no. and language, see the
 notes in the Linux-install section.
 
 The [manual](https://github.com/HackerHarry/mffbashbot/wiki/Manual) gives you an insight on how to start the bot.
-
-If you want to operate more than one farm, find some info on that in the
-[manual](https://github.com/HackerHarry/mffbashbot/wiki/Manual) as well.
 ***
 ### C)
 Tested on Windows 10 x64 Version 1703 Build 15063.0
