@@ -47,30 +47,18 @@ Or like this:
 harry@testbox:~$ cd
 harry@testbox:~$ ./startallbots.sh
 ```
-The bot can handle multiple farms. The 'screen' program can help you operate
-multiple farms on one screen. Find info on what 'screen' is and how to use it
-on the internet.
-My ~/.screenrc looks like this:
-```
-hardstatus alwayslastline
-hardstatus string "%{.bW}%-w%{.rW}%n %t%{-}%+w %=%{..G} %H %{..Y}"
-```
-Starting multiple farms may look like so:<br>
-`harry@testbox:~$ screen -t FarmName1`<br>
+From version 2.50 onwards, the bot is run in a screen session. One can easily
+run five bots simultaneously this way. More than five farms might screw up
+the list of running bots. This can get confusing.
 
-then, in the screen shell...
-```
-harry@testbox:~$ cd ~/mffbashbot
-harry@testbox:~/mffbashbot$ screen -t FarmName2 ./mffbashbot.sh FarmName2
-harry@testbox:~/mffbashbot$ screen -t FarmName3 ./mffbashbot.sh FarmName3
-harry@testbox:~/mffbashbot$ ./mffbashbot.sh FarmName1
-```
 Switch between farms using CTRL-A, then the space bar.
 
 ## The bot's control elements (GUI in browser)
 
 At the logon screen, it is determined how many farms there are defined under
 ~/mffbashbot. The discovered farms are then offered in a pull-down menu.
+
+Add farms using the "+ Farm" button from the logon screen.
 
 The GUI is pretty much self-explanatory (e.g. by mouse-over text).
 A station is described as follows:
