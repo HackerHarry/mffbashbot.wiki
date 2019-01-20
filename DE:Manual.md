@@ -55,31 +55,19 @@ Oder so:
 harry@testbox:~$ cd
 harry@testbox:~$ ./startallbots.sh
 ```
-Der Bot kann mehrfach für verschiedene Farmen gestartet werden. Hierfür hat
-sich der Einsatz des 'screen' Programms bewährt. Was screen genau ist, kannst
-Du im Netz nachlesen.<br>
-Meine ~/.screenrc sieht so aus:
-```
-hardstatus alwayslastline
-hardstatus string "%{.bW}%-w%{.rW}%n %t%{-}%+w %=%{..G} %H %{..Y}"
-```
-Ein Aufruf mehrerer Farmen könnte so aussehen:<br>
-`harry@testbox:~$ screen -t FarmName1`
+Seit Version 2.50 wird der Bot standardmäßig in einer screen-Sitzung ausgeführt.
+Damit lassen sich bequem rund fünf Bots gleichzeitig betreiben. Bei mehr als
+fünf wirds dann unübersichtlich auf dem Bildschirm.
 
-Dann, in der Screen Shell
-```
-harry@testbox:~$ cd ~/mffbashbot
-harry@testbox:~/mffbashbot$ screen -t FarmName2 ./mffbashbot.sh FarmName2
-harry@testbox:~/mffbashbot$ screen -t FarmName3 ./mffbashbot.sh FarmName3
-harry@testbox:~/mffbashbot$ ./mffbashbot.sh FarmName1
-```
-Hin und herschalten zwischen den Farmen kann man u.a. mit STRG-A, und dann die
+Hin- und herschalten zwischen den Farmen kann man u.a. mit STRG-A, und dann der
 Leertaste.
 
 ## Steuerelemente des Bots (GUI im Browser)
 
 Die Anmeldung in der GUI schaut Serverseitig, wie viele Farmen unterhalb
 ~/mffbashbot definiert sind, und bietet diese zu Anmeldung per Pull-Down Menü an.
+
+Das Hinzufügen einer Farm erledigt man durch Klick auf den "+ Farm" Knopf.
 
 Die GUI ist relativ selbsterklärend (z.B. durch Mouse-Over Text).
 Eine Position ist schnell beschrieben:
