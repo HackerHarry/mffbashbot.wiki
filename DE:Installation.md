@@ -18,8 +18,13 @@ wget https://raw.githubusercontent.com/HackerHarry/mffbashbot/master/install.sh
 chmod +x install.sh
 ./install.sh
 ```
+oder, falls Du Dich heute mutig fühlst, benutze diesen Einzeiler:
+```
+bash -c "$(wget https://raw.githubusercontent.com/HackerHarry/mffbashbot/master/install.sh -O -)"
+```
 Ab hier erledigt das heruntergeladene Skript einige Arbeit.
-Ein Assistent führt durch die Ersteinrichtung des Bots.
+Füge nach Abschluss der Installation Farmen in Deinem Browser hinzu.
+Verwende hierzu die u.a. localhost-Adresse.
 
 Solltest Du die config.ini von Hand anpassen ist darauf zu achten, dass die
 Leerschritte vor und nach dem Gleichheitszeichen erhalten bleiben. Das erste
@@ -32,22 +37,15 @@ Wie man den Bot startet, steht im [Manual](https://github.com/HackerHarry/mffbas
 Die GUI zum steuern des Bots erreichst Du dort, wo Dein lighttpd Webserver
 läuft. Dort unter http://IP-oder-Hostname/mffbashbot/ oder wenn er auf Deinem
 lokalen Rechner läuft http://localhost/mffbashbot/
-
-Wenn Du mehr als eine Farm betreiben möchtest, kannst Du das selbstverständlich
-tun. Dazu kopierst Du einfach eine vorhandene Farm als Vorlage für die neue
-Farm. Im folgenden Beispiel ist der Name der neuen Farm 'inge05' :
-```
-harry@testbox:~$ cd ~/mffbashbot
-harry@testbox:~/mffbashbot$ cp -a dummy/ inge05
-```
 ***
 ### B)
 Getestet unter Windows 7 SP1 x86 und Windows 10 x64
 
 Lade eines der [Setup-Programme](https://github.com/HackerHarry/mffbashbot/releases) herunter und starte es.<br>
 Im Verlauf der Installation wird Cygwin, die Basis des Bots, installiert.
-Anschliessend wird der Bot innerhalb Cygwin installiert, dann führt ein Assistent
-durch die Ersteinrichtung des Bots.
+Anschliessend wird der Bot innerhalb Cygwin installiert.
+Füge nach Abschluss der Installation Farmen in Deinem Browser hinzu.
+Verwende hierzu die u.a. Adresse.
 
 Über die passenden Ikonen im Startmenü oder auf dem Desktop kann der Bot
 gestartet und gesteuert werden.
@@ -58,8 +56,6 @@ Zum manuellen Einstellen von Passwort, Servernummer, etc. siehe Hinweise im
 Linux-Installationsbereich.
 
 Hinweise zum Starten des Bots stehen im [Manual](https://github.com/HackerHarry/mffbashbot/wiki/DE:Manual).
-
-Wer mehrere Farmen betreiben will, findet ebenfalls im [Manual](https://github.com/HackerHarry/mffbashbot/wiki/DE:Manual) wertvolle Infos.
 ***
 ### C)
 Getestet unter Windows 10 x64 Version 1703 Build 15063.0
