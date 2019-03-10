@@ -1,4 +1,4 @@
-## History of Harry's My Free Farm Bash Bot
+## History of My Free Farm Bash Bot
 
 | who | when | version | what |
 |:---:| ---- |:-------:| ---- |
