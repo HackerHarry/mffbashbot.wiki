@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| ---- |:-------:| ---- |
+| HB | 10.03.2019 | v2.51 | change product name |
 | HB | 20.01.2019 | v2.50 | insert-multiplier, re-worked install procedure, add farm from GUI, use screen to host bot(s), code cosmetics |
 | HB | 03.01.2019 | v2.48 | resolve issues #24 and #25 |
 | HB | 30.12.2018 | v2.47 | resolve issue #23, code cosmetics |
