@@ -129,12 +129,17 @@ Butterflies are fed automagically. Make sure you have enough food for the
 animals, 'cause the bot won't. The feeding stops by you sending the butterfly
 to the larger compound. Eggs are **not** bought automatically.
 
-Cow races can be started without user-interaction. Use the appropriate option
-from the options menu. Exclude cows ranked 1st if you wish. Environmental
+Cow training races can be started without user-interaction. Use the appropriate
+option from the options menu. Exclude cows ranked 1st if you wish. Environmental
 conditions (heat, rain, mud...) are taken into account. Prior to the race, the
 bot tries to put benificial equipment on the race cow. These may be items
 you bought using coins. If nothing suitable is found, the bot tries to buy
 non-coin equipment for you.
+
+Cow PvP races can be controlled using a queue in Pondsville.
+Just select the slots you want to send to the PvP race. The bot won't act until
+two hours before the race. It will then equip and (if needed) buy equipment, and
+sign your cow up for the race.
 
 If you want to help produce stuff for a guild job, you first need to feed
 or provide the proper goods from the guilds' stock to a position. After that,
