@@ -142,13 +142,19 @@ vorhanden ist; den Bot kümmert es nämlich nicht. Die Fütterung wird durch
 Überführung des Tieres ins Aussengehege beendet. Eier werden **nicht** automatisch
 gekauft.
 
-Kuhrennen können automatisiert über die Optionen gestartet werden. Kühe, die
-bereits Rang eins erreicht haben, können wahlweise vom Rennen ausgeschlossen
-werden. Dabei werden die Rennbedingungen (Hitze, Regen, Schlamm, ...)
-berücksichtigt und es wird versucht, der Rennkuh vorteilhafte
+Kuh-Trainingsrennen können automatisiert über die Optionen gestartet werden.
+Kühe, die bereits Rang eins erreicht haben, können wahlweise vom Rennen
+ausgeschlossen werden. Dabei werden die Rennbedingungen (Hitze, Regen, Schlamm,
+...) berücksichtigt und es wird versucht, der Rennkuh vorteilhafte
 Ausrüstungsgegenstände an Kopf, Körper und Hufen anzulegen. Das können auch
 Coins-Gegenstände sein. Ist nichts passendes vorhanden, versucht der Bot
 Gegenstände nachzukaufen, die keine Coins kosten.
+
+PvP Kuhrennen können über eine Warteschlange in Teichlingen kontrolliert werden.
+Wähle einfach die Slots aus, die Du ins Rennen schicken möchtest. Der Bot wird
+frühestens zwei Stunden vor dem Rennen aktiv. Er wird Deine Kuh dann ausrüsten,
+sofern erforderlich Ausrüstungsgegenstände nachkaufen, und die Kuh am Rennen
+anmelden.
 
 Material, das für Klub-Aufträge hergestellt werden soll, wird vom Bot dann als
 Klub-Auftrag behandelt, wenn vom Spieler zuvor Material für den Klub-Auftrag
