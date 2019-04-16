@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| ---- |:-------:| ---- |
+| HB | 16.04.2019 | v2.54 | new option: handling of calendar event |
 | HB | 03.04.2019 | v2.53 | bugfix PvP cow race |
 | HB | 17.03.2019 | v2.52 | new feature: PvP cow race |
 | HB | 10.03.2019 | v2.51 | change product name |
