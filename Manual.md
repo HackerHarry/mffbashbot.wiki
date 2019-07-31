@@ -153,6 +153,9 @@ left-to-right order. Fertilising machines can not be automated by the bot.
 If your harvesting device uses up all its durability, the bot will try and buy
 a new one. Careful: This might cost Coins!
 
+Only the first four slots of the fruit stand (Roadside Stand) are supported.
+Don't forget to activate a slot at least once, so the bot can take over.
+
 The Lucky Donkey Luke is collected (if selected) upon every bot (re)start,
 and afterwards every 24 hrs.
 
