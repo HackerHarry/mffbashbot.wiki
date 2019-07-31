@@ -167,6 +167,9 @@ Ein automatisierter Einsatz von Dünge-Maschinen ist nicht vorgesehen.
 Wenn das gewählte Erntegerät aufgebraucht ist, versucht der Bot ein neues
 Gerät der selben Art zu kaufen. Vorsicht: Das könnte Coins kosten!
 
+Nur die ersten vier Slots des Obststandes werden bedient.
+Nicht vergessen, einen Slot zu aktivieren, damit der Bot übernehmen kann.
+
 Waltraud wird, sofern selektiert, bei jedem (Neu)Start des Bots, danach alle
 24 Std. aktiviert.
 
