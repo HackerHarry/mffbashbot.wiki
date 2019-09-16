@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| ---- |:-------:| ---- |
+| HB | 16.09.2019 | v2.56 | resolve issues #26 and #27 |
 | HB | 31.07.2019 | v2.55 | auto-removal of PvP cow equipment, new feature: fruit stall |
 | HB | 16.04.2019 | v2.54 | new option: handling of calendar event |
 | HB | 03.04.2019 | v2.53 | bugfix PvP cow race |
