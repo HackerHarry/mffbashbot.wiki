@@ -169,3 +169,5 @@ The farm name has to be unique. This means server independently unique.
 
 The update handler only looks for a new version upon login from the GUI.
 A re-login every now and then can be helpful.
+
+If you change a farms' password, make sure to **restart the bot** for that particular farm.
