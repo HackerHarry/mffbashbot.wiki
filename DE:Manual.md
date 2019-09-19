@@ -183,3 +183,5 @@ Ein Farmname muss für den Bot eindeutig sein; auch über Servergrenzen hinweg.
 
 Die Update-Funktion schaut _nur_ bei Anmeldung an die GUI nach einer neuen
 Version. Es schadet also nicht, sich hin und wieder neu anzumelden.
+
+Wird ein Farm-Passwort geändert ist es erforderlich den Bot für diese Farm **neu zu starten**.
