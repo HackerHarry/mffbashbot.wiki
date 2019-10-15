@@ -113,7 +113,7 @@ notwendig wäre. Dieses Verhalten lässt sich ohne Eingriff in den Code nicht
 Der Auto-Transport weg von den Farmen fünf/sechs beschränkt sich auf die
 Dinge, die dort angebaut werden können.
 
-Der Auto-Transport ZU den Farmen fünf/sechs (zu finden in Teichlingen) findet
+Der Auto-Transport ZU den Farmen fünf/sechs/sieben (zu finden in Teichlingen) findet
 unter folgenden Bedingungen statt:
 - Die Kapazität des gewählten Fahrzeuges ist exakt ausgenutzt
 oder
