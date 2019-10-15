@@ -103,7 +103,7 @@ This behaviour cannot be altered without changing the code.
 Auto-Transport off farms five/six is limited to the items that can be grown
 there.
 
-Auto-Transport TO farms five/six (can be found in Pondsville) takes place if
+Auto-Transport TO farms five/six/seven (can be found in Pondsville) takes place if
 one of these conditions is met:
 - The vehicles capacity is exhausted (exactly)
 or
