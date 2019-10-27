@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| ---- |:-------:| ---- |
+| HB | 27.10.2019 | v2.58 | removed quick-planting option for mega field, updated product list, optimised auto-transport, more minor changes |
 | HB | 11.10.2019 | v2.57 | support for farm 7, minor changes |
 | HB | 16.09.2019 | v2.56 | resolve issues #26 and #27 |
 | HB | 31.07.2019 | v2.55 | auto-removal of PvP cow equipment, new feature: fruit stall |
