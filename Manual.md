@@ -65,6 +65,7 @@ A station is described as follows:
 The pull-down menu at the top lets you choose items, that can be used at
 that particular position. Underneath that, you can find the buttons used
 to add or delete items to/from the queue, which can be found at the bottom.
+Double-clicking the delete icon removes everything from the queue.
 
 Please note, that you need to fill in TWO text boxes with the stables.
 The bot needs to know how many grain, corn, ... need to be fed.
@@ -111,9 +112,10 @@ or
 or
 - The bot encounters a "Sleep" with at least one slot in use<br>
 
-CAUTION: If you overload the vehicle, it will stay on farm one!<br>
+The vehicle gets sent back to the main farm for as long as "Sleep" is **not** the topmost item.<br>
 If "Sleep" is the only item in the transport-queue, the vehicle gets sent back
-emtpy.
+emtpy to farm five/six/seven.<br>
+CAUTION: If you overload the vehicle, it will stay on farm one!
 
 Flower arrangements on display will be watered automatically, exept those
 that don't need (any more) water.
