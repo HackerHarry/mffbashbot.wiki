@@ -72,8 +72,8 @@ Das Hinzufügen einer Farm erledigt man durch Klick auf den "+ Farm" Knopf.
 Die GUI ist relativ selbsterklärend (z.B. durch Mouse-Over Text).
 Eine Position ist schnell beschrieben:
 Oben, in einem Pull-Down Menü, sind die Auswahlmöglichkeiten für die Position
-bereitgestellt. Daruter befinden sich Knöpfe, mit denen man Elemente in der
-darunterliegende Warteschlange(n) manipulieren kann.
+bereitgestellt. Darunter befinden sich Knöpfe, mit denen man Elemente in der
+darunterliegende Warteschlange(n) manipulieren kann. Ein Doppelklick auf die "Löschen" Ikone leert die gesamte Warteschlange.
 
 Was man für die Ställe wissen sollte, ist, dass immer mit angegeben werden muss,
 wieviel man an die Tiere verfüttern will. Ställe haben ZWEI Eingabefelder.
@@ -121,9 +121,10 @@ oder
 oder
 - Nach Belegung mind. eines Ladeplatzes trifft der Bot auf ein "Sleep"<br>
 
-ACHTUNG: Wenn das Fahrzeug überladen wird, bleibt es auf Farm eins stehen!
+Das Fahrzeug wird, solange "Sleep" **nicht** das oberste Element in der Warteschlange ist, zurück zur Farm eins geschickt.
 Wenn in der Transport-Warteschlange nur ein "Sleep" steht, wir das Fahrzeug
-leer zurückgeschickt.
+leer zur Farm fünf/sechs/sieben geschickt.<br>
+ACHTUNG: Wenn das Fahrzeug überladen wird, bleibt es auf Farm eins stehen!
 
 Ausgestellte Gestecke auf dem Bauernmarkt, werden automatisch gegossen.
 Ausgenommen sind Gestecke, die kein Wasser (mehr) benötigen.
