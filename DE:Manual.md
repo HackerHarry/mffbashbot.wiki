@@ -133,10 +133,8 @@ Der Bot bedient den Teilnehmer eines (laufenden) "Wettmampfens" sofern die passe
 Belohnungen hingegen werden automatisch eingesammelt. Auch die Kassenauswertung erfolgt
 automatisiert.
 
-Tiere in der Tierklinik werden ebenfalls während eines laufenden Behandlungs-
-zyklus automatisch geheilt. Hierbei werden nur die Tinkturen verwendet, die
-die schnellste Heilung bringen und keine Coins kosten.
-Ein Autostart der Praxis erfolgt **nicht**.
+Tiere in der Tierklinik werden ebenfalls während eines laufenden Behandlungszyklus automatisch geheilt. 
+Hierbei werden nur die Tinkturen verwendet, die die schnellste Heilung bringen und keine Coins kosten.
 
 Schmetterlinge werden automatisch gefüttert. Stelle sicher, dass genug Futter
 vorhanden ist; den Bot kümmert es nämlich nicht. Die Fütterung wird durch
