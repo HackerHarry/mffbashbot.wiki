@@ -125,7 +125,6 @@ However, rewards will be collected automatically as well as the cash desk bonus.
 
 Animals treated at the veterinary clinic, will be cured automagically.
 Only those tinctures are used, that don't cost coins and heal the quickest.
-The veterinary clinic can **not** be auto-started.
 
 Butterflies are fed automagically. Make sure you have enough food for the
 animals, 'cause the bot won't. The feeding stops by you sending the butterfly
