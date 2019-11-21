@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| ---- |:-------:| ---- |
+| HB | 21.11.2019 | v2.59 | new feature: auto-buy goods from merchant, code cosmetics |
 | HB | 27.10.2019 | v2.58 | removed quick-planting option for mega field, updated product list, optimised auto-transport, more minor changes |
 | HB | 11.10.2019 | v2.57 | support for farm 7, minor changes |
 | HB | 16.09.2019 | v2.56 | resolve issues #26 and #27 |
