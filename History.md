@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| ---- |:-------:| ---- |
+| HB | 19.01.2020 | v2.61 | updated Bulgarian translation (thanks Tooway) |
 | HB | 31.12.2019 | v2.60 | Polish translation (untested, thanks to mistgold!), minor fixes and changes |
 | HB | 21.11.2019 | v2.59 | new feature: auto-buy goods from merchant, code cosmetics |
 | HB | 27.10.2019 | v2.58 | removed quick-planting option for mega field, updated product list, optimised auto-transport, more minor changes |
