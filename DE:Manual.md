@@ -2,8 +2,8 @@
 
 Grundsätzlich tut der Bot erst dann etwas, wenn der Mensch vorher etwas
 gestartet hat. Die Idee dahinter ist, dass der Bot **eine Arbeitserleichterung**
-sein soll. Der Bot soll dem Spieler dabei nicht das komplette Spiel
-automatisieren.
+sein soll; so dass der Spieler das Spiel genießen kann, indem er etwa 10 bis
+30 Minuten pro Tag investiert.
 
 Den Bot interessiert es grundsätzlich nicht, ob der Benutzer einen Fehler
 bei seinem Spiel macht. Wenn der Spieler beispielsweise einen Acker mit Mais
