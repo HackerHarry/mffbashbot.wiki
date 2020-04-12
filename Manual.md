@@ -1,7 +1,8 @@
 ## Basics
 
 This bot will basically do something for you, after you've started something.
-The idea is to **support the player play the game**, not to automate everything.
+The idea is to **support the player play the game**, so the player can enjoy
+playing the game by investing around 10 to 30 minutes a day.
 
 The bot doesn't care about the player making mistakes.
 If you want to seed corn, but don't have enough corn in stock, the bot will
