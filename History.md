@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| ---- |:-------:| ---- |
+| HB | 19.05.2020 | v2.64 | new products |
 | HB | 11.04.2020 | v2.63 | adjust factory processing, check for available goods on mega field (issue #28), automatic planting of flower arrangements, auto-transport to farm 7, cosmetic changes |
 | HB | 04.03.2020 | v2.62 | minor changes |
 | HB | 19.01.2020 | v2.61 | updated Bulgarian translation (thanks Tooway) |
