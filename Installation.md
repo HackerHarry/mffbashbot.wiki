@@ -52,7 +52,7 @@ The address is http://localhost/mffbashbot/
 For manual configuration of the password, server-no. and language, see the
 notes in the Linux-install section.
 
-The [manual](https://github.com/HackerHarry/mffbashbot/wiki/Manual) gives you an insight on how to start the bot.
+The [manual](https://github.com/HackerHarry/mffbashbot/wiki/Manual) gives you a deeper insight on how to start the bot.
 ***
 ### C)
 Tested on Windows 10 x64 Version 1703 Build 15063.0
