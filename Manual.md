@@ -158,6 +158,9 @@ a new one. Careful: This might cost Coins!
 Only the first four slots of the fruit stand (Roadside Stand) are supported.
 Don't forget to activate a slot at least once, so the bot can take over.
 
+Rosy will only be sent shopping if all required goods are available in
+sufficient quantity.
+
 The Lucky Donkey Luke is collected (if selected) upon every bot (re)start,
 and afterwards every 24 hrs.
 
