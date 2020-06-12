@@ -169,6 +169,9 @@ Gerät der selben Art zu kaufen. Vorsicht: Das könnte Coins kosten!
 Nur die ersten vier Slots des Obststandes werden bedient.
 Nicht vergessen, einen Slot zu aktivieren, damit der Bot übernehmen kann.
 
+Rosi wird nur dann einkaufen geschickt, wenn alle geforderten Waren in
+ausreichender Menge vorhanden sind.
+
 Waltraud wird, sofern selektiert, bei jedem (Neu)Start des Bots, danach alle
 24 Std. aktiviert.
 
