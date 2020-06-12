@@ -55,7 +55,7 @@ Firefox) konfigurieren. Die Adresse lautet http://localhost/mffbashbot/
 Zum manuellen Einstellen von Passwort, Servernummer, etc. siehe Hinweise im
 Linux-Installationsbereich.
 
-Hinweise zum Starten des Bots stehen im [Manual](https://github.com/HackerHarry/mffbashbot/wiki/DE:Manual).
+Weitere Hinweise zum Starten des Bots stehen im [Manual](https://github.com/HackerHarry/mffbashbot/wiki/DE:Manual).
 ***
 ### C)
 Getestet unter Windows 10 x64 Version 1703 Build 15063.0
