@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| ---- |:-------:| ---- |
+| HB | 04.07.2020 | v2.66 | bug fixes (issues #34 and #35) |
 | HB | 12.06.2020 | v2.65 | infinite quest (Rosy), code cosmetics |
 | HB | 19.05.2020 | v2.64 | new products |
 | HB | 11.04.2020 | v2.63 | adjust factory processing, check for available goods on mega field (issue #28), automatic planting of flower arrangements, auto-transport to farm 7, cosmetic changes |
