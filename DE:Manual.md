@@ -137,9 +137,11 @@ Tiere in der Tierklinik werden ebenfalls während eines laufenden Behandlungszyk
 Hierbei werden nur die Tinkturen verwendet, die die schnellste Heilung bringen und keine Coins kosten.
 
 Schmetterlinge werden automatisch gefüttert. Stelle sicher, dass genug Futter
-vorhanden ist; den Bot kümmert es nämlich nicht. Die Fütterung wird durch
-Überführung des Tieres ins Aussengehege beendet. Eier werden **nicht** automatisch
-gekauft.
+vorhanden ist. Unter dem "Schmetterlinge" Knopf können Schmetterlingseier zum Kauf
+markiert werden. Der Bot unternimmt pro Durchlauf maximal 10 Kaufversuche pro Slot.
+**Vorsicht**: Das kann schnell viele kT verbrauchen! Automatisch gekaufte Eier werden
+gefüttert bis eine Stufe **vor** der minimalen Blütenausbeute erreicht ist, anschliessend
+wird der Schmetterling ins große Gehege entlassen.
 
 Kuh-Trainingsrennen können automatisiert über die Optionen gestartet werden.
 Kühe, die bereits Rang eins erreicht haben, können wahlweise vom Rennen
@@ -151,7 +153,7 @@ Gegenstände nachzukaufen, die keine Coins kosten.
 
 PvP Kuhrennen können über eine Warteschlange in Teichlingen kontrolliert werden.
 Wähle einfach die Slots aus, die Du ins Rennen schicken möchtest. Der Bot wird
-frühestens zwei Stunden vor dem Rennen aktiv. Er wird Deine Kuh dann ausrüsten,
+frühestens 90 Minuten vor dem Rennen aktiv. Er wird Deine Kuh dann ausrüsten,
 sofern erforderlich Ausrüstungsgegenstände nachkaufen, und die Kuh am Rennen
 anmelden.
 
@@ -165,6 +167,14 @@ Geforderte Waren auf dem Güterhof werden von links nach rechts abgearbeitet.
 Ein automatisierter Einsatz von Dünge-Maschinen ist nicht vorgesehen.
 Wenn das gewählte Erntegerät aufgebraucht ist, versucht der Bot ein neues
 Gerät der selben Art zu kaufen. Vorsicht: Das könnte Coins kosten!
+
+Der Angler kann über die passenden Optionen automatisch angeln geschickt werden.
+Nicht-Coin Anglerausrüstungen werden automatisch nachgekauft.
+Die Optionen erlauben ausserdem, ein bestimmtes Futter bevorzugt zu produzieren.
+Geprüft wird nur, ob genügend zur Herstellung geforderte Dinge in der
+Fundkiste vorhanden sind. Dieses Futter wird dann vor allen in der Warteschlange
+stehenden Elementen erzeugt und die Warteschlange wird **nicht** aktualisiert.
+
 
 Nur die ersten vier Slots des Obststandes werden bedient.
 Nicht vergessen, einen Slot zu aktivieren, damit der Bot übernehmen kann.
@@ -180,6 +190,9 @@ Baum fest - An dem in der oberen linken Ecke. Misch-Anpflanzungen kann der Bot
 also nicht abhandeln.
 
 Power-Ups können in Teichlingen über zwei Warteschlangen aktiviert werden.
+
+Die Lagerverwaltung wird nur dann aktiv, sofern von einer nachzukaufenden Ware
+mindest ein Stück vorhanden ist.
 
 Ein Farmname muss für den Bot eindeutig sein; auch über Servergrenzen hinweg.
 
