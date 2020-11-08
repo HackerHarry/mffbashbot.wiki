@@ -173,7 +173,7 @@ Nicht-Coin Anglerausrüstungen werden automatisch nachgekauft.
 Die Optionen erlauben ausserdem, ein bestimmtes Futter bevorzugt zu produzieren.
 Geprüft wird nur, ob genügend zur Herstellung geforderte Dinge in der
 Fundkiste vorhanden sind. Dieses Futter wird dann vor allen in der Warteschlange
-stehenden Elementen erzeugt und die Warteschlange **nicht** aktualisiert.
+stehenden Elementen erzeugt. Die Warteschlange in diesem Fall **nicht** aktualisiert.
 
 
 Nur die ersten vier Slots des Obststandes werden bedient.
