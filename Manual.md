@@ -127,9 +127,11 @@ However, rewards will be collected automatically as well as the cash desk bonus.
 Animals treated at the veterinary clinic, will be cured automagically.
 Only those tinctures are used, that don't cost coins and heal the quickest.
 
-Butterflies are fed automagically. Make sure you have enough food for the
-animals, 'cause the bot won't. The feeding stops by you sending the butterfly
-to the larger compound. Eggs are **not** bought automatically.
+Butterflies are fed automagically. Make sure you have enough food.
+Use the "Butterflies" button to choose which eggs to buy. 
+Each iteration the bot tries to buy a desired egg max 10 times per slot. Danger: This can easily eat up your pD!
+Automatically bought eggs will be fed until one step before the minimum blossom yield is reached.
+After that, the butterfly gets sent to the larger compound.
 
 Cow training races can be started without user-interaction. Use the appropriate
 option from the options menu. Exclude cows ranked 1st if you wish. Environmental
@@ -140,7 +142,7 @@ non-coin equipment for you.
 
 Cow PvP races can be controlled using a queue in Pondsville.
 Just select the slots you want to send to the PvP race. The bot won't act until
-two hours before the race. It will then equip and (if needed) buy equipment, and
+90 mins before the race. It will then equip and (if needed) buy equipment, and
 sign your cow up for the race.
 
 If you want to help produce stuff for a guild job, you first need to feed
@@ -154,6 +156,12 @@ Required goods at the vehicle hall (mega field) will be worked on in a
 left-to-right order. Fertilising machines can not be automated by the bot.
 If your harvesting device uses up all its durability, the bot will try and buy
 a new one. Careful: This might cost Coins!
+
+Make the fisherman do his job by using the options. Non-coin fishing gear is bought automatically once exhausted.
+You can also set an option to preferring the production of a certain fishing food.
+The bot only looks if there's enough needed items in the trove, then proceeds to producing that
+food before all other elements in the queue. The queue is not updated if a preferred item
+is produced.
 
 Only the first four slots of the fruit stand (Roadside Stand) are supported.
 Don't forget to activate a slot at least once, so the bot can take over.
