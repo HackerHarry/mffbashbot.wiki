@@ -192,7 +192,7 @@ also nicht abhandeln.
 Power-Ups können in Teichlingen über zwei Warteschlangen aktiviert werden.
 
 Die Lagerverwaltung wird nur dann aktiv, sofern von einer nachzukaufenden Ware
-mindest ein Stück vorhanden ist.
+mindestens ein Stück vorhanden ist.
 
 Ein Farmname muss für den Bot eindeutig sein; auch über Servergrenzen hinweg.
 
