@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| ---- |:-------:| ---- |
+| HB | 14.11.2020 | v2.68 | bug fixes (issues #40 and #41) |
 | HB | 08.11.2020 | v2.67 | add cow racing slots, resolve issues #37 and #38, new feature: auto-buy butterfly eggs, reduce PvP sign-up time threshold, new feature: fishing and fishing production, code cosmetics |
 | HB | 04.07.2020 | v2.66 | bug fixes (issues #34 and #35) |
 | HB | 12.06.2020 | v2.65 | infinite quest (Rosy), code cosmetics |
