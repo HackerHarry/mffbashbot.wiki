@@ -166,7 +166,7 @@ gewählt hat, wird vom Acker automatisch für den Klub-Auftrag produziert.
 Geforderte Waren auf dem Güterhof werden von links nach rechts abgearbeitet.
 Ein automatisierter Einsatz von Dünge-Maschinen ist nicht vorgesehen.
 Wenn das gewählte Erntegerät aufgebraucht ist, versucht der Bot ein neues
-Gerät der selben Art zu kaufen. Vorsicht: Das könnte Coins kosten!
+Gerät der selben Art zu kaufen, solange dieses keine Coins kostet.
 
 Der Angler kann über die passenden Optionen automatisch angeln geschickt werden.
 Nicht-Coin Anglerausrüstungen werden automatisch nachgekauft.
