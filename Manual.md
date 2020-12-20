@@ -155,7 +155,7 @@ further intervention.
 Required goods at the vehicle hall (mega field) will be worked on in a
 left-to-right order. Fertilising machines can not be automated by the bot.
 If your harvesting device uses up all its durability, the bot will try and buy
-a new one. Careful: This might cost Coins!
+a new one, provided it's a non-coin item.
 
 Make the fisherman do his job by using the options. Non-coin fishing gear is bought automatically once exhausted.
 You can also set an option to preferring the production of a certain fishing food.
