@@ -2,7 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
-| HB | tba | v2.70 | remove weeds on fields on demand, prevent log stock overflow, transport off farm 7, cosmetic changes |
+| HB | 29.01.2021 | v2.70 | remove weeds on fields on demand, prevent log stock overflow, transport off farm 7, bug fix, cosmetic changes |
 | HB | 20.12.2020 | v2.69 | PvP cow race auto-start (queue removed), prevent purchase of coin items on megafield, bug fixes, cosmetic changes |
 | HB | 14.11.2020 | v2.68 | bug fixes (issues #40 and #41) |
 | HB | 08.11.2020 | v2.67 | add cow racing slots, resolve issues #37 and #38, new feature: auto-buy butterfly eggs, reduce PvP sign-up time threshold, new feature: fishing and fishing production, code cosmetics |
