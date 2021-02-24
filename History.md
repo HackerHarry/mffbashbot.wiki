@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
+| HB | 24.02.2021 | v2.72 | bug fixes (issues #54 and #55) |
 | HB | 09.02.2021 | v2.71 | quick fix for non-refilling roadside stand |
 | HB | 29.01.2021 | v2.70 | remove weeds on fields on demand, prevent log stock overflow, transport off farm 7, bug fix, cosmetic changes |
 | HB | 20.12.2020 | v2.69 | PvP cow race auto-start (queue removed), prevent purchase of coin items on megafield, bug fixes, cosmetic changes |
