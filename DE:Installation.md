@@ -44,6 +44,7 @@ Getestet unter Windows 7 SP1 x86 und Windows 10 x64
 Lade eines der [Setup-Programme](https://github.com/HackerHarry/mffbashbot/releases) herunter und starte es.<br>
 Im Verlauf der Installation wird Cygwin, die Basis des Bots, installiert.
 Anschliessend wird der Bot innerhalb Cygwin installiert.
+Windows könnte im Verlauf der Installation danach fragen, ob `lighttpd.exe` durch die Firewall gelassen werden darf. Dies bitte erlauben.
 Füge nach Abschluss der Installation Farmen in Deinem Browser hinzu.
 Verwende hierzu die u.a. Adresse.
 
