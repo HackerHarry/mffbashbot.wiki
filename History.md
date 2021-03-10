@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
+| HB | 10.03.2021 | v2.73 | add roadside stand 2, resolve issue #57, add goods for transport to farms 5-7 |
 | HB | 24.02.2021 | v2.72 | bug fixes (issues #54 and #55) |
 | HB | 09.02.2021 | v2.71 | quick fix for non-refilling roadside stand |
 | HB | 29.01.2021 | v2.70 | remove weeds on fields on demand, prevent log stock overflow, transport off farm 7, bug fix, cosmetic changes |
