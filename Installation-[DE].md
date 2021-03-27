@@ -15,7 +15,7 @@ Das kannst Du im Browser unter der Adresse [http://localhost/mffbashbot/](http:/
 Benutze dazu einfach den `+ Farm` Knopf. Der Bot wird im Browser auch konfiguriert.
 
 Über die passenden Ikonen im Startmenü oder auf dem Desktop kann der Bot
-gestartet und gesteuert werden.<br>
+gestartet und gesteuert werden.
 
 Zum manuellen Einstellen von Passwort, Servernummer, etc. siehe Hinweise im
 Linux-Installationsbereich.
