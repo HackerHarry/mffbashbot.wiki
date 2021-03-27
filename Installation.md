@@ -9,7 +9,7 @@ Donwload and start one of the [setup](https://github.com/HackerHarry/mffbashbot/
 Cygwin, the basis for the bot, will be installed during setup.
 Windows might ask you if it's OK to allow `lighttpd.exe` through your Firewall. **Please permit that**.
 After installation, you can tell the bot which farms to process.<br>
-Using your browser. surf to [http://localhost/mffbashbot/](http://localhost/mffbashbot/) and<br>
+Using your browser. surf to [http://localhost/mffbashbot/](http://localhost/mffbashbot/) and
 simply use the `+ Farm` Button. You can also configure the bot using a browser.
 
 You can start or control the bot using the appropriate icons on your desktop
@@ -38,8 +38,8 @@ or, if you're feeling keen today, paste this one-liner into your terminal
 ```
 bash -c "$(wget https://raw.githubusercontent.com/HackerHarry/mffbashbot/master/install.sh -O -)"
 ```
-This script does most of the work for you. Please mind, the used web server **lighttpd** will be using port 80. If port 80 is already occupied by another servivce, let's hope you can relocate one of the services
-.
+This script does most of the work for you. Please mind, the used web server **lighttpd** will be using port 80. If port 80 is already occupied by another servivce, let's hope you can relocate one of them.
+
 After installation, use your browser to add farms using the localhost address mentioned below and the `+ Farm` button.
 
 If you need to make manual changes to the config.ini, make sure to leave the
@@ -58,8 +58,7 @@ http://localhost/mffbashbot/
 Tested on Windows 10 x64 Version 1703
 
 The [WSL](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux) installation won't be covered here.
-There are several useful guides on the internet that'll help you install the
-Bash on Windows, like [this](https://docs.microsoft.com/en-us/windows/wsl/install-win10) one.
+There are several useful guides on the internet that'll help you install it, like [this](https://docs.microsoft.com/en-us/windows/wsl/install-win10) one.
 
 The WSL version 1 should suffice.
 
