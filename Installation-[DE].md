@@ -1,8 +1,8 @@
-* [Windows (mit Cygwin)](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#windows-mit-cygwin)<br>
+* [Windows mit Cygwin](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#windows-mit-cygwin)<br>
 * [Debian-basierte GNU/Linux Distributionen](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Debian-basierte-GNULinux-Distributionen)<br>
 * [Windows 10 Subsystem für Linux](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Windows-10-Subsystem-für-Linux)<br>
 
-### Windows (mit Cygwin)
+### Windows mit Cygwin
 Getestet unter Windows 7 SP1 x86 und Windows 10 x64
 
 Lade eines der [Setup-Programme](https://github.com/HackerHarry/mffbashbot/releases) herunter und starte es.<br>
