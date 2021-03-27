@@ -1,6 +1,6 @@
-* [Windows (mit Cygwin)](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Windows)<br>
-* [Debian-basierte GNU/Linux Distributionen](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Debian-basierte)<br>
-* [Bash auf Windows 10](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Bash)<br>
+* [Windows (mit Cygwin)](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#windows-mit-cygwin)<br>
+* [Debian-basierte GNU/Linux Distributionen](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Debian-basierte-GNU/Linux-Distributionen)<br>
+* [Bash auf Windows 10](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Bash-auf-Windows-10)<br>
 
 ### Windows (mit Cygwin)
 Getestet unter Windows 7 SP1 x86 und Windows 10 x64
