@@ -58,7 +58,7 @@ läuft. Dort unter http://&lt;IP oder Hostname&gt;/mffbashbot/ oder wenn er auf 
 lokalen Rechner läuft http://localhost/mffbashbot/
 ***
 ### Windows 10 Subsystem für Linux
-[WSL](https://de.wikipedia.org/wiki/Windows-Subsystem_f%C3%BCr_Linux)
+[WSL](https://de.wikipedia.org/wiki/Windows-Subsystem_f%C3%BCr_Linux)<br>
 Getestet unter Windows 10 x64 Version 1703
 
 Die Installation der Bash wird hier nicht erklärt.
