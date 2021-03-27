@@ -54,7 +54,7 @@ Im Prinzip ist der Bot nun fertig installiert.
 Wie man den Bot startet, steht im [Manual](https://github.com/HackerHarry/mffbashbot/wiki/DE:Manual).
 
 Die GUI zum steuern des Bots erreichst Du dort, wo Dein lighttpd Webserver
-läuft. Dort unter http://<IP oder Hostname>/mffbashbot/ oder wenn er auf Deinem
+läuft. Dort unter http://&lt;IP oder Hostname&gt;/mffbashbot/ oder wenn er auf Deinem
 lokalen Rechner läuft http://localhost/mffbashbot/
 ***
 ### Bash auf Windows 10
