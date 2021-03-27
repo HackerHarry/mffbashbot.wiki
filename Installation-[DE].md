@@ -58,16 +58,16 @@ läuft. Dort unter http://&lt;IP oder Hostname&gt;/mffbashbot/ oder wenn er auf 
 lokalen Rechner läuft http://localhost/mffbashbot/
 ***
 ### Windows 10 Subsystem für Linux
-[WSL](https://de.wikipedia.org/wiki/Windows-Subsystem_f%C3%BCr_Linux)<br>
+
 Getestet unter Windows 10 x64 Version 1703
 
-Die Installation der Bash wird hier nicht erklärt.
+Die Installation der [WSL](https://de.wikipedia.org/wiki/Windows-Subsystem_f%C3%BCr_Linux) wird hier nicht erklärt.
 Es gibt zahlreiche Anleitungen im Internet, welche die Installation
 anschaulich darstellen. Zum Beispiel [hier](https://goneuland.de/windows-10-subsystem-fuer-linux-wsl-2-installieren/) oder [hier](https://windows-love.de/2019/11/27/anleitung-wsl-installation-und-verwendung-unter-windows-10/).
 
 In meinen Tests gab es die WSL 2 noch nicht; die WSL 1 sollte demnach ausreichen.
 
-Sobald die Bash installiert ist, starte sie und fahre fort bei [Debian-basierte GNU/Linux Distributionen](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Debian-basierte-GNULinux-Distributionen).
+Sobald das WSL installiert ist, starte es und fahre fort bei [Debian-basierte GNU/Linux Distributionen](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Debian-basierte-GNULinux-Distributionen).
 
 Hinweis: Der lighttpd Server startet nicht automatisch zusammen mit der Bash.
 Du mußt also ggf. einen Befehl wie<br>
