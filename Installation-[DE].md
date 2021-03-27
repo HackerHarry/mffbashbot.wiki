@@ -1,6 +1,6 @@
 * [Windows (mit Cygwin)](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#windows-mit-cygwin)<br>
 * [Debian-basierte GNU/Linux Distributionen](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Debian-basierte-GNULinux-Distributionen)<br>
-* [Bash auf Windows 10](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Bash-auf-Windows-10)<br>
+* [Bash auf Windows 10](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Windows-10-Subsystem-fr-Linux)<br>
 
 ### Windows (mit Cygwin)
 Getestet unter Windows 7 SP1 x86 und Windows 10 x64
@@ -57,7 +57,8 @@ Die GUI zum steuern des Bots erreichst Du dort, wo Dein lighttpd Webserver
 läuft. Dort unter http://&lt;IP oder Hostname&gt;/mffbashbot/ oder wenn er auf Deinem
 lokalen Rechner läuft http://localhost/mffbashbot/
 ***
-### Bash auf Windows 10
+### Windows 10 Subsystem für Linux
+[WSL](https://de.wikipedia.org/wiki/Windows-Subsystem_f%C3%BCr_Linux)
 Getestet unter Windows 10 x64 Version 1703
 
 Die Installation der Bash wird hier nicht erklärt.
