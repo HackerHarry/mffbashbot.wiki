@@ -1,6 +1,6 @@
-* [Windows (mit Cygwin)](https://github.com/HackerHarry/mffbashbot/wiki/DE:Installation#Windows)<br>
-* [Debian-basierte GNU/Linux Distributionen](https://github.com/HackerHarry/mffbashbot/wiki/DE:Installation#Debian-basierte)<br>
-* [Bash auf Windows 10](https://github.com/HackerHarry/mffbashbot/wiki/DE:Installation#c)<br>
+* [Windows (mit Cygwin)](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Windows)<br>
+* [Debian-basierte GNU/Linux Distributionen](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Debian-basierte)<br>
+* [Bash auf Windows 10](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Bash)<br>
 
 ### Windows (mit Cygwin)
 Getestet unter Windows 7 SP1 x86 und Windows 10 x64
@@ -66,7 +66,7 @@ anschaulich darstellen. Zum Beispiel [hier](https://goneuland.de/windows-10-subs
 
 In meinen Tests gab es die WSL 2 noch nicht; die WSL 1 sollte demnach ausreichen.
 
-Sobald die Bash installiert ist, starte sie und fahre fort bei [A)](https://github.com/HackerHarry/mffbashbot/wiki/DE:Installation#Debian-basierte).
+Sobald die Bash installiert ist, starte sie und fahre fort bei [A)](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Debian-basierte).
 
 Hinweis: Der lighttpd Server startet nicht automatisch zusammen mit der Bash.
 Du mußt also ggf. einen Befehl wie<br>
