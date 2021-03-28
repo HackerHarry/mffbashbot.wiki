@@ -20,7 +20,7 @@ gestartet und gesteuert werden.
 Zum manuellen Einstellen von Passwort, Servernummer, etc. siehe Hinweise im
 Linux-Installationsbereich.
 
-Weitere Hinweise zum Starten des Bots stehen im [Manual](https://github.com/HackerHarry/mffbashbot/wiki/DE:Manual).
+Weitere Hinweise zum Starten des Bots stehen im [Manual](https://github.com/HackerHarry/mffbashbot/wiki/Manual-[DE]).
 ***
 ### Debian-basierte GNU/Linux Distributionen
 Grundsätzliches Linux-Wissen wird an dieser Stelle vorausgesetzt.<br>
@@ -51,7 +51,7 @@ Zeichen des Passwortes darf kein Ausrufezeichen `!` sein! Auch das Hochkomma `'`
 sollte innerhalb des Passwortes vermieden werden.
 
 Im Prinzip ist der Bot nun fertig installiert.
-Wie man den Bot startet, steht im [Manual](https://github.com/HackerHarry/mffbashbot/wiki/DE:Manual).
+Wie man den Bot startet, steht im [Manual](https://github.com/HackerHarry/mffbashbot/wiki/Manual-[DE]).
 
 Die GUI zum steuern des Bots erreichst Du dort, wo Dein lighttpd Webserver
 läuft. Dort unter http://&lt;IP oder Hostname&gt;/mffbashbot/ oder wenn er auf Deinem
