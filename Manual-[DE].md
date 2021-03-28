@@ -178,8 +178,7 @@ Geprüft wird nur, ob genügend zur Herstellung geforderte Dinge in der
 Fundkiste vorhanden sind. Dieses Futter wird dann vor allen in der Warteschlange
 stehenden Elementen erzeugt. Die Warteschlange in diesem Fall **nicht** aktualisiert.
 
-
-Nur die ersten vier Slots des Obststandes werden bedient.
+Nur Slots, die sich **nicht** anmieten lassen werden bei den Obstständen bedient.
 Nicht vergessen, einen Slot zu aktivieren, damit der Bot übernehmen kann.
 
 Rosi wird nur dann einkaufen geschickt, wenn alle geforderten Waren in
