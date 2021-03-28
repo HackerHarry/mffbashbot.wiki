@@ -1,16 +1,21 @@
+- [Grundsätzliches](#grunds-tzliches)
+- [Start des Bots](#start-des-bots)
+- [Steuerelemente des Bots (GUI im Browser)](#steuerelemente-des-bots--gui-im-browser-)
+- [Arbeitsweise des Bots](#arbeitsweise-des-bots)
+
 ## Grundsätzliches
 
-Grundsätzlich tut der Bot erst dann etwas, wenn der Mensch vorher etwas
+Grundsätzlich tut der Bot erst dann etwas, wenn der Spieler vorher etwas
 gestartet hat. Die Idee dahinter ist, dass der Bot **eine Arbeitserleichterung**
 sein soll; so dass der Spieler das Spiel genießen kann, indem er etwa 10 bis
 30 Minuten pro Tag investiert.
 
-Den Bot interessiert es grundsätzlich nicht, ob der Benutzer einen Fehler
+Den Bot interessiert es nicht, ob der Benutzer einen Fehler
 bei seinem Spiel macht. Wenn der Spieler beispielsweise einen Acker mit Mais
 bestellen will, er aber keinen Mais mehr im Stock hat, dann wird der Bot dennoch
 versuchen die Aktion ausführen. Diese schlägt dann fehl und die Position
-wird im nächsten Durchlauf nicht mehr bedient (bis der Benutzer seinen Fehler
-korrigiert und die Position neu startet).
+wird im nächsten Durchlauf nicht mehr bedient, bis der Benutzer seinen Fehler
+korrigiert und die Position neu startet.
 
 Wenn man auf seiner Farm baulich etwas verändert, ist eine Neuanmeldung (Knopf
 'Anmeldung') in der GUI **erforderlich**. Die Änderung wird sonst nicht abgebildet.
@@ -28,7 +33,7 @@ gelöscht werden.
 
 Falls Deine Farm ein Leerzeichen im Namen hat, stelle sicher, dieses
 im Ordnernamen durch '%20' zu ersetzen. Dein Farmname würde dann etwa so
-aussehen: 'Meine%20Farm'
+aussehen: `Meine%20Farm`
 
 Der Bot ist nur schwer "aus der Ruhe" zu bringen. Damit ist gemeint, dass wenn
 es ein Problem bei der Abarbeitung von Vorgängen gibt, der Bot nicht gleich
@@ -38,7 +43,7 @@ betroffen - alle andere funktionieren weiter.
 
 ## Start des Bots
 
-Der Bot MUSS im Bot-Programmordner gestartet werden. Der Aufruf hat folgende
+Der Bot muss im Bot-Programmordner gestartet werden. Der Aufruf hat folgende
 Syntax:<br>
 `./mffbashbot.sh Farmname`
 
@@ -55,7 +60,7 @@ Oder so:
 harry@testbox:~$ cd
 harry@testbox:~$ ./startallbots.sh
 ```
-Seit Version 2.50 wird der Bot standardmäßig in einer screen-Sitzung ausgeführt.
+Seit Version 2.50 wird der Bot standardmäßig in einer [Screen](https://de.wikipedia.org/wiki/GNU_Screen)-Sitzung ausgeführt.
 Damit lassen sich bequem rund fünf Bots gleichzeitig betreiben. Bei mehr als
 fünf wirds dann unübersichtlich auf dem Bildschirm.
 
@@ -67,7 +72,7 @@ Leertaste.
 Die Anmeldung in der GUI schaut Serverseitig, wie viele Farmen unterhalb
 ~/mffbashbot definiert sind, und bietet diese zu Anmeldung per Pull-Down Menü an.
 
-Das Hinzufügen einer Farm erledigt man durch Klick auf den "+ Farm" Knopf.
+Das Hinzufügen einer Farm erledigt man durch Klick auf den `+ Farm` Knopf.
 
 Die GUI ist relativ selbsterklärend (z.B. durch Mouse-Over Text).
 Eine Position ist schnell beschrieben:
@@ -78,14 +83,12 @@ darunterliegende Warteschlange(n) manipulieren kann. Ein Doppelklick auf die "L�
 Was man für die Ställe wissen sollte, ist, dass immer mit angegeben werden muss,
 wieviel man an die Tiere verfüttern will. Ställe haben ZWEI Eingabefelder.
 
-Der "GO!" Knopf erzwingt eine vorzeitige Beendigung der unter PAUSETIME definierten
-Pause zwischen zwei Bot-Durchläufen.
-
+Der "GO!" Knopf erzwingt einen (vorzeitigen) Bot-Durchlauf.
 
 ## Arbeitsweise des Bots
 
-Nochmal zur Sicherheit: Der Bot tut erst dann etwas, wenn der Mensch vorher
-etwas gestartet hat!
+Nochmal zur Sicherheit: Der Bot tut erst dann etwas, wenn der Spieler vorher
+etwas gestartet hat.
 
 Das Element, welches an oberster Stelle in der Warteschlange steht wird als
 nächstes bearbeitet.
@@ -93,7 +96,7 @@ nächstes bearbeitet.
 Trifft der Bot in einer Warteschlange auf ein "Sleep", wird die Position nicht
 weiter bearbeitet. In diesem Fall wird auch nicht geerntet.
 
-Eine Warteschlange, die aus nur einem Element besteht, wiederholt sich ständig.
+Eine Warteschlange, die nur ein Element enthält, wiederholt sich ständig.
 
 Eine Warteschlange, die aus zwei oder mehr Elementen besteht, wiederholt sich
 ebenfalls; wobei das oberste Element nach Abarbeitung ganz nach unten in die
@@ -119,12 +122,12 @@ unter folgenden Bedingungen statt:
 oder
 - Alle Ladeplätze sind belegt
 oder
-- Nach Belegung mind. eines Ladeplatzes trifft der Bot auf ein "Sleep"<br>
+- Nach Belegung mind. eines Ladeplatzes trifft der Bot auf ein `Sleep`<br>
 
 Das Fahrzeug wird, solange "Sleep" **nicht** das oberste Element in der Warteschlange ist, zurück zur Farm eins geschickt.
 Wenn in der Transport-Warteschlange nur ein "Sleep" steht, wir das Fahrzeug
 leer zur Farm fünf/sechs/sieben geschickt.<br>
-ACHTUNG: Wenn das Fahrzeug überladen wird, bleibt es auf Farm eins stehen!
+ACHTUNG: Wird das Fahrzeug überladen, bleibt es auf Farm eins stehen!
 
 Ausgestellte Gestecke auf dem Bauernmarkt, werden automatisch gegossen.
 Ausgenommen sind Gestecke, die kein Wasser (mehr) benötigen.
@@ -151,10 +154,10 @@ Ausrüstungsgegenstände an Kopf, Körper und Hufen anzulegen. Das können auch
 Coins-Gegenstände sein. Ist nichts passendes vorhanden, versucht der Bot
 Gegenstände nachzukaufen, die keine Coins kosten.
 
-PvP Kuhrennen können über eine Warteschlange in Teichlingen kontrolliert werden.
-Wähle einfach die Slots aus, die Du ins Rennen schicken möchtest. Der Bot wird
-frühestens 90 Minuten vor dem Rennen aktiv. Er wird Deine Kuh dann ausrüsten,
-sofern erforderlich Ausrüstungsgegenstände nachkaufen, und die Kuh am Rennen
+PvP Kuhrennen können ebenfalls automatisiert über die Optionen gestartet werden.
+Der Bot wird frühestens 90 Minuten vor dem Rennen aktiv. Es wird die Kuh ins Rennen
+geschickt, welche am besten ins bevorstehende Rennen passt. Der Bot wird Deine Kuh dann ausrüsten,
+sofern erforderlich Ausrüstungsgegenstände nachkaufen die keine Coins kosten und die Kuh am Rennen
 anmelden.
 
 Material, das für Klub-Aufträge hergestellt werden soll, wird vom Bot dann als
