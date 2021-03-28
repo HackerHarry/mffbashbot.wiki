@@ -1,3 +1,8 @@
+- [Basics](#basics)
+- [Starting the bot](#starting-the-bot)
+- [The bot's control elements (GUI in browser)](#the-bot-s-control-elements--gui-in-browser-)
+- [How the bot works](#how-the-bot-works)
+
 ## Basics
 
 This bot will basically do something for you, after you've started something.
@@ -23,7 +28,7 @@ the 'Correct queue numbers once' option.
 
 If you have a farm name with a white space in it, make sure to substitute it
 in the file system using '%20'. Your farm name would look something like
-'My%20farm'.
+`My%20farm`.
 
 My bot hardly loses its cool. Meaning that if a station can't operate normally,
 the bot won't stop entirely. Typically, only the faulty position stops but
@@ -48,7 +53,7 @@ Or like this:
 harry@testbox:~$ cd
 harry@testbox:~$ ./startallbots.sh
 ```
-From version 2.50 onwards, the bot is run in a screen session. One can easily
+From version 2.50 onwards, the bot is run in a [Screen](https://en.wikipedia.org/wiki/GNU_Screen) session. One can easily
 run five bots simultaneously this way. More than five farms might screw up
 the list of running bots. This can get confusing.
 
@@ -59,7 +64,7 @@ Switch between farms using CTRL-A, then the space bar.
 At the logon screen, it is determined how many farms there are defined under
 ~/mffbashbot. The discovered farms are then offered in a pull-down menu.
 
-Add farms using the "+ Farm" button from the logon screen.
+Add farms using the `+ Farm` button from the logon screen.
 
 The GUI is pretty much self-explanatory (e.g. by mouse-over text).
 A station is described as follows:
@@ -111,7 +116,7 @@ one of these conditions is met:
 or
 - All slots are in use
 or
-- The bot encounters a "Sleep" with at least one slot in use<br>
+- The bot encounters a `Sleep` with at least one slot in use<br>
 
 The vehicle gets sent back to the main farm for as long as "Sleep" is **not** the topmost item.<br>
 If "Sleep" is the only item in the transport-queue, the vehicle gets sent back
