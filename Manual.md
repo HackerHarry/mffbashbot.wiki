@@ -168,7 +168,7 @@ The bot only looks if there's enough needed items in the trove, then proceeds to
 food before all other elements in the queue. The queue is not updated if a preferred item
 is produced.
 
-Only the first four slots of the fruit stand (Roadside Stand) are supported.
+Only non-rentable slots of the fruit stands (Roadside Stands) are supported.
 Don't forget to activate a slot at least once, so the bot can take over.
 
 Rosy will only be sent shopping if all required goods are available in
