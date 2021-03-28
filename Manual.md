@@ -145,10 +145,10 @@ bot tries to put benificial equipment on the race cow. These may be items
 you bought using coins. If nothing suitable is found, the bot tries to buy
 non-coin equipment for you.
 
-Cow PvP races can be controlled using a queue in Pondsville.
-Just select the slots you want to send to the PvP race. The bot won't act until
-90 mins before the race. It will then equip and (if needed) buy equipment, and
-sign your cow up for the race.
+Cow PvP races can also be started automatically via the options.
+The bot won't act until 90 mins before the race and select a cow that best
+matches the upcoming race's conditions. It will then equip and (if needed) buy 
+non-coin equipment, and sign your cow up for the race.
 
 If you want to help produce stuff for a guild job, you first need to feed
 or provide the proper goods from the guilds' stock to a position. After that,
