@@ -1,17 +1,9 @@
+### Welcome to the mffbashbot Wiki
+Find links to different topics on the side bar to the right.
 
-### English pages
-[Installation](https://github.com/HackerHarry/mffbashbot/wiki/Installation)<br>
-[Manual](https://github.com/HackerHarry/mffbashbot/wiki/Manual)<br>
-[Translation](https://github.com/HackerHarry/mffbashbot/wiki/Translation)<br>
-[History](https://github.com/HackerHarry/mffbashbot/wiki/History)<br>
-[Security note](https://github.com/HackerHarry/mffbashbot/wiki/Security-note)<br>
 
-### Deutsche Seiten
-[Installation](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE])<br>
-[Manual](https://github.com/HackerHarry/mffbashbot/wiki/Manual-[DE])<br>
-[Forum](http://myfreefarm-berater.forumprofi.de/f15-Bash-Bot.html)<br>
-[Sicherheitshinweis](https://github.com/HackerHarry/mffbashbot/wiki/Sicherheitshinweis)<br>
-
+### Willkommen zum mffbashbot Wiki
+Artikiel zu verschiedenen Themen finden sich im rechten Navigationsbereich.
 ***
 
 This software uses among other things Stephen Dolan's excellent [jq](https://stedolan.github.io/jq/) and Twitter's [Bootstrap](https://getbootstrap.com/)<br>
