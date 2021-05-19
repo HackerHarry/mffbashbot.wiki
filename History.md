@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
+| HB | 19.05.2021 | v2.74 | peonies event, code cosmetics |
 | HB | 10.03.2021 | v2.73 | add roadside stand 2, resolve issue #57, add goods for transport to farms 5-7 |
 | HB | 24.02.2021 | v2.72 | bug fixes (issues #54 and #55) |
 | HB | 09.02.2021 | v2.71 | quick fix for non-refilling roadside stand |
