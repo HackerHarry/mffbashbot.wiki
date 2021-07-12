@@ -172,11 +172,13 @@ Wenn das gewählte Erntegerät aufgebraucht ist, versucht der Bot ein neues
 Gerät der selben Art zu kaufen, solange dieses keine Coins kostet.
 
 Der Angler kann über die passenden Optionen automatisch angeln geschickt werden.
-Nicht-Coin Anglerausrüstungen werden automatisch nachgekauft.
-Die Optionen erlauben ausserdem, ein bestimmtes Futter bevorzugt zu produzieren.
-Geprüft wird nur, ob genügend zur Herstellung geforderte Dinge in der
+Vorgewählte Nicht-Coin Anglerausrüstung wird automatisch nachgekauft.
+Die Optionen erlauben, ein bestimmtes Futter bevorzugt zu produzieren.
+Der Eintrag "Auto" produziert Angelfutter, für welches genügend Material in der
+Fundkiste gefunden wird und dem aktuellen Angel-Level entspricht, selbstständig.  
+Geprüft in beiden Fällen nur, ob zur Herstellung geforderte Dinge ausreichend in der
 Fundkiste vorhanden sind. Dieses Futter wird dann vor allen in der Warteschlange
-stehenden Elementen erzeugt. Die Warteschlange in diesem Fall **nicht** aktualisiert.
+stehenden Elementen erzeugt. Die Warteschlange wird in diesen Fällen **nicht** aktualisiert.
 
 Nur Slots, die sich **nicht** anmieten lassen werden bei den Obstständen bedient.
 Nicht vergessen, einen Slot zu aktivieren, damit der Bot übernehmen kann.
