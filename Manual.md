@@ -162,11 +162,14 @@ left-to-right order. Fertilising machines can not be automated by the bot.
 If your harvesting device uses up all its durability, the bot will try and buy
 a new one, provided it's a non-coin item.
 
-Make the fisherman do his job by using the options. Non-coin fishing gear is bought automatically once exhausted.
-You can also set an option to preferring the production of a certain fishing food.
-The bot only looks if there's enough needed items in the trove, then proceeds to producing that
-food before all other elements in the queue. The queue is not updated if a preferred item
-is produced.
+Make the fisherman do his job by setting the proper options. Pre-selected non-coin
+fishing gear is bought by the bot, once exhausted.
+You can also set an option to preferring the production of a certain bait.
+The selection "Auto" produces items, where there's sufficient ingredients in the
+treasure box, automatically in accordance to your fishing level.
+The bot only looks if there's enough needed items in the treasure box, then proceeds
+to producing that food before all other elements in the queue. The queue is
+**not** updated if a preferred or "Auto" item gets produced.
 
 Only non-rentable slots of the fruit stands (Roadside Stands) are supported.
 Don't forget to activate a slot at least once, so the bot can take over.
