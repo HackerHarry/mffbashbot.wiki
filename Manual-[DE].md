@@ -177,7 +177,7 @@ Der Angler kann über die passenden Optionen automatisch angeln geschickt werden
 Vorgewählte Nicht-Coin Anglerausrüstung wird automatisch nachgekauft.
 Die Optionen erlauben, ein bestimmtes Futter bevorzugt zu produzieren.
 Der Eintrag "Auto" produziert Angelfutter, für welches genügend Material in der
-Fundkiste gefunden wird und dem aktuellen Angel-Level entspricht, selbstständig.  
+Fundkiste gefunden wird, keine Coins kostet und dem aktuellen Angel-Level entspricht, selbstständig.  
 Geprüft in beiden Fällen nur, ob zur Herstellung geforderte Dinge ausreichend in der
 Fundkiste vorhanden sind. Dieses Futter wird dann vor allen in der Warteschlange
 stehenden Elementen erzeugt. Die Warteschlange wird in diesen Fällen **nicht** aktualisiert.
