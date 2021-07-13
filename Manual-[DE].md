@@ -72,7 +72,9 @@ Leertaste.
 Die Anmeldung in der GUI schaut Serverseitig, wie viele Farmen unterhalb
 ~/mffbashbot definiert sind, und bietet diese zu Anmeldung per Pull-Down Menü an.
 
-Das Hinzufügen einer Farm erledigt man durch Klick auf den `+ Farm` Knopf.
+Das Hinzufügen einer Farm erledigt man durch Klick auf den `+ Farm` Knopf.<br>
+Mit dem `- Farm` kann eine Farm wieder entfernt werden. Eine zu löschende Farm
+darf nicht mehr vom Bot bearbeitet werden.
 
 Die GUI ist relativ selbsterklärend (z.B. durch Mouse-Over Text).
 Eine Position ist schnell beschrieben:
