@@ -64,7 +64,8 @@ Switch between farms using CTRL-A, then the space bar.
 At the logon screen, it is determined how many farms there are defined under
 ~/mffbashbot. The discovered farms are then offered in a pull-down menu.
 
-Add farms using the `+ Farm` button from the logon screen.
+Add farms using the `+ Farm` button from the logon screen.<br>
+Use the `- Farm` button to delete a farm. Make sure to stop the bot for that farm, prior to deleting it.
 
 The GUI is pretty much self-explanatory (e.g. by mouse-over text).
 A station is described as follows:
