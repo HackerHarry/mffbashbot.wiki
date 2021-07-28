@@ -54,8 +54,8 @@ harry@testbox:~$ cd
 harry@testbox:~$ ./startallbots.sh
 ```
 From version 2.50 onwards, the bot is run in a [Screen](https://en.wikipedia.org/wiki/GNU_Screen) session. One can easily
-run five bots simultaneously this way. More than five farms might screw up
-the list of running bots. This can get confusing.
+run multiple bots simultaneously this way. The total number of bots is mostly limited
+by the available screen resolution and CPU power.
 
 Switch between farms using CTRL-A, then the space bar.
 
