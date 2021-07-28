@@ -61,8 +61,8 @@ harry@testbox:~$ cd
 harry@testbox:~$ ./startallbots.sh
 ```
 Seit Version 2.50 wird der Bot standardmäßig in einer [Screen](https://de.wikipedia.org/wiki/GNU_Screen)-Sitzung ausgeführt.
-Damit lassen sich bequem rund fünf Bots gleichzeitig betreiben. Bei mehr als
-fünf wirds dann unübersichtlich auf dem Bildschirm.
+Damit lassen sich bequem mehrere Bots gleichzeitig betreiben, abhängig von
+der Bildschirmauflösung und der Rechnergeschwindigkeit (CPU).
 
 Hin- und herschalten zwischen den Farmen kann man u.a. mit STRG-A, und dann der
 Leertaste.
