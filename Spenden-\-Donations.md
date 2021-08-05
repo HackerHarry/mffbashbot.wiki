@@ -9,3 +9,4 @@ Tokens of appreciation, (not only) in the form of a voluntary donation, are glad
 | Date<br>Datum | Donor<br>Spender/in | Amount<br>Betrag |
 |:---:| :----- |--------:|
 | 20. JUL 2021 | Keule1210 | 10€ |
+| 05. AUG 2021 | Keule1210 |  5€ |
