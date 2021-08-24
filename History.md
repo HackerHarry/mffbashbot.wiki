@@ -2,7 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
-| HB | when it's done | v2.76 | new feature: vine yard, fix bug in removefarm.sh, address issues #64 & #65, code cosmetics |
+| HB | when it's done | v2.76 | new feature: vine yard, fix bug in removefarm.sh, address issues #64, #65 & #66, checkDeliveryEvent now stops at maxpoints, code cosmetics |
 | HB | 13.07.2021 | v2.75 | auto-select items for fishing production, remove farm from GUI, massive code cosmetics |
 | HB | 19.05.2021 | v2.74 | peonies event, code cosmetics |
 | HB | 10.03.2021 | v2.73 | add roadside stand 2, resolve issue #57, add goods for transport to farms 5-7 |
