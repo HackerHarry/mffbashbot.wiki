@@ -162,6 +162,11 @@ geschickt, welche am besten ins bevorstehende Rennen passt. Der Bot wird Deine K
 sofern erforderlich Ausrüstungsgegenstände nachkaufen die keine Coins kosten und die Kuh am Rennen
 anmelden.
 
+~~Die Optionen für das Weingut sind zweigeteilt und unter `Optionen...` sowie unter `Mehr Optionen...` zu finden.
+Der Bot bedient das Weingut nach initialem Start bis zum Abfüllen ins Fass.
+**Obacht**: Die Option `Weinstock neu kaufen bis Wetter sonnig` könnte u. U. teuer werden.
+Auch sollte darauf geachtet werden, daß nicht unbeabsichtigt Optionen aktiviert werden, die Coins kosten.~~
+
 Material, das für Klub-Aufträge hergestellt werden soll, wird vom Bot dann als
 Klub-Auftrag behandelt, wenn vom Spieler zuvor Material für den Klub-Auftrag
 produziert wurde. Der Bot erkennt dann den "Klub-Auftragsstatus".
