@@ -151,10 +151,10 @@ The bot won't act until 90 mins before the race and select a cow that best
 matches the upcoming race's conditions. It will then equip and (if needed) buy 
 non-coin equipment, and sign your cow up for the race.
 
-~~The vineyard options can be found under both `Options...` and `More Options...`.
+The vineyard options can be found under both `Options...` and `More Options...`.
 The bot can take care of your vine from the initial start to harvest.
 **Caution**: The Option `Keep replacing until spring is sunny` might be costly.
-One should also take care of not accidently selecting options that cost coins.~~
+One should also take care of not accidently selecting options that cost coins.
 
 If you want to help produce stuff for a guild job, you first need to feed
 or provide the proper goods from the guilds' stock to a position. After that,
