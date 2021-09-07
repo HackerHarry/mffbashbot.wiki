@@ -2,7 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
-| HB | when it's done | v2.77 | fix issues #70, #71, #72 and #73 |
+| HB | 07.09.2021 | v2.77 | fix issues #70, #71, #72 and #73 |
 | HB | 27.08.2021 | v2.76 | new feature: vineyard, stop delivery event at maxpoints, fix issues #64, #65 and #66 |
 | HB | 13.07.2021 | v2.75 | auto-select items for fishing production, remove farm from GUI, massive code cosmetics |
 | HB | 19.05.2021 | v2.74 | peonies event, code cosmetics |
