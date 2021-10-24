@@ -10,7 +10,7 @@ gestartet hat. Die Idee dahinter ist, dass der Bot **eine Arbeitserleichterung**
 sein soll; so dass der Spieler das Spiel genießen kann, indem er etwa 10 bis
 30 Minuten pro Tag investiert.
 
-Den Bot interessiert es nicht, ob der Benutzer einen Fehler
+Den Bot interessiert es meißt nicht, ob der Benutzer einen Fehler
 bei seinem Spiel macht. Wenn der Spieler beispielsweise einen Acker mit Mais
 bestellen will, er aber keinen Mais mehr im Stock hat, dann wird der Bot dennoch
 versuchen die Aktion ausführen. Diese schlägt dann fehl und die Position
@@ -35,7 +35,7 @@ Falls Deine Farm ein Leerzeichen im Namen hat, stelle sicher, dieses
 im Ordnernamen durch '%20' zu ersetzen. Dein Farmname würde dann etwa so
 aussehen: `Meine%20Farm`
 
-Der Bot ist nur schwer "aus der Ruhe" zu bringen. Damit ist gemeint, dass wenn
+Der Bot ist nur schwer aus der Ruhe zu bringen. Damit ist gemeint, dass wenn
 es ein Problem bei der Abarbeitung von Vorgängen gibt, der Bot nicht gleich
 komplett stehen bleibt. Im Allgemeinen ist dann nur die fehlerhafte Position
 betroffen - alle andere funktionieren weiter.
@@ -74,18 +74,18 @@ Die Anmeldung in der GUI schaut Serverseitig, wie viele Farmen unterhalb
 
 Das Hinzufügen einer Farm erledigt man durch Klick auf den `+ Farm` Knopf.<br>
 Mit dem `- Farm` kann eine Farm wieder entfernt werden. Eine zu löschende Farm
-darf nicht mehr vom Bot bearbeitet werden.
+darf nicht mehr vom Bot bearbeitet werden. Einen Bot beendet man mit STRG-C.
 
 Die GUI ist relativ selbsterklärend (z.B. durch Mouse-Over Text).
 Eine Position ist schnell beschrieben:
 Oben, in einem Pull-Down Menü, sind die Auswahlmöglichkeiten für die Position
 bereitgestellt. Darunter befinden sich Knöpfe, mit denen man Elemente in der
-darunterliegende Warteschlange(n) manipulieren kann. Ein Doppelklick auf die "Löschen" Ikone leert die gesamte Warteschlange.
+darunterliegende Warteschlange(n) manipulieren kann. Ein Doppelklick auf die Löschen-Ikone leert die gesamte Warteschlange.
 
 Was man für die Ställe wissen sollte, ist, dass immer mit angegeben werden muss,
 wieviel man an die Tiere verfüttern will. Ställe haben ZWEI Eingabefelder.
 
-Der "GO!" Knopf erzwingt einen (vorzeitigen) Bot-Durchlauf.
+Der `GO!` Knopf erzwingt einen (vorzeitigen) Bot-Durchlauf.
 
 ## Arbeitsweise des Bots
 
@@ -95,7 +95,7 @@ etwas gestartet hat.
 Das Element, welches an oberster Stelle in der Warteschlange steht wird als
 nächstes bearbeitet.
 
-Trifft der Bot in einer Warteschlange auf ein "Sleep", wird die Position nicht
+Trifft der Bot in einer Warteschlange auf ein `Sleep`, wird die Position nicht
 weiter bearbeitet. In diesem Fall wird auch nicht geerntet.
 
 Eine Warteschlange, die nur ein Element enthält, wiederholt sich ständig.
@@ -111,14 +111,14 @@ versucht, den Futterspender komplett zu füllen. Pony-Kraftriegel können über 
 Optionen zugeschaltet werden. Hierbei wird immer die maximale Anzahl an Kraft-
 riegeln eingeworfen.
 
-Die automatische Transportfunktion weg von den Farmen fünf/sechs,
+Die automatische Transportfunktion weg von den Farmen fünf, sechs & acht,
 lässt immer so viel Saatgut zurück, wie zum Anbau auf verfügbaren Äckern
 notwendig wäre. Dieses Verhalten lässt sich ohne Eingriff in den Code nicht
 ändern.
-Der Auto-Transport weg von den Farmen fünf/sechs beschränkt sich auf die
+Der Auto-Transport weg von den Farmen fünf, sechs & acht beschränkt sich auf die
 Dinge, die dort angebaut werden können.
 
-Der Auto-Transport ZU den Farmen fünf/sechs/sieben (zu finden in Teichlingen) findet
+Der Auto-Transport ZU den Farmen fünf bis acht (zu finden in Teichlingen) findet
 unter folgenden Bedingungen statt:
 - Die Kapazität des gewählten Fahrzeuges ist exakt ausgenutzt
 oder
@@ -126,15 +126,15 @@ oder
 oder
 - Nach Belegung mind. eines Ladeplatzes trifft der Bot auf ein `Sleep`<br>
 
-Das Fahrzeug wird, solange "Sleep" **nicht** das oberste Element in der Warteschlange ist, zurück zur Farm eins geschickt.
-Wenn in der Transport-Warteschlange nur ein "Sleep" steht, wir das Fahrzeug
-leer zur Farm fünf/sechs/sieben geschickt.<br>
+Das Fahrzeug wird, solange `Sleep` **nicht** das oberste Element in der Warteschlange ist, zurück zur Farm eins geschickt.
+Wenn in der Transport-Warteschlange nur ein `Sleep` steht, wir das Fahrzeug
+leer zur Farm fünf bis acht geschickt.<br>
 ACHTUNG: Wird das Fahrzeug überladen, bleibt es auf Farm eins stehen!
 
 Ausgestellte Gestecke auf dem Bauernmarkt, werden automatisch gegossen.
 Ausgenommen sind Gestecke, die kein Wasser (mehr) benötigen.
 
-Der Bot bedient den Teilnehmer eines (laufenden) "Wettmampfens" sofern die passende Option gesetzt ist.
+Der Bot bedient den Teilnehmer eines (laufenden) Wettmampfens sofern die passende Option gesetzt ist.
 Belohnungen hingegen werden automatisch eingesammelt. Auch die Kassenauswertung erfolgt
 automatisiert.
 
@@ -142,7 +142,7 @@ Tiere in der Tierklinik werden ebenfalls während eines laufenden Behandlungszyk
 Hierbei werden nur die Tinkturen verwendet, die die schnellste Heilung bringen und keine Coins kosten.
 
 Schmetterlinge werden automatisch gefüttert. Stelle sicher, dass genug Futter
-vorhanden ist. Unter dem "Schmetterlinge" Knopf können Schmetterlingseier zum Kauf
+vorhanden ist. Unter dem `Schmetterlinge` Knopf können Schmetterlingseier zum Kauf
 markiert werden. Der Bot unternimmt pro Durchlauf maximal 10 Kaufversuche pro Slot.
 **Vorsicht**: Das kann schnell viele kT verbrauchen! Automatisch gekaufte Eier werden
 gefüttert bis eine Stufe **vor** der minimalen Blütenausbeute erreicht ist, anschliessend
@@ -166,10 +166,14 @@ Die Optionen für das Weingut sind zweigeteilt und unter `Optionen...` sowie unt
 Der Bot bedient das Weingut nach initialem Start bis zum Abfüllen ins Fass.
 **Obacht**: Die Option `Weinstock neu kaufen bis Wetter sonnig` könnte u. U. teuer werden.
 Auch sollte darauf geachtet werden, daß nicht unbeabsichtigt Optionen aktiviert werden, die Coins kosten.
+Auf Wunsch kann der Bot Flaschen abfüllen und verkaufen.
+Wenn bei der Ernte kein Fass frei ist, wird das Fass mit höchstem Reifegrad in
+Flaschen abgefüllt, ggf. ein Fass **des selben Typs** nachgekauft und verkauft wird
+beim Händler bei Bedarf Wein der **niedrigsten** Qualität - unabhängig von der Sorte.
 
 Material, das für Klub-Aufträge hergestellt werden soll, wird vom Bot dann als
 Klub-Auftrag behandelt, wenn vom Spieler zuvor Material für den Klub-Auftrag
-produziert wurde. Der Bot erkennt dann den "Klub-Auftragsstatus".
+produziert wurde. Der Bot erkennt dann den Klub-Auftragsstatus.
 Der Acker bildet eine Ausnahme - Solange der Spieler einen passenden Beruf
 gewählt hat, wird vom Acker automatisch für den Klub-Auftrag produziert.
 
@@ -178,14 +182,21 @@ Ein automatisierter Einsatz von Dünge-Maschinen ist nicht vorgesehen.
 Wenn das gewählte Erntegerät aufgebraucht ist, versucht der Bot ein neues
 Gerät der selben Art zu kaufen, solange dieses keine Coins kostet.
 
+Die Produktion für die Sushibar kann über passende Warteschlangen kontrolliert
+werden. Die Optionen gestatten es, je ein Gericht aus einer Kategorie auf einen
+Teller zu legen. Der Bot versucht dafür zu sorgen, dass dieses Gericht immer
+auf genau einem Teller zu finden ist, damit Kunden sich daran bedienen können.
+Vollständig bediente Kunden werden automatisch abkassiert.
+
 Der Angler kann über die passenden Optionen automatisch angeln geschickt werden.
 Vorgewählte Nicht-Coin Anglerausrüstung wird automatisch nachgekauft.
 Die Optionen erlauben, ein bestimmtes Futter bevorzugt zu produzieren.
-Der Eintrag "Auto" produziert Angelfutter, für welches genügend Material in der
+Der Eintrag `Auto` produziert Angelfutter, für welches genügend Material in der
 Fundkiste gefunden wird, keine Coins kostet und dem aktuellen Angel-Level entspricht, selbstständig.  
 Geprüft in beiden Fällen nur, ob zur Herstellung geforderte Dinge ausreichend in der
 Fundkiste vorhanden sind. Dieses Futter wird dann vor allen in der Warteschlange
-stehenden Elementen erzeugt. Die Warteschlange wird in diesen Fällen **nicht** aktualisiert.
+stehenden Elementen erzeugt. Die Warteschlange, die übrigens auf Bauernmarkt 2 zu finden ist,
+wird in diesen Fällen **nicht** aktualisiert.
 
 Nur Slots, die sich **nicht** anmieten lassen werden bei den Obstständen bedient.
 Nicht vergessen, einen Slot zu aktivieren, damit der Bot übernehmen kann.
