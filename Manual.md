@@ -9,14 +9,14 @@ This bot will basically do something for you, after you've started something.
 The idea is to **support the player play the game**, so the player can enjoy
 playing the game by investing around 10 to 30 minutes a day.
 
-The bot doesn't care about the player making mistakes.
+The bot mostly doesn't care about the player making mistakes.
 If you want to seed corn, but don't have enough corn in stock, the bot will
 try to fulfill your request. This will (in this case) fail. That particular
 station won't be served any further until the player corrects the mistake and
 restarts that station.
 
-When you buy or change any building, you'll have to re-login using the "Back to
-logon" button. Otherwise the change can't be reflected with the GUI. If you tear
+When you buy or change any building, you'll have to re-login using the `Back to
+logon` button. Otherwise the change can't be reflected with the GUI. If you tear
 down a building and build a new one on that very spot, it's recommended to clear
 out the associated queue in order to avoid problems.
 
@@ -66,6 +66,7 @@ At the logon screen, it is determined how many farms there are defined under
 
 Add farms using the `+ Farm` button from the logon screen.<br>
 Use the `- Farm` button to delete a farm. Make sure to stop the bot for that farm, prior to deleting it.
+A bot can be stopped using CTRL-C.
 
 The GUI is pretty much self-explanatory (e.g. by mouse-over text).
 A station is described as follows:
@@ -77,7 +78,7 @@ Double-clicking the delete icon removes everything from the queue.
 Please note, that you need to fill in TWO text boxes with the stables.
 The bot needs to know how many grain, corn, ... need to be fed.
 
-The "GO!" Button forces the bot to end its pause (defined as PAUSETIME in the bot
+The `GO!` Button forces the bot to end its pause (defined as PAUSETIME in the bot
 script) and to start an iteration.
 
 
@@ -89,7 +90,7 @@ This bot will do something for you, after you've started something.
 The topmost element in a queue will be the next one to be served to that
 position.
 
-If the topmost element is "Sleep", the bot will leave that position alone. It
+If the topmost element is `Sleep`, the bot will leave that position alone. It
 won't be harvested in that case either.
 
 A single element in the queue gets repeated indefinitely.
@@ -104,14 +105,14 @@ The pony farm is controlled by only one queue. The bot will try to refill the
 feeder after a hack. You can control pony energy bar usage via the options.
 Mind that the max. number of pony energy bars will be added.
 
-Automatic transportation off farms five/six leaves as many seeds
+Automatic transportation off farms five, six & eight leaves as many seeds
 behind, that's needed to cultivate the current number of fields. So if you
 have two fields on farm five, the bot would leave 120 grain seeds on farm five.
 This behaviour cannot be altered without changing the code.
-Auto-Transport off farms five/six is limited to the items that can be grown
+Auto-Transport off farms five, six & eight is limited to the items that can be grown
 there.
 
-Auto-Transport TO farms five/six/seven (can be found in Pondsville) takes place if
+Auto-Transport TO farms five to eight (can be found in Pondsville) takes place if
 one of these conditions is met:
 - The vehicles capacity is exhausted (exactly)
 or
@@ -119,9 +120,9 @@ or
 or
 - The bot encounters a `Sleep` with at least one slot in use<br>
 
-The vehicle gets sent back to the main farm for as long as "Sleep" is **not** the topmost item.<br>
-If "Sleep" is the only item in the transport-queue, the vehicle gets sent back
-emtpy to farm five/six/seven.<br>
+The vehicle gets sent back to the main farm for as long as `Sleep` is **not** the topmost item.<br>
+If `Sleep` is the only item in the transport-queue, the vehicle gets sent back
+emtpy to farm five to eight.<br>
 CAUTION: If you overload the vehicle, it will stay on farm one!
 
 Flower arrangements on display will be watered automatically, exept those
@@ -134,7 +135,7 @@ Animals treated at the veterinary clinic, will be cured automagically.
 Only those tinctures are used, that don't cost coins and heal the quickest.
 
 Butterflies are fed automagically. Make sure you have enough food.
-Use the "Butterflies" button to choose which eggs to buy. 
+Use the `Butterflies` button to choose which eggs to buy. 
 Each iteration the bot tries to buy a desired egg max. 10 times per slot. **Danger**: This could eat up your pD!
 Automatically bought eggs will be fed until one step **before** the minimum blossom yield is reached.
 After that, the butterfly gets sent to the larger compound.
@@ -155,6 +156,10 @@ The vineyard options can be found under both `Options...` and `More Options...`.
 The bot can take care of your vine from the initial start to harvest.
 **Caution**: The Option `Keep replacing until spring is sunny` might be costly.
 One should also take care of not accidently selecting options that cost coins.
+You can have the bot bottle and sell Wine, if you wish.
+If no free barrel iss available, the most mature wine will be bottled, barrels
+of the **same type** are repurchased and wine of the lowest quality is sold to the
+trader, if needed. The type of wine doesn't matter when it comes to selling it.
 
 If you want to help produce stuff for a guild job, you first need to feed
 or provide the proper goods from the guilds' stock to a position. After that,
@@ -168,14 +173,19 @@ left-to-right order. Fertilising machines can not be automated by the bot.
 If your harvesting device uses up all its durability, the bot will try and buy
 a new one, provided it's a non-coin item.
 
+Using the corresponding queues, you can control the production for the sushi bar.
+The options allow you to place one dish from each category on a plate. The bot
+will try and keep that dish available on one plate so customers can help
+themselves. Fully served customers are automatically cashed out.
+
 Make the fisherman do his job by setting the proper options. Pre-selected non-coin
 fishing gear is bought by the bot, once exhausted.
 You can also set an option to preferring the production of a certain bait.
-The selection "Auto" produces non-coin items, where there's sufficient ingredients in the
+The selection `Auto` produces non-coin items, where there's sufficient ingredients in the
 treasure box, automatically in accordance to your fishing level.
 The bot only looks if there's enough needed items in the treasure box, then proceeds
 to producing that food before all other elements in the queue. The queue is
-**not** updated if a preferred or "Auto" item gets produced.
+**not** updated if a preferred or `Auto` item gets produced.
 
 Only non-rentable slots of the fruit stands (Roadside Stands) are supported.
 Don't forget to activate a slot at least once, so the bot can take over.
