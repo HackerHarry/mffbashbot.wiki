@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
+| HB | 24.12.2021 | v2.79 | bug fix, logoff threshold, adjust percentage in `getCowRating()` |
 | HB | 24.10.2021 | v2.78 | bottling and selling of wine bottles, farm 8, auto-transport off/to farm 8, sushi bar production, serve & collect sushi bar farmies |
 | HB | 07.09.2021 | v2.77 | fix issues #70, #71, #72 and #73 |
 | HB | 27.08.2021 | v2.76 | new feature: vineyard, stop delivery event at maxpoints, fix issues #64, #65 and #66 |
