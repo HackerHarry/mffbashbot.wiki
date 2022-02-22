@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
+| HB | when it's done | v2.80 | code cosmetics, error display in frontend |
 | HB | 24.12.2021 | v2.79 | bug fix, logoff threshold, adjust percentage in `getCowRating()` |
 | HB | 24.10.2021 | v2.78 | bottling and selling of wine bottles, farm 8, auto-transport off/to farm 8, sushi bar production, serve & collect sushi bar farmies |
 | HB | 07.09.2021 | v2.77 | fix issues #70, #71, #72 and #73 |
@@ -46,7 +47,7 @@
 | HB | 21.08.2018 | v2.37 | fix bug in race cow feeding, code cosmetics |
 | HB | 19.08.2018 | v2.36 | feed race cow slots individually, code cosmetics |
 | HB | 15.08.2018 | v2.35 | resolve tickets #16 (hopefully final) and #20 |
-| HB | 10.08.2018 | v2.34 | new feature: cow race auto-start, updated check_PanBonus() function courtesy of maiblume & jbond47 |
+| HB | 10.08.2018 | v2.34 | new feature: cow race auto-start, updated `check_PanBonus()` function courtesy of maiblume & jbond47 |
 | HB | 06.08.2018 | v2.33 | new feature: production and feeding for cow racing, code cosmetics |
 | HB | 18.07.2018 | v2.32 | added missing herb, code cosmetics |
 | HB | 29.06.2018 | v2.31 | more efficient PAUSETIME scheme, quicker test for harvestable plots on mega field, code cosmetics |
@@ -89,7 +90,7 @@
 | HB | 13.06.2017 | v1.86 | bugfix in queue correction routine, cosmetic changes | 
 | HB | 11.06.2017 | v1.85 | changed mega field handling | 
 | HB | 10.06.2017 | v1.84 | support for 2x2 devices on mega field. keep in mind to select a 1x1 after the 2x2 device! | 
-| HB | 07.06.2017 | v1.83 | fixed bug in add_QueuesToPosition() | 
+| HB | 07.06.2017 | v1.83 | fixed bug in `add_QueuesToPosition()` | 
 | HB | 01.06.2017 | v1.82 | update UA string, nicer pony farm harvesting | 
 | HB | 28.05.2017 | v1.81 | support for pony farm | 
 | HB | 24.05.2017 | v1.80 | made queue number correction an option for it was producing unpredictable errors | 
@@ -115,7 +116,7 @@
 | HB | 26.02.2017 | v1.60 | dynamic java script, cosmetic changes | 
 | HB | 25.02.2017 | v1.59 | force monsterfruit item into correct queue | 
 | HB | 05.02.2017 | v1.58 | minor changes | 
-| HB | 24.01.2017 | v1.57 | fixed bug in get_MegaFieldAmountToGoInSlot(), automatic bot restart if version(.txt) changes | 
+| HB | 24.01.2017 | v1.57 | fixed bug in `get_MegaFieldAmountToGoInSlot()`, automatic bot restart if version(.txt) changes | 
 | HB | 21.01.2017 | v1.56 | support for non-premium mega field handling, removed useless safety counter (08.06.2015 | ) | 
 | HB | 18.01.2017 | v1.55 | simplified installation on Debian GNU/Linux, updated INSTALL files | 
 | HB | 10.01.2017 | v1.54 | completed english translation | 
@@ -136,9 +137,9 @@
 | HB | 23.10.2016 | v1.30 | Cygwin support | 
 | HB | 22.10.2016 | v1.21 | make bot script compatible with jq 1.5, minor changes | 
 | HB | 18.10.2016 | v1.20 | answer all farmies 'No' on demand | 
-| HB | 18.10.2016 | v1.13 | removed unsupported options from CreateMegaFieldOptions() call | 
+| HB | 18.10.2016 | v1.13 | removed unsupported options from `CreateMegaFieldOptions()` call | 
 | HB | 17.10.2016 | v1.12 | automatic purchase of daily puzzle packet | 
-| HB | 16.10.2016 | v1.11 | prevent start_MegaField() from getting stuck in an infinite loop, minor clean up | 
+| HB | 16.10.2016 | v1.11 | prevent `start_MegaField()` from getting stuck in an infinite loop, minor clean up | 
 | HB | 15.10.2016 | v1.10 | automated pet care, improved handling of misc data (now in INI file) | 
 | HB | 12.10.2016 | v1.020 | new feature on farmers market (production part only) | 
 | HB | 04.10.2016 | v1.012 | options are now hidden behind a button | 
@@ -152,22 +153,22 @@
 | HB | 01.05.2016 | v0.988d | changed daily-action handling (dog-bonus had been failing after last update), send user to index.php if username is missing in GUI (e.g. after browser restart), cosmetic changes | 
 | HB | 09.03.2016 | v0.988c | added new drugs & plants to product list, updated deasese matrix | 
 | HB | 08.03.2016 | v0.988b | quick fix for non-working vet prod. after patch | 
-| HB | 23.02.2016 | v0.988a | corrected error in check_MegaFieldEmptyHarvestDevice() where it wouldn't buy a new vehicle when there's only one in use | 
+| HB | 23.02.2016 | v0.988a | corrected error in `check_MegaFieldEmptyHarvestDevice()` where it wouldn't buy a new vehicle when there's only one in use | 
 | HB | 20.02.2016 | v0.988 | repeated watering of farms (finally ;)) | 
-| HB | 09.02.2016 | v0.987 | rewrote MegaFieldPlant() after changes made by upjers, added username display to GUI | 
+| HB | 09.02.2016 | v0.987 | rewrote `megaFieldPlant()` after changes made by upjers, added username display to GUI | 
 | HB | 30.01.2016 | v0.986c | monster fruit data update | 
 | HB | 19.01.2016 | v0.986b | changes by upjers | 
 | HB | 12.12.2015 | v0.986a | fixed bug in lot handling | 
 | HB | 07.12.2015 | v0.986 | new forestry products | 
-| HB | 30.11.2015 | v0.985a | new function iFieldsOnFarmNum() and minor bug fixes | 
+| HB | 30.11.2015 | v0.985a | new function `iFieldsOnFarmNum()` and minor bug fixes | 
 | HB | 26.11.2015 | v0.985 | fully load vehicle on farm 5 and send it back to main farm. this WILL FAIL as soon as more farms show up in 'tempstock' | 
 | HB | 25.11.2015 | v0.984a | automatically send transport vehicle back to farm 5 | 
 | HB | 21.11.2015 | v0.984 | increased slots handled on farms 1-5 to three | 
-| HB | 10.11.2015 | v0.983 | save function for wind mill, re-try interval (failed login) set from 2 to 5 mins, wind mill handling (no full GUI yet), optimised CreateOptionForQueueList() | 
+| HB | 10.11.2015 | v0.983 | save function for wind mill, re-try interval (failed login) set from 2 to 5 mins, wind mill handling (no full GUI yet), optimised `CreateOptionForQueueList()` | 
 | HB | 09.11.2015 | | using version.txt and history.txt from now on, display version in running bot, renamed functions to functions.sh, | 
-| HB | 08.11.2015 | | changed calculation formula in start_FuelStation() | 
+| HB | 08.11.2015 | | changed calculation formula in `start_FuelStation()` | 
 | HB | 02.11.2015 | | GUI elements for daily dog and lottery, AJAX bot status update :) | 
-| HB | 01.11.2015 | | minor corrections in start_MegaField() | 
+| HB | 01.11.2015 | | minor corrections in `start_MegaField()` | 
 | HB | 31.10.2015 | | automate dog bonus and lottery (GUI not yet adapted) | 
 | HB | 27.10.2015 | | cosmetic changes on GUI (new graphic buttons) | 
 | HB | 25.10.2015 | | saving from GUI is now done using AJAX | 
@@ -178,11 +179,11 @@
 | HB | 18.07.2015 | | added mega field 2x2 harvest devices (dormant, too many problems with this code) | 
 | HB | 25.06.2015 | | refresh farm data after start of animal treatment | 
 | HB | 21.06.2015 | | correction in desease handling (vet) | 
-| HB | 08.06.2015 | | safety counter in MegaFieldPlant() | 
+| HB | 08.06.2015 | | safety counter in `megaFieldPlant()` | 
 | HB | 21.05.2015 | | reduced mega field harvest time by one second per vehicle | 
 | HB | 08.05.2015 | | animal treatment | 
 | HB | 05.05.2015 | | vet production, reload farm data after mega field planting | 
-| HB | 19.04.2015 | | optimized MegaFieldPlant() (quicker planting) | 
+| HB | 19.04.2015 | | optimized `megaFieldPlant()` (quicker planting) | 
 | HB | 17.04.2015 | | minor code clean-up | 
 | HB | 01.03.2015 | | fixed food contest and monster fruit handling (only click when venue is active) | 
 | HB | 14.02.2015 | | added selection of current bonus plant in flower area, reduced repeat timer to 15 mins | 
@@ -193,7 +194,7 @@
 | HB | 22.12.2014 | | added BASHPID info in order to be able to break the restart delay from front end | 
 | HB | 21.12.2014 | | added some status info | 
 | HB | 11.12.2014 | | added skipping of watering of special flowers in farmers market | 
-| HB | 09.12.2014 | | minor cosmetic chanages and redesign of harvest_MegaField() | 
+| HB | 09.12.2014 | | minor cosmetic chanages and redesign of `harvest_MegaField()` | 
 | HB | 08.12.2014 | | vehicle buying is a pain in the arse!! | 
 | HB | 07.12.2014 | | and yet again ... vehicle buying routine, enhanced mega field harvest routine | 
 | HB | 04.12.2014 | | corrected bug in vehicle durability handling YET AGAIN | 
