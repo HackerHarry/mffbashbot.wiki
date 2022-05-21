@@ -171,6 +171,17 @@ Wenn bei der Ernte kein Fass frei ist, wird das Fass mit höchstem Reifegrad in
 Flaschen abgefüllt, ggf. ein Fass **des selben Typs** nachgekauft und verkauft wird
 beim Händler bei Bedarf Wein der **niedrigsten** Qualität - unabhängig von der Sorte.
 
+Die Produktion für die Pfadfinder findet sich auf dem zweiten Bauernmarkt.
+Die Aufgaben der Pfadfinder lassen sich über `Mehr Optionen...`
+zur Automatisierung ein- und ausschalten. Vorgewählt wird hier das "Futter",
+welches zum Nachfüllen von Energie verwendet werden soll.<br>
+Zu beachten ist:
+
+- Der Bot kauft nur Gegenstände nach, die keine Coins kosten
+- Er bedient Wohltätigkeits-Aufgaben sofern die Lagersituation es erlaubt
+- Der Bot füllt nur soviel Energie nach, wie zur Erfüllung der Aufgabe erforderlich ist
+- Bei Aufgaben, die mehrere Pfadfinder erfordern, schaut der Bot **nicht** im Vorfeld, ob alle gefüttert werden können
+
 Material, das für Klub-Aufträge hergestellt werden soll, wird vom Bot dann als
 Klub-Auftrag behandelt, wenn vom Spieler zuvor Material für den Klub-Auftrag
 produziert wurde. Der Bot erkennt dann den Klub-Auftragsstatus.
