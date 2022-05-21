@@ -2,8 +2,8 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
-| HB | when it's done | v2.81 | add missing fishing bait, scouts production, scout tasks |
-| HB | 20.03.2021 | v2.80 | error display in frontend, check for sufficient butterfly feed, code cosmetics |
+| HB | 21.05.2022 | v2.81 | add missing fishing bait, scouts production, scout tasks |
+| HB | 20.03.2022 | v2.80 | error display in frontend, check for sufficient butterfly feed, code cosmetics |
 | HB | 24.12.2021 | v2.79 | bug fix, logoff threshold, adjust percentage in `getCowRating()` |
 | HB | 24.10.2021 | v2.78 | bottling and selling of wine bottles, farm 8, auto-transport off/to farm 8, sushi bar production, serve & collect sushi bar farmies |
 | HB | 07.09.2021 | v2.77 | fix issues #70, #71, #72 and #73 |
