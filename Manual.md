@@ -161,6 +161,16 @@ If no free barrel iss available, the most mature wine will be bottled, barrels
 of the **same type** are repurchased and wine of the lowest quality is sold to the
 trader, if needed. The type of wine doesn't matter when it comes to selling it.
 
+Find the scouts' food production on the 2nd farmers' market.
+Scout tasks can be automated via `More Options...`.
+Pre-select the "food" that should be used to refill the scouts' energy.<br>
+Please note:
+
+- The bot will only purchase non-coin task-related items
+- Charity tasks will be served, as long as there's enough items in stock
+- The bot only refills as much energy as is required to complete a task
+- In case a task requires multiple scouts, the bot **will not** see if all of them can be fed beforehand
+
 If you want to help produce stuff for a guild job, you first need to feed
 or provide the proper goods from the guilds' stock to a position. After that,
 the bot will notice that circumstance and treat that position as a guild job.
