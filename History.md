@@ -2,7 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
-| HB | when it's done | v2.82 | resolve issue #82, individual transport off farms 5, 6 and 8, code cosmetics |
+| HB | 25.09.2022 | v2.82 | resolve issue #82, individual transport off farms 5, 6 and 8, code cosmetics |
 | HB | 21.05.2022 | v2.81 | add missing fishing bait, scouts production, scout tasks |
 | HB | 20.03.2022 | v2.80 | error display in frontend, check for sufficient butterfly feed, code cosmetics |
 | HB | 24.12.2021 | v2.79 | bug fix, logoff threshold, adjust percentage in `getCowRating()` |
