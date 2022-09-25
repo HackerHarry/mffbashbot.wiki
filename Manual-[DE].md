@@ -116,7 +116,9 @@ lässt immer so viel Saatgut zurück, wie zum Anbau auf verfügbaren Äckern
 notwendig wäre. Dieses Verhalten lässt sich ohne Eingriff in den Code nicht
 ändern.
 Der Auto-Transport weg von den Farmen fünf, sechs & acht beschränkt sich auf die
-Dinge, die dort angebaut werden können.
+Dinge, die dort auf Äckern angebaut werden können, es sei denn, es wird aus einem
+der `Abtransportieren von Farm [5|6|8]` Pull-Down-Menüs eine Auswahl getroffen.
+Dann wird **nur das dort Ausgewählte** abtransportiert.
 
 Der Auto-Transport ZU den Farmen fünf bis acht (zu finden in Teichlingen) findet
 unter folgenden Bedingungen statt:
