@@ -214,6 +214,10 @@ wird in diesen Fällen **nicht** aktualisiert.
 Nur Slots, die sich **nicht** anmieten lassen werden bei den Obstständen bedient.
 Nicht vergessen, einen Slot zu aktivieren, damit der Bot übernehmen kann.
 
+Die Option zur Bedienung des Insektenhotels veranlasst den Bot die Belohnungen
+der Kasse einzusammeln und **vorhandenes** Futter im Futterlager ab einem
+Füllstand von unter 25% nachzufüllen.
+
 Rosi wird nur dann einkaufen geschickt, wenn alle geforderten Waren in
 ausreichender Menge vorhanden sind.
 
