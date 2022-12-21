@@ -1,4 +1,4 @@
-- [Grundsätzliches](#grunds-tzliches)
+- [Grundsätzliches](#grundsätzliches)
     - [Fehlerbehandlung](#fehlerbehandlung)
     - [Bauliche Veränderungen](#bauliche-veränderungen)
     - [Diverses](#diverses)
