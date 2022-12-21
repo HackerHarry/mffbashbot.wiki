@@ -65,7 +65,7 @@ Die Installation der [WSL](https://de.wikipedia.org/wiki/Windows-Subsystem_f%C3%
 Es gibt zahlreiche Anleitungen im Internet, welche die Installation
 anschaulich darstellen. Zum Beispiel [hier](https://goneuland.de/windows-10-subsystem-fuer-linux-wsl-2-installieren/) oder [hier](https://windows-love.de/2019/11/27/anleitung-wsl-installation-und-verwendung-unter-windows-10/).
 
-In meinen Tests gab es die WSL 2 noch nicht; die WSL 1 sollte demnach ausreichen.
+In meinen Tests gab es das WSL 2 noch nicht; die WSL 1 sollte demnach ausreichen.
 
 Sobald das WSL installiert ist, starte es und fahre fort bei [Debian-basierte GNU/Linux Distributionen](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Debian-basierte-GNULinux-Distributionen).
 
