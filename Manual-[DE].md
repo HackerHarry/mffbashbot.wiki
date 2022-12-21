@@ -28,25 +28,25 @@
 Grundsätzlich tut der Bot erst dann etwas, wenn der Spieler vorher etwas
 gestartet hat. Die Idee dahinter ist, dass der Bot **eine Arbeitserleichterung**
 sein soll; so dass der Spieler das Spiel genießen kann, indem er etwa 10 bis
-30 Minuten pro Tag investiert. [\[Nach oben\]](#)
+30 Minuten pro Tag investiert.
 
 Der Bot ist nur schwer aus der Ruhe zu bringen. Damit ist gemeint, dass wenn
 es ein Problem bei der Abarbeitung von Vorgängen gibt, der Bot nicht gleich
 komplett stehen bleibt. Im Allgemeinen ist dann nur die fehlerhafte Position
-betroffen - alle andere funktionieren weiter.
+betroffen - alle andere funktionieren weiter. [\[Nach oben\]](#)
 #### Fehlerbehandlung
 Den Bot interessiert es meißt nicht, ob der Benutzer einen Fehler
 bei seinem Spiel macht. Wenn der Spieler beispielsweise einen Acker mit Mais
 bestellen will, er aber keinen Mais mehr im Stock hat, dann wird der Bot dennoch
 versuchen die Aktion ausführen. Diese schlägt dann fehl und die Position
 wird im nächsten Durchlauf nicht mehr bedient, bis der Benutzer seinen Fehler
-korrigiert und die Position neu startet.
+korrigiert und die Position neu startet. [\[Nach oben\]](#)
 #### Bauliche Veränderungen
 Wenn man auf seiner Farm baulich etwas verändert, ist eine Neuanmeldung (Knopf
 `Anmeldung`) in der GUI **erforderlich**. Die Änderung wird sonst nicht abgebildet.
 Nachdem man ein Gebäude abreißt und am selben Platz ein neues errichtet,
 sollte die passende Warteschlange (sofern vorhanden) **geleert** und neu
-befüllt werden. So werden mögliche Probleme vermieden.
+befüllt werden. So werden mögliche Probleme vermieden. [\[Nach oben\]](#)
 #### Diverses
 Slots, die durch Coins angemietet sind, werden **nicht bedient**. Ausnahmen bilden
 das Wettmampfen, die Windmühle und der Ponyhof.
@@ -57,7 +57,7 @@ gelöscht werden.
 
 Falls Deine Farm ein Leerzeichen im Namen hat, stelle sicher, dieses
 im Ordnernamen durch '%20' zu ersetzen. Dein Farmname würde dann etwa so
-aussehen: `Meine%20Farm`
+aussehen: `Meine%20Farm` [\[Nach oben\]](#)
 
 ## Start des Bots
 
@@ -83,7 +83,7 @@ Damit lassen sich bequem mehrere Bots gleichzeitig betreiben, abhängig von
 der Bildschirmauflösung und der Rechnergeschwindigkeit (CPU).
 
 Hin- und herschalten zwischen den Farmen kann man u.a. mit STRG-A, und dann der
-Leertaste.
+Leertaste. [\[Nach oben\]](#)
 
 ## Steuerelemente des Bots (GUI im Browser)
 
@@ -103,7 +103,7 @@ darunterliegende Warteschlange(n) manipulieren kann. Ein Doppelklick auf die Lö
 Was man für die Ställe wissen sollte, ist, dass immer mit angegeben werden muss,
 wieviel man an die Tiere verfüttern will. Ställe haben ZWEI Eingabefelder.
 
-Der `GO!` Knopf erzwingt einen (vorzeitigen) Bot-Durchlauf.
+Der `GO!` Knopf erzwingt einen (vorzeitigen) Bot-Durchlauf. [\[Nach oben\]](#)
 
 ## Arbeitsweise des Bots
 
@@ -117,11 +117,11 @@ weiter bearbeitet. In diesem Fall wird auch nicht geerntet.<br>
 Eine Warteschlange, die nur ein Element enthält, wiederholt sich ständig.<br>
 Eine Warteschlange, die aus zwei oder mehr Elementen besteht, wiederholt sich
 ebenfalls; wobei das oberste Element nach Abarbeitung ganz nach unten in die
-Warteschlange verschoben wird. Verbleibende Elemente rücken eins nach oben.
+Warteschlange verschoben wird. Verbleibende Elemente rücken eins nach oben. [\[Nach oben\]](#)
 #### Ponyhof
 Der Ponyhof wird von nur einer Warteschlange bedient. Nach einem Ausritt wird
 versucht, den Futterspender komplett zu füllen. Pony-Kraftriegel können über die
-Optionen zugeschaltet werden. Hierbei wird immer die maximale Anzahl an Kraftriegeln eingeworfen.
+Optionen zugeschaltet werden. Hierbei wird immer die maximale Anzahl an Kraftriegeln eingeworfen. [\[Nach oben\]](#)
 #### Automatischer Transport
 Die automatische Transportfunktion weg von den Farmen fünf, sechs & acht,
 lässt immer so viel Saatgut zurück, wie zum Anbau auf verfügbaren Äckern
@@ -143,24 +143,24 @@ oder
 Das Fahrzeug wird, solange `Sleep` **nicht** das oberste Element in der Warteschlange ist, zurück zur Farm eins geschickt.
 Wenn in der Transport-Warteschlange nur ein `Sleep` steht, wir das Fahrzeug
 leer zur Farm fünf bis acht geschickt.<br>
-ACHTUNG: Wird das Fahrzeug überladen, bleibt es auf Farm eins stehen!
+ACHTUNG: Wird das Fahrzeug überladen, bleibt es auf Farm eins stehen! [\[Nach oben\]](#)
 #### Gestecke
 Ausgestellte Gestecke auf dem Bauernmarkt, werden automatisch gegossen.
-Ausgenommen sind Gestecke, die kein Wasser (mehr) benötigen.
+Ausgenommen sind Gestecke, die kein Wasser (mehr) benötigen. [\[Nach oben\]](#)
 #### Wettmampfen
 Der Bot bedient den Teilnehmer eines (laufenden) Wettmampfens sofern die passende Option gesetzt ist.
 Belohnungen hingegen werden automatisch eingesammelt. Auch die Kassenauswertung erfolgt
-automatisiert.
+automatisiert. [\[Nach oben\]](#)
 #### Tierklinik
 Tiere in der Tierklinik werden ebenfalls während eines laufenden Behandlungszyklus automatisch geheilt. 
-Hierbei werden nur die Tinkturen verwendet, die die schnellste Heilung bringen und keine Coins kosten.
+Hierbei werden nur die Tinkturen verwendet, die die schnellste Heilung bringen und keine Coins kosten. [\[Nach oben\]](#)
 #### Schmetterlinge
 Schmetterlinge werden automatisch gefüttert. Stelle sicher, dass genug Futter
 vorhanden ist. Unter dem `Schmetterlinge` Knopf können Schmetterlingseier zum Kauf
 markiert werden. Der Bot unternimmt pro Durchlauf maximal 10 Kaufversuche pro Slot.
 **Vorsicht**: Das kann schnell viele kT verbrauchen! Automatisch gekaufte Eier werden
 gefüttert bis eine Stufe **vor** der minimalen Blütenausbeute erreicht ist, anschliessend
-wird der Schmetterling ins große Gehege entlassen.
+wird der Schmetterling ins große Gehege entlassen. [\[Nach oben\]](#)
 #### Kuhrennen
 Kuh-Trainingsrennen können automatisiert über die Optionen gestartet werden.
 Kühe, die bereits Rang eins erreicht haben, können wahlweise vom Rennen
@@ -174,7 +174,7 @@ PvP Kuhrennen können ebenfalls automatisiert über die Optionen gestartet werde
 Der Bot wird frühestens 90 Minuten vor dem Rennen aktiv. Es wird die Kuh ins Rennen
 geschickt, welche am besten ins bevorstehende Rennen passt. Der Bot wird Deine Kuh dann ausrüsten,
 sofern erforderlich Ausrüstungsgegenstände nachkaufen die keine Coins kosten und die Kuh am Rennen
-anmelden.
+anmelden. [\[Nach oben\]](#)
 #### Weingut
 Die Optionen für das Weingut sind zweigeteilt und unter `Optionen...` sowie unter `Mehr Optionen...` zu finden.
 Der Bot bedient das Weingut nach initialem Start bis zum Abfüllen ins Fass.
@@ -183,7 +183,7 @@ Auch sollte darauf geachtet werden, daß nicht unbeabsichtigt Optionen aktiviert
 Auf Wunsch kann der Bot Flaschen abfüllen und verkaufen.
 Wenn bei der Ernte kein Fass frei ist, wird das Fass mit höchstem Reifegrad in
 Flaschen abgefüllt, ggf. ein Fass **des selben Typs** nachgekauft und verkauft wird
-beim Händler bei Bedarf Wein der **niedrigsten** Qualität - unabhängig von der Sorte.
+beim Händler bei Bedarf Wein der **niedrigsten** Qualität - unabhängig von der Sorte. [\[Nach oben\]](#)
 #### Pfadfinder
 Die Produktion für die Pfadfinder findet sich auf dem zweiten Bauernmarkt.
 Die Aufgaben der Pfadfinder lassen sich über `Mehr Optionen...`
@@ -194,24 +194,24 @@ Zu beachten ist:
 - Der Bot kauft nur Gegenstände nach, die keine Coins kosten
 - Er bedient Wohltätigkeits-Aufgaben sofern die Lagersituation es erlaubt
 - Der Bot füllt nur soviel Energie nach, wie zur Erfüllung der Aufgabe erforderlich ist
-- Bei Aufgaben, die mehrere Pfadfinder erfordern, schaut der Bot **nicht** im Vorfeld, ob alle gefüttert werden können
+- Bei Aufgaben, die mehrere Pfadfinder erfordern, schaut der Bot **nicht** im Vorfeld, ob alle gefüttert werden können [\[Nach oben\]](#)
 #### Klub-Aufträge
 Material, das für Klub-Aufträge hergestellt werden soll, wird vom Bot dann als
 Klub-Auftrag behandelt, wenn vom Spieler zuvor Material für den Klub-Auftrag
 produziert wurde. Der Bot erkennt dann den Klub-Auftragsstatus.
 Der Acker bildet eine Ausnahme - Solange der Spieler einen passenden Beruf
-gewählt hat, wird vom Acker automatisch für den Klub-Auftrag produziert.
+gewählt hat, wird vom Acker automatisch für den Klub-Auftrag produziert. [\[Nach oben\]](#)
 #### Güterhof
 Geforderte Waren auf dem Güterhof werden von links nach rechts abgearbeitet.
 Ein automatisierter Einsatz von Dünge-Maschinen ist nicht vorgesehen.
 Wenn das gewählte Erntegerät aufgebraucht ist, versucht der Bot ein neues
-Gerät der selben Art zu kaufen, solange dieses keine Coins kostet.
+Gerät der selben Art zu kaufen, solange dieses keine Coins kostet. [\[Nach oben\]](#)
 #### Sushibar
 Die Produktion für die Sushibar kann über passende Warteschlangen kontrolliert
 werden. Die Optionen gestatten es, je ein Gericht aus einer Kategorie auf einen
 Teller zu legen. Der Bot versucht dafür zu sorgen, dass dieses Gericht immer
 auf genau einem Teller zu finden ist, damit Kunden sich daran bedienen können.
-Vollständig bediente Kunden werden automatisch abkassiert.
+Vollständig bediente Kunden werden automatisch abkassiert. [\[Nach oben\]](#)
 #### Angelhütte
 Der Angler kann über die passenden Optionen automatisch angeln geschickt werden.
 Vorgewählte Nicht-Coin Anglerausrüstung wird automatisch nachgekauft.
@@ -221,14 +221,14 @@ Fundkiste gefunden wird, keine Coins kostet und dem aktuellen Angel-Level entspr
 Geprüft in beiden Fällen nur, ob zur Herstellung geforderte Dinge ausreichend in der
 Fundkiste vorhanden sind. Dieses Futter wird dann vor allen in der Warteschlange
 stehenden Elementen erzeugt. Die Warteschlange, die übrigens auf Bauernmarkt 2 zu finden ist,
-wird in diesen Fällen **nicht** aktualisiert.
+wird in diesen Fällen **nicht** aktualisiert. [\[Nach oben\]](#)
 #### Obststände
 Nur Slots, die sich **nicht** anmieten lassen werden bei den Obstständen bedient.
-Nicht vergessen, einen Slot zu aktivieren, damit der Bot übernehmen kann.
+Nicht vergessen, einen Slot zu aktivieren, damit der Bot übernehmen kann. [\[Nach oben\]](#)
 #### Insektenhotel
 Die Option zur Bedienung des Insektenhotels veranlasst den Bot die Belohnungen
 der Kasse einzusammeln und **vorhandenes** Futter im Futterlager ab einem
-Füllstand von unter 25% nachzufüllen.
+Füllstand von unter 25% nachzufüllen. [\[Nach oben\]](#)
 #### Verschiedenes
 Äcker können erst ab Level vier vom Bot bedient werden.
 
@@ -253,4 +253,4 @@ Die Update-Funktion schaut _nur_ bei Anmeldung an die GUI nach einer neuen
 Version. Es schadet also nicht, sich hin und wieder neu anzumelden.
 
 Wird ein Farm-Passwort geändert ist es erforderlich, das Passwort in der `config.ini` Datei **anzupassen**
-und den Bot für diese Farm **neu zu starten**.
+und den Bot für diese Farm **neu zu starten**. [\[Nach oben\]](#)
