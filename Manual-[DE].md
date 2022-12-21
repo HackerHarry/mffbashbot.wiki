@@ -3,7 +3,7 @@
     - [Bauliche Veränderungen](#bauliche-veränderungen)
     - [Diverses](#diverses)
 - [Start des Bots](#start-des-bots)
-- [Steuerelemente des Bots (GUI im Browser)](#steuerelemente-des-bots-\(gui-im-browser\))
+- [Steuerelemente des Bots (GUI im Browser)](#steuerelemente-des-bots-gui-im-browser)
 - [Arbeitsweise des Bots](#arbeitsweise-des-bots)
     - [Warteschlangen](#warteschlangen)
     - [Ponyhof](#ponyhof)
