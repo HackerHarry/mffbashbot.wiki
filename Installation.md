@@ -9,7 +9,7 @@ Donwload and start one of the [setup](https://github.com/HackerHarry/mffbashbot/
 Cygwin, the basis for the bot, will be installed during setup.
 Windows might ask you if it's OK to allow `lighttpd.exe` through your Firewall. **Please permit that**.
 After installation, you can tell the bot which farms to process.<br>
-Using your browser. surf to [http://localhost/mffbashbot/](http://localhost/mffbashbot/) and
+Using your browser, surf to [http://localhost/mffbashbot/](http://localhost/mffbashbot/) and
 simply use the `+ Farm` Button. You can also configure the bot using a browser.
 
 You can start or control the bot using the appropriate icons on your desktop
