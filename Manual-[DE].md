@@ -35,7 +35,7 @@ es ein Problem bei der Abarbeitung von Vorgängen gibt, der Bot nicht gleich
 komplett stehen bleibt. Im Allgemeinen ist dann nur die fehlerhafte Position
 betroffen - alle andere funktionieren weiter. [\[Nach oben\]](#)
 #### Fehlerbehandlung
-Den Bot interessiert es meißt nicht, ob der Benutzer einen Fehler
+Den Bot interessiert es meist nicht, ob der Benutzer einen Fehler
 bei seinem Spiel macht. Wenn der Spieler beispielsweise einen Acker mit Mais
 bestellen will, er aber keinen Mais mehr im Stock hat, dann wird der Bot dennoch
 versuchen die Aktion ausführen. Diese schlägt dann fehl und die Position
