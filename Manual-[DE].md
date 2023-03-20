@@ -31,7 +31,7 @@ sein soll; so dass der Spieler das Spiel genießen kann, indem er etwa 10 bis
 30 Minuten pro Tag investiert.
 
 Der Bot ist nur schwer aus der Ruhe zu bringen. Damit ist gemeint, dass wenn
-es ein Problem bei der Abarbeitung von Vorgängen gibt, der Bot nicht gleich
+es ein Problem bei der Abarbeitung von Vorgängen gibt, der Bot i.d.R. nicht
 komplett stehen bleibt. Im Allgemeinen ist dann nur die fehlerhafte Position
 betroffen - alle andere funktionieren weiter. [\[Nach oben\]](#)
 #### Fehlerbehandlung
