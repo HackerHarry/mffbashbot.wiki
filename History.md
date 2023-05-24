@@ -2,7 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
-| HB | when it's done | v2.84 | fix issue #88, updated Bulgarian translation (thanks [@Fauster](https://github.com/Fauster)) |
+| HB | when it's done | v2.84 | fix issue #88, updated Bulgarian translation (thanks [@Fauster](https://github.com/Fauster)), event field |
 | HB | 01.11.2022 | v2.83 | insect hotel, fix issue #86, updated Bulgarian translation (thanks [@Fauster](https://github.com/Fauster)), code cosmetics |
 | HB | 25.09.2022 | v2.82 | resolve issue #82, individual transport off farms 5, 6 and 8, code cosmetics |
 | HB | 21.05.2022 | v2.81 | add missing fishing bait, scouts production, scout tasks |
