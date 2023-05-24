@@ -230,27 +230,20 @@ Die Option zur Bedienung des Insektenhotels veranlasst den Bot die Belohnungen
 der Kasse einzusammeln und **vorhandenes** Futter im Futterlager ab einem
 Füllstand von unter 25% nachzufüllen. [\[Nach oben\]](#)
 #### Verschiedenes
-Äcker können erst ab Level vier vom Bot bedient werden.
+* Äcker können erst ab Level vier vom Bot bedient werden.
 
-Rosi wird nur dann einkaufen geschickt, wenn alle geforderten Waren in
-ausreichender Menge vorhanden sind.
+* Rosi wird nur dann einkaufen geschickt, wenn alle geforderten Waren in ausreichender Menge vorhanden sind.
 
-Waltraud wird, sofern selektiert, bei jedem (Neu)Start des Bots, danach alle
-24 Std. aktiviert.
+* Waltraud wird, sofern selektiert, bei jedem (Neu)Start des Bots, danach alle 24 Std. aktiviert.
 
-Ob die Bäume in der Bäumerei fertig sind, stellt der Bot an nur einem einzigen
-Baum fest - An dem in der oberen linken Ecke. Misch-Anpflanzungen kann der Bot
-also nicht abhandeln.
+* Ob die Bäume in der Bäumerei fertig sind, stellt der Bot an nur einem einzigen Baum fest - An dem in der oberen linken Ecke. Misch-Anpflanzungen kann der Bot also nicht abhandeln.
 
-Power-Ups können in Teichlingen über zwei Warteschlangen aktiviert werden.
+* Power-Ups können in Teichlingen über zwei Warteschlangen aktiviert werden.
 
-Die Lagerverwaltung wird nur dann aktiv, sofern von einer nachzukaufenden Ware
-mindestens ein Stück vorhanden ist.
+* Die Lagerverwaltung wird nur dann aktiv, sofern von einer nachzukaufenden Ware mindestens ein Stück vorhanden ist.
 
-Ein Farmname muss für den Bot eindeutig sein; auch über Servergrenzen hinweg.
+* Ein Farmname muss für den Bot eindeutig sein; auch über Servergrenzen hinweg.
 
-Die Update-Funktion schaut _nur_ bei Anmeldung an die GUI nach einer neuen
-Version. Es schadet also nicht, sich hin und wieder neu anzumelden.
+* Die Update-Funktion schaut _nur_ bei Anmeldung an die GUI nach einer neuen Version. Es schadet also nicht, sich hin und wieder neu anzumelden.
 
-Wird ein Farm-Passwort geändert ist es erforderlich, das Passwort in der `config.ini` Datei **anzupassen**
-und den Bot für diese Farm **neu zu starten**. [\[Nach oben\]](#)
+* Wird ein Farm-Passwort geändert ist es erforderlich, das Passwort in der `config.ini` Datei **anzupassen** und den Bot für diese Farm **neu zu starten**. [\[Nach oben\]](#)
