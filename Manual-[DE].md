@@ -242,6 +242,8 @@ Füllstand von unter 25% nachzufüllen. [\[Nach oben\]](#)
 
 * Die Lagerverwaltung wird nur dann aktiv, sofern von einer nachzukaufenden Ware mindestens ein Stück vorhanden ist.
 
+* Der Event-Acker wird aktuell nur bei aktivierter `Pfingstrosen-Event` Funktion und nur innerhalb des vorgegebenen Anbau-Zeitfensters bedient. Die passende Warteschlange findet sich in Teichlingen. Der Bot kauft **keine** Pflanzen des Event-Ackers nach.
+
 * Ein Farmname muss für den Bot eindeutig sein; auch über Servergrenzen hinweg.
 
 * Die Update-Funktion schaut _nur_ bei Anmeldung an die GUI nach einer neuen Version. Es schadet also nicht, sich hin und wieder neu anzumelden.
