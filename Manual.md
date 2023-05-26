@@ -3,7 +3,7 @@
     - [Structural changes](#Structural-changes)
     - [Misc](#misc)
 - [Starting the bot](#starting-the-bot)
-- [The bot's control elements (GUI in browser)](#the-bot-s-control-elements--gui-in-browser-)
+- [The bot's control elements (GUI in browser)](#the-bots-control-elements-gui-in-browser)
 - [How the bot works](#how-the-bot-works)
     - [Queues](#queues)
     - [Pony farm](#pony-farm)
