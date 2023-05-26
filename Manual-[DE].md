@@ -240,7 +240,7 @@ Füllstand von unter 25% nachzufüllen. [\[Nach oben\]](#)
 
 * Power-Ups können in Teichlingen über zwei Warteschlangen aktiviert werden.
 
-* Die Lagerverwaltung wird nur dann aktiv, sofern von einer nachzukaufenden Ware mindestens ein Stück vorhanden ist.
+* Die Lagerverwaltung wird nur dann aktiv, sofern von einer nachzukaufenden Ware noch mindestens ein Stück im Lager vorhanden ist.
 
 * Der Event-Acker wird aktuell nur bei aktivierter `Pfingstrosen-Event` Funktion und nur innerhalb des vorgegebenen Anbau-Zeitfensters bedient. Die passende Warteschlange findet sich in Teichlingen. Der Bot kauft **keine** Pflanzen des Event-Ackers nach.
 
