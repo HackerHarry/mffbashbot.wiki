@@ -1,25 +1,45 @@
 - [Basics](#basics)
+    - [Error handling](#error-handling)
+    - [Structural changes](#Structural-changes)
+    - [Misc](#misc)
 - [Starting the bot](#starting-the-bot)
 - [The bot's control elements (GUI in browser)](#the-bot-s-control-elements--gui-in-browser-)
 - [How the bot works](#how-the-bot-works)
+    - [Queues](#queues)
+    - [Pony farm](#pony-farm)
+    - [Auto-Transport](#auto-transport)
+    - [Flower arrangements](#flower-arrangements)
+    - [Speed eating](#speed-eating)
+    - [Animal hospital](#animal-hospital)
+    - [Butterflies](#butterflies)
+    - [Cow racing](#cow-racing)
+    - [Vineyard](#vineyard)
+    - [Scouts](#scouts)
+    - [Guild jobs](#guild-jobs)
+    - [Mega field](#mega-field)
+    - [Sushi bar](#sushi-bar)
+    - [Fishing shack](#fishing-shack)
+    - [Roadside Stands](#roadside-stands)
+    - [Insect hotel](#insect-hotel)
+    - [Other](#other)
 
 ## Basics
 
 This bot will basically do something for you, after you've started something.
 The idea is to **support the player play the game**, so the player can enjoy
-playing the game by investing around 10 to 30 minutes a day.
-
+playing the game by investing around 10 to 30 minutes a day. [\[To top\]](#)
+### Error handling
 The bot mostly doesn't care about the player making mistakes.
 If you want to seed corn, but don't have enough corn in stock, the bot will
 try to fulfill your request. This will (in this case) fail. That particular
 station won't be served any further until the player corrects the mistake and
-restarts that station.
-
+restarts that station. [\[To top\]](#)
+### Structural changes
 When you buy or change any building, you'll have to re-login using the `Back to
 logon` button. Otherwise the change can't be reflected with the GUI. If you tear
 down a building and build a new one on that very spot, it's recommended to clear
-out the associated queue in order to avoid problems.
-
+out the associated queue in order to avoid problems. [\[To top\]](#)
+### Misc
 If a station has multiple slots, only those will be served that aren't rented
 using coins. Exceptions are the speed eating, the wind mill and the pony farm.
 
@@ -32,7 +52,7 @@ in the file system using '%20'. Your farm name would look something like
 
 My bot hardly loses its cool. Meaning that if a station can't operate normally,
 the bot won't stop entirely. Typically, only the faulty position stops but
-the rest keep on working as expected.
+the rest keep on working as expected. [\[To top\]](#)
 
 
 ## Starting the bot
@@ -57,7 +77,7 @@ From version 2.50 onwards, the bot is run in a [Screen](https://en.wikipedia.org
 run multiple bots simultaneously this way. The total number of bots is mostly limited
 by the available screen resolution and CPU power.
 
-Switch between farms using CTRL-A, then the space bar.
+Switch between farms using CTRL-A, then the space bar. [\[To top\]](#)
 
 ## The bot's control elements (GUI in browser)
 
@@ -79,15 +99,15 @@ Please note, that you need to fill in TWO text boxes with the stables.
 The bot needs to know how many grain, corn, ... need to be fed.
 
 The `GO!` Button forces the bot to end its pause (defined as PAUSETIME in the bot
-script) and to start an iteration.
+script) and to start an iteration. [\[To top\]](#)
 
 
 ## How the bot works
 
 Let me say this again: 
 This bot will do something for you, after you've started something.
-
-The topmost element in a queue will be the next one to be served to that
+### Queues
+The topmost element in a queue will be the next one to be served at that
 position.
 
 If the topmost element is `Sleep`, the bot will leave that position alone. It
@@ -97,14 +117,12 @@ A single element in the queue gets repeated indefinitely.
 
 Two or more elements in a queue also get repeated. After the topmost element
 has been served, it moves to the bottom of the queue while the remaining items
-all move one up.
-
-You need to reach level four before fields can be cultivated by the bot.
-
+all move one up. [\[To top\]](#)
+### Pony farm
 The pony farm is controlled by only one queue. The bot will try to refill the
 feeder after a hack. You can control pony energy bar usage via the options.
-Mind that the max. number of pony energy bars will be added.
-
+Mind that the max. number of pony energy bars will be added. [\[To top\]](#)
+### Auto-Transport
 Automatic transportation off farms five, six & eight leaves as many seeds
 behind, that's needed to cultivate the current number of fields. So if you
 have two fields on farm five, the bot would leave 120 grain seeds on farm five.
@@ -124,23 +142,23 @@ or
 The vehicle gets sent back to the main farm for as long as `Sleep` is **not** the topmost item.<br>
 If `Sleep` is the only item in the transport-queue, the vehicle gets sent back
 emtpy to farm five to eight.<br>
-CAUTION: If you overload the vehicle, it will stay on farm one!
-
+CAUTION: If you overload the vehicle, it will stay on farm one! [\[To top\]](#)
+### Flower arrangements
 Flower arrangements on display will be watered automatically, exept those
-that don't need (any more) water.
-
+that don't need (any more) water. [\[To top\]](#)
+### Speed eating
 The speed eating contestant will be fed if the proper option is set.
-However, rewards will be collected automatically as well as the cash desk bonus.
-
+However, rewards will be collected automatically as well as the cash desk bonus. [\[To top\]](#)
+### Animal hospital
 Animals treated at the veterinary clinic, will be cured automagically.
-Only those tinctures are used, that don't cost coins and heal the quickest.
-
+Only those tinctures are used, that don't cost coins and heal the quickest. [\[To top\]](#)
+### Butterflies
 Butterflies are fed automagically. Make sure you have enough food.
 Use the `Butterflies` button to choose which eggs to buy. 
 Each iteration the bot tries to buy a desired egg max. 10 times per slot. **Danger**: This could eat up your pD!
 Automatically bought eggs will be fed until one step **before** the minimum blossom yield is reached.
-After that, the butterfly gets sent to the larger compound.
-
+After that, the butterfly gets sent to the larger compound. [\[To top\]](#)
+### Cow racing
 Cow training races can be started without user-interaction. Use the appropriate
 option from the options menu. Exclude cows ranked 1st if you wish. Environmental
 conditions (heat, rain, mud...) are taken into account. Prior to the race, the
@@ -151,8 +169,8 @@ non-coin equipment for you.
 Cow PvP races can also be started automatically via the options.
 The bot won't act until 90 mins before the race and select a cow that best
 matches the upcoming race's conditions. It will then equip and (if needed) buy 
-non-coin equipment, and sign your cow up for the race.
-
+non-coin equipment, and sign your cow up for the race. [\[To top\]](#)
+### Vineyard
 The vineyard options can be found under both `Options...` and `More Options...`.
 The bot can take care of your vine from the initial start to harvest.
 **Caution**: The Option `Keep replacing until spring is sunny` might be costly.
@@ -160,8 +178,8 @@ One should also take care of not accidently selecting options that cost coins.
 You can have the bot bottle and sell Wine, if you wish.
 If no free barrel iss available, the most mature wine will be bottled, barrels
 of the **same type** are repurchased and wine of the lowest quality is sold to the
-trader, if needed. The type of wine doesn't matter when it comes to selling it.
-
+trader, if needed. The type of wine doesn't matter when it comes to selling it. [\[To top\]](#)
+### Scouts
 Find the scouts' food production on the 2nd farmers' market.
 Scout tasks can be automated via `More Options...`.
 Pre-select the "food" that should be used to refill the scouts' energy.<br>
@@ -170,25 +188,25 @@ Please note:
 - The bot will only purchase non-coin task-related items
 - Charity tasks will be served, as long as there's enough items in stock
 - The bot only refills as much energy as is required to complete a task
-- In case a task requires multiple scouts, the bot **will not** see if all of them can be fed beforehand
-
+- In case a task requires multiple scouts, the bot **will not** see if all of them can be fed beforehand [\[To top\]](#)
+### Guild jobs
 If you want to help produce stuff for a guild job, you first need to feed
 or provide the proper goods from the guilds' stock to a position. After that,
 the bot will notice that circumstance and treat that position as a guild job.
 An exception is when you cultivate a field for the guild job. As long as you've
 chosen the proper profession, the field will produce for the guild without
-further intervention.
-
+further intervention. [\[To top\]](#)
+### Mega field
 Required goods at the vehicle hall (mega field) will be worked on in a
 left-to-right order. Fertilising machines can not be automated by the bot.
 If your harvesting device uses up all its durability, the bot will try and buy
-a new one, provided it's a non-coin item.
-
+a new one, provided it's a non-coin item. [\[To top\]](#)
+### Sushi bar
 Using the corresponding queues, you can control the production for the sushi bar.
 The options allow you to place one dish from each category on a plate. The bot
 will try and keep that dish available on one plate so customers can help
-themselves. Fully served customers are automatically cashed out.
-
+themselves. Fully served customers are automatically cashed out. [\[To top\]](#)
+### Fishing shack
 Make the fisherman do his job by setting the proper options. Pre-selected non-coin
 fishing gear is bought by the bot, once exhausted.
 You can also set an option to preferring the production of a certain bait.
@@ -196,30 +214,36 @@ The selection `Auto` produces non-coin items, where there's sufficient ingredien
 treasure box, automatically in accordance to your fishing level.
 The bot only looks if there's enough needed items in the treasure box, then proceeds
 to producing that food before all other elements in the queue. The queue is
-**not** updated if a preferred or `Auto` item gets produced.
-
+**not** updated if a preferred or `Auto` item gets produced. [\[To top\]](#)
+### Roadside Stands
 Only non-rentable slots of the fruit stands (Roadside Stands) are supported.
-Don't forget to activate a slot at least once, so the bot can take over.
-
+Don't forget to activate a slot at least once, so the bot can take over. [\[To top\]](#)
+### Insect hotel
 If you activate the option to serve the insect hotel the bot will collect the
 cash desk bonus and refill **already present** food in the warehouse if the
-filling level falls below 25%.
+filling level falls below 25%. [\[To top\]](#)
+### Other
+* You need to reach level four before fields can be cultivated by the bot.
 
-Rosy will only be sent shopping if all required goods are available in
+* Rosy will only be sent shopping if all required goods are available in
 sufficient quantity.
 
-The Lucky Donkey Luke is collected (if selected) upon every bot (re)start,
+* The Lucky Donkey Luke is collected (if selected) upon every bot (re)start,
 and afterwards every 24 hrs.
 
-The bot determines plucking-readiness of trees only by one single tree:
+* The bot determines plucking-readiness of trees only by one single tree:
 The top left one. That's why you can not have the bot plant different trees
 in one go.
 
-You may activate power-ups in Pondsville using two queues.
+* You may activate power-ups in Pondsville using two queues.
 
-The farm name has to be unique. This means server independently unique.
+* Stock management will only repurchase goods if there is at least one piece of the goods to be repurchased left in stock.
 
-The update handler only looks for a new version upon login from the GUI.
+* Switch on `Peonies event` if you want auto-planting on the Event Field. This only works within the events' predefined time frame. Find the appropriate queue in Pondsville. Mind you, the bot will **not** pruchase goods at the Event Field.
+
+* The farm name has to be unique. This means server independently unique.
+
+* The update handler only looks for a new version upon login from the GUI.
 A re-login every now and then can be helpful.
 
-If you change a farms' password, make sure to **restart the bot** and **adjust** the config.ini for that particular farm.
+* If you change a farms' password, make sure to **restart the bot** and **adjust** the `config.ini` for that particular farm. [\[To top\]](#)
