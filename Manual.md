@@ -239,7 +239,7 @@ in one go.
 
 * Stock management will only repurchase goods if there is at least one piece of the goods to be repurchased left in stock.
 
-* Switch on `Peonies event` if you want auto-planting on the Event Field. This only works within the events' predefined time frame. Find the appropriate queue in Pondsville. Mind you, the bot will **not** pruchase goods at the Event Field.
+* Auto-planting on the Event Field can be activated via the options. This only works within the events' predefined time frame - outside it, the option will be deactivated. Find the appropriate queue in Pondsville. Mind you, the bot will **not** pruchase goods for the Event Field.
 
 * The farm name has to be unique. This means server independently unique.
 
