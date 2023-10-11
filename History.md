@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
+| HB | when it's done | v2.88 |  farm 9, auto-transport off/to farm 9 |
 | HB | 04.10.2023 | v2.87 | new plants for event field, code cosmetics, Debian 11 & 12 support |
 | HB | 10.08.2023 | v2.86 | new plants for event field, code cosmetics |
 | HB | 12.07.2023 | v2.85 | code cosmetics, updated Bulgarian translation (thanks [@Fauster](https://github.com/Fauster)), event field is now an option |
