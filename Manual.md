@@ -131,7 +131,7 @@ Auto-Transport off farms five, six & eight is limited to the items that can be g
 there, unless you make a choice from the `Transport this off of farm [5|6|8]` menu.
 In that case, the bot will transport off **only the chosen item**.
 
-Auto-Transport TO farms five to eight (can be found in Pondsville) takes place if
+Auto-Transport TO farms five to nine (can be found in Pondsville) takes place if
 one of these conditions is met:
 - The vehicles capacity is exhausted (exactly)
 or
