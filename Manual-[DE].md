@@ -132,7 +132,7 @@ Dinge, die dort auf Äckern angebaut werden können, es sei denn, es wird aus ei
 der `Abtransportieren von Farm [5|6|8]` Pull-Down-Menüs eine Auswahl getroffen.
 Dann wird **nur das dort Ausgewählte** abtransportiert.
 
-Der Auto-Transport ZU den Farmen fünf bis acht (zu finden in Teichlingen) findet
+Der Auto-Transport ZU den Farmen fünf bis neun (zu finden in Teichlingen) findet
 unter folgenden Bedingungen statt:
 - Die Kapazität des gewählten Fahrzeuges ist exakt ausgenutzt
 oder
