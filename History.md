@@ -212,7 +212,7 @@
 | HB | 30.11.2014 | | massive debugging | 
 | HB | 29.11.2014 | | added plant mega field function | 
 | HB | 28.11.2014 | | added harvest mega field function | 
-| HB | 19.11.2014 | | added umask of 002 so www-data wont get into trouble writing to the files | 
+| HB | 19.11.2014 | | added umask of 002 so www-data won't get into trouble writing to the files | 
 | HB | 21.10.2014 | | simplified AJAX requests (to upjers) | 
 | HB | 20.10.2014 | | fixed bug in tree handling | 
 | HB | 19.10.2014 | | redesign of sleep function | 
