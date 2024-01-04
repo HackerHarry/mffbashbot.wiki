@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
+| HB | 04.01.2024 | v2.91 | fix issue #100, code cosmetics |
 | HB | 05.12.2023 | v2.90 | new plants for event field |
 | HB | 25.10.2023 | v2.89 | new plants for event field, bug fix, code cosmetics |
 | HB | 14.10.2023 | v2.88 | farm 9, auto-transport off/to farm 9 |
