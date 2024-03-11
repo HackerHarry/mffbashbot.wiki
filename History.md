@@ -2,7 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
-| HB | when it's done | v2.93 | fix issue #106 |
+| HB | when it's done | v2.93 | fix issue #106, new plants for event field |
 | HB | 23.01.2024 | v2.92 | new plants for event field |
 | HB | 04.01.2024 | v2.91 | fix issue #100, code cosmetics |
 | HB | 05.12.2023 | v2.90 | new plants for event field |
