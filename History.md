@@ -2,7 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
-| HB | 28.05.2024 | v2.95.1 | new plants for event field |
+| HB | 28.05.2024 | v2.95.1 | new plants for event field, updated Bulgarian translation (thanks [@Fauster](https://github.com/Fauster)) |
 | HB | 14.05.2024 | v2.95 | new plants for event field |
 | HB | 30.04.2024 | v2.94 | new plants for event field |
 | HB | 12.03.2024 | v2.93 | fix issue #106, new plants for event field, updated Bulgarian translation (thanks [@Fauster](https://github.com/Fauster)), code cosmetics |
