@@ -1,17 +1,17 @@
 If you want to help translate the bot's GUI to another language, here's
 a little guidance.
 
-- Accept the burden of maintaining your translation
+- **Accept the burden of maintaining your translation**
 
 - File should be created as UTF-8 using UNIX-style line breaks.
 
-- In the GUI's lang folder, copy lang.en.php to lang.xx.php, where xx is the
+- In the GUI's lang folder, copy `lang.en.php` to `lang.xx.php`, where xx is the
   two letter code of the language, you want to translate to. Ideally, this
   code is the same as the top level domain of your MFF game server.
 
-- Translate all contained strings in the newly created lang.xx.php
+- Translate all contained strings in the newly created `lang.xx.php`
 
-- Change the lang.php file to reflect the new language code for testing.
+- Change the `lang.php` file to reflect the new language code for testing.
 
 - TEST your new language file, for i won't be testing it
 
