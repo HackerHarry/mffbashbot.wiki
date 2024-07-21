@@ -2,7 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
-| HB | when it's done | v2.95.3 | collect green house points bonus, adjust nice level if desired |
+| HB | 21.07.2024 | v2.95.3 | collect green house points bonus, adjust nice level if desired |
 | HB | 06.07.2024 | v2.95.2 | monster fruit expansion, leaner language files, code cosmetics |
 | HB | 28.05.2024 | v2.95.1 | new plants for event field, updated Bulgarian translation (thanks [@Fauster](https://github.com/Fauster)), updated Polish translation (thanks [@IGrzesi](https://github.com/IGrzesi)) |
 | HB | 14.05.2024 | v2.95 | new plants for event field |
