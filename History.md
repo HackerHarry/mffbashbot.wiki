@@ -2,7 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
-| HB | when it's done | ~~2.95.5~~ 2.96  | farm 10, auto-transport off/to farm 10 |
+| HB | 20.10.2024 | 2.96  | farm 10, auto-transport off/to farm 10 |
 | HB | 01.10.2024 | 2.95.4 | new plants for event field |
 | HB | 21.07.2024 | 2.95.3 | collect green house points bonus, adjust nice level if desired |
 | HB | 06.07.2024 | 2.95.2 | monster fruit expansion, leaner language files, code cosmetics |
