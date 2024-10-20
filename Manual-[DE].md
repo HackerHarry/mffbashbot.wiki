@@ -123,16 +123,16 @@ Der Ponyhof wird von nur einer Warteschlange bedient. Nach einem Ausritt wird
 versucht, den Futterspender komplett zu füllen. Pony-Kraftriegel können über die
 Optionen zugeschaltet werden. Hierbei wird immer die maximale Anzahl an Kraftriegeln eingeworfen. [\[Nach oben\]](#)
 #### Automatischer Transport
-Die automatische Transportfunktion weg von den Farmen fünf, sechs & acht,
+Die automatische Transportfunktion weg von den Farmen 5, 6, 8 & 10,
 lässt immer so viel Saatgut zurück, wie zum Anbau auf verfügbaren Äckern
 notwendig wäre. Dieses Verhalten lässt sich ohne Eingriff in den Code nicht
 ändern.
-Der Auto-Transport weg von den Farmen fünf, sechs & acht beschränkt sich auf die
+Der Auto-Transport weg von den Farmen 5, 6, 8 und 10 beschränkt sich auf die
 Dinge, die dort auf Äckern angebaut werden können, es sei denn, es wird aus einem
-der `Abtransportieren von Farm [5|6|8]` Pull-Down-Menüs eine Auswahl getroffen.
+der `Abtransportieren von Farm [5|6|8|10]` Pull-Down-Menüs eine Auswahl getroffen.
 Dann wird **nur das dort Ausgewählte** abtransportiert.
 
-Der Auto-Transport ZU den Farmen fünf bis neun (zu finden in Teichlingen) findet
+Der Auto-Transport ZU den Farmen 5 bis 10 (zu finden in Teichlingen) findet
 unter folgenden Bedingungen statt:
 - Die Kapazität des gewählten Fahrzeuges ist exakt ausgenutzt
 oder
@@ -142,7 +142,7 @@ oder
 
 Das Fahrzeug wird, solange `Sleep` **nicht** das oberste Element in der Warteschlange ist, zurück zur Farm eins geschickt.
 Wenn in der Transport-Warteschlange nur ein `Sleep` steht, wir das Fahrzeug
-leer zur Farm fünf bis acht geschickt.<br>
+leer zur Farm 5 bis 10 geschickt.<br>
 ACHTUNG: Wird das Fahrzeug überladen, bleibt es auf Farm eins stehen! [\[Nach oben\]](#)
 #### Gestecke
 Ausgestellte Gestecke auf dem Bauernmarkt, werden automatisch gegossen.
