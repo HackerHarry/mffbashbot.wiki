@@ -123,15 +123,15 @@ The pony farm is controlled by only one queue. The bot will try to refill the
 feeder after a hack. You can control pony energy bar usage via the options.
 Mind that the max. number of pony energy bars will be added. [\[To top\]](#)
 ### Auto-Transport
-Automatic transportation off farms five, six & eight leaves as many seeds
+Automatic transportation off farms 5, 6, 8 & 10 leaves as many seeds
 behind, that's needed to cultivate the current number of fields. So if you
 have two fields on farm five, the bot would leave 120 grain seeds on farm five.
 This behaviour cannot be altered without changing the code.
-Auto-Transport off farms five, six & eight is limited to the items that can be grown
-there, unless you make a choice from the `Transport this off of farm [5|6|8]` menu.
+Auto-Transport off farms 5, 6, 8 & 10 is limited to the items that can be grown
+there, unless you make a choice from the `Transport this off of farm [5|6|8|10]` menu.
 In that case, the bot will transport off **only the chosen item**.
 
-Auto-Transport TO farms five to nine (can be found in Pondsville) takes place if
+Auto-Transport TO farms 5 to 10 (can be found in Pondsville) takes place if
 one of these conditions is met:
 - The vehicles capacity is exhausted (exactly)
 or
