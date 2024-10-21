@@ -8,6 +8,7 @@ Tokens of appreciation, (not only) in the form of a voluntary donation, are glad
 ## Donation history
 | Date<br>Datum | Donor<br>Spender/in | Amount<br>Betrag |
 |:---:| :----- |--------:|
+| 21. OKT 2024 | Maik S. | 10.00€ |
 | 21. JUL 2024 | Maik S. | 10.00€ |
 | 13. JUL 2024 | Keule1210 | 10.00€ |
 | 30. JUN 2024 | Karol S. |  13.37€ |
