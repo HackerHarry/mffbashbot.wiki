@@ -160,7 +160,8 @@ vorhanden ist. Unter dem `Schmetterlinge` Knopf können Schmetterlingseier zum K
 markiert werden. Der Bot unternimmt pro Durchlauf maximal 10 Kaufversuche pro Slot.
 **Vorsicht**: Das kann schnell viele kT verbrauchen! Automatisch gekaufte Eier werden
 gefüttert bis eine Stufe **vor** der minimalen Blütenausbeute erreicht ist, anschliessend
-wird der Schmetterling ins große Gehege entlassen. [\[Nach oben\]](#)
+wird der Schmetterling ins große Gehege entlassen. Der Bot kauft nur Brennessel oder
+Dschungel-Gurke zur Dekoration ein. [\[Nach oben\]](#)
 #### Kuhrennen
 Kuh-Trainingsrennen können automatisiert über die Optionen gestartet werden.
 Kühe, die bereits Rang eins erreicht haben, können wahlweise vom Rennen
