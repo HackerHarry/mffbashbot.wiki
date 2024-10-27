@@ -157,7 +157,8 @@ Butterflies are fed automagically. Make sure you have enough food.
 Use the `Butterflies` button to choose which eggs to buy. 
 Each iteration the bot tries to buy a desired egg max. 10 times per slot. **Danger**: This could eat up your pD!
 Automatically bought eggs will be fed until one step **before** the minimum blossom yield is reached.
-After that, the butterfly gets sent to the larger compound. [\[To top\]](#)
+After that, the butterfly gets sent to the larger compound.
+The Bot only buys two types of decoration (their names are unknown to the author). [\[To top\]](#)
 ### Cow racing
 Cow training races can be started without user-interaction. Use the appropriate
 option from the options menu. Exclude cows ranked 1st if you wish. Environmental
