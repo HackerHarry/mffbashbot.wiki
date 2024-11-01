@@ -172,7 +172,7 @@ The bot won't act until 90 mins before the race and select a cow that best
 matches the upcoming race's conditions. It will then equip and (if needed) buy 
 non-coin equipment, and sign your cow up for the race. [\[To top\]](#)
 ### Vineyard
-The vineyard options can be found under both `Options...` and `More Options...`.
+The vineyard options can be found under both `Options...` and `More options...`.
 The bot can take care of your vine from the initial start to harvest.
 **Caution**: The Option `Keep replacing until spring is sunny` might be costly.
 One should also take care of not accidently selecting options that cost coins.
@@ -182,7 +182,7 @@ of the **same type** are repurchased and wine of the lowest quality is sold to t
 trader, if needed. The type of wine doesn't matter when it comes to selling it. [\[To top\]](#)
 ### Scouts
 Find the scouts' food production on the 2nd farmers' market.
-Scout tasks can be automated via `More Options...`.
+Scout tasks can be automated via `More options...`.
 Pre-select the "food" that should be used to refill the scouts' energy.<br>
 Please note:
 
