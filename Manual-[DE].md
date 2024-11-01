@@ -18,6 +18,7 @@
     - [Klub-Aufträge](#klub-aufträge)
     - [Güterhof](#güterhof)
     - [Sushibar](#sushibar)
+    - [Gewürzhaus](#gewürzhaus)
     - [Angelhütte](#angelhütte)
     - [Obststände](#obststände)
     - [Insektenhotel](#insektenhotel)
@@ -213,6 +214,20 @@ werden. Die Optionen gestatten es, je ein Gericht aus einer Kategorie auf einen
 Teller zu legen. Der Bot versucht dafür zu sorgen, dass dieses Gericht immer
 auf genau einem Teller zu finden ist, damit Kunden sich daran bedienen können.
 Vollständig bediente Kunden werden automatisch abkassiert. [\[Nach oben\]](#)
+#### Gewürzhaus
+Der Ofen des Gewürzhauses kann über die Pull-Down Menüs unter `Mehr Optionen...`
+befüllt werden. Wie gewohnt, übernimmt der Bot nachdem der Ofen einmalig
+angestartet wurde. Der Bot füllt einen Slot ausschließlich mit der gewählten
+Sorte auf und versucht dabei das Fach bis an die Kapazitätsgrenze zu füllen.
+Verschiedene Sorten in ein Fach zu füllen, wird nicht unterstützt.
+Saatgut, das zur Bestellung **eines Feldes** benötigt wird, wird nicht
+verarbeitet und verbleibt im Lager. Sollten zu wenige Güter im Lager sein,
+wird der betroffene Slot nicht befüllt.
+
+Die Mühlen werden über Warteschlangen auf Farm 10 bedient. Vorheriges Anstarten
+ist auch hier Pflicht. Auch hier wird versucht, bis zum Maximum einzufüllen.
+Nachgefüllt wird, sobald nichts mehr zum Mahlen übrig ist.
+Der Mühlen-Booster wird vom Bot **nicht** berücksichtigt. [\[Nach oben\]](#)
 #### Angelhütte
 Der Angler kann über die passenden Optionen automatisch angeln geschickt werden.
 Vorgewählte Nicht-Coin Anglerausrüstung wird automatisch nachgekauft.
