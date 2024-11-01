@@ -18,6 +18,7 @@
     - [Guild jobs](#guild-jobs)
     - [Mega field](#mega-field)
     - [Sushi bar](#sushi-bar)
+    - [Spice house](#spice-house)
     - [Fishing shack](#fishing-shack)
     - [Roadside Stands](#roadside-stands)
     - [Insect hotel](#insect-hotel)
@@ -207,6 +208,18 @@ Using the corresponding queues, you can control the production for the sushi bar
 The options allow you to place one dish from each category on a plate. The bot
 will try and keep that dish available on one plate so customers can help
 themselves. Fully served customers are automatically cashed out. [\[To top\]](#)
+### Spice house
+Use the pull-down menus under `More options...` to tell the bot what to put into
+the oven. Remember to start the oven manually once. Slots are filled to their
+maximum capacity and with the selected spice only. Filling different crops in
+one compartment is not supported. As a safety measure, the bot won't touch crop
+needed to cultivate **one field**. In case there's not enough goods available,
+the affected slot will not be filled.
+
+Mills can be served using the queues on farm 10. A manual start is mandatory
+here as well. As soon as the mill runs out of goods, the bot will try to do a
+refill to the mills' max. capacity. The Mill-Booster will **not** be taken into
+account by the bot. [\[To top\]](#)
 ### Fishing shack
 Make the fisherman do his job by setting the proper options. Pre-selected non-coin
 fishing gear is bought by the bot, once exhausted.
