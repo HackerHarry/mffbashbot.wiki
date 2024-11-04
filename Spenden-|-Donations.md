@@ -8,6 +8,7 @@ Tokens of appreciation, (not only) in the form of a voluntary donation, are glad
 ## Donation history
 | Date<br>Datum | Donor<br>Spender/in | Amount<br>Betrag |
 |:---:| :----- |--------:|
+| 04. NOV 2024 | Maik S. | 10.00€ |
 | 21. OKT 2024 | Maik S. | 10.00€ |
 | 21. JUL 2024 | Maik S. | 10.00€ |
 | 13. JUL 2024 | Keule1210 | 10.00€ |
@@ -15,3 +16,6 @@ Tokens of appreciation, (not only) in the form of a voluntary donation, are glad
 | 12. AUG 2023 | Keule1210 |  5.00€ |
 | 05. AUG 2021 | Keule1210 |  5.00€ |
 | 20. JUL 2021 | Keule1210 | 10.00€ |
+
+Vielen Dank für eure Unterstützung!<br>
+Thanks a bunch for your support!
