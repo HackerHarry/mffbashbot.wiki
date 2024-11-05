@@ -57,7 +57,7 @@ Fehlende oder überzählige Warteschlangen auf den Farmen können mithilfe der
 gelöscht werden.
 
 Falls Deine Farm ein Leerzeichen im Namen hat, stelle sicher, dieses
-im Ordnernamen durch '%20' zu ersetzen. Dein Farmname würde dann etwa so
+im Ordnernamen durch `%20` zu ersetzen. Dein Farmname würde dann etwa so
 aussehen: `Meine%20Farm` [\[Nach oben\]](#)
 
 ## Start des Bots
