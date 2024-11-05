@@ -48,7 +48,7 @@ Missing or superfluous queues on normal farms can be added or deleted by using
 the `Correct queue numbers once` option.
 
 If you have a farm name with a white space in it, make sure to substitute it
-in the file system using '%20'. Your farm name would look something like
+in the file system using `%20`. Your farm name would look something like
 `My%20farm`.
 
 My bot hardly loses its cool. Meaning that if a station can't operate normally,
