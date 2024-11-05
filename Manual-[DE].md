@@ -157,7 +157,7 @@ Tiere in der Tierklinik werden ebenfalls während eines laufenden Behandlungszyk
 Hierbei werden nur die Tinkturen verwendet, die die schnellste Heilung bringen und keine Coins kosten. [\[Nach oben\]](#)
 #### Schmetterlinge
 Schmetterlinge werden automatisch gefüttert. Stelle sicher, dass genug Futter
-vorhanden ist. Unter dem `Schmetterlinge` Knopf können Schmetterlingseier zum Kauf
+vorhanden ist. Unter dem `Schmetterlinge...` Knopf können Schmetterlingseier zum Kauf
 markiert werden. Der Bot unternimmt pro Durchlauf maximal 10 Kaufversuche pro Slot.
 **Vorsicht**: Das kann schnell viele kT verbrauchen! Automatisch gekaufte Eier werden
 gefüttert bis eine Stufe **vor** der minimalen Blütenausbeute erreicht ist, anschliessend
