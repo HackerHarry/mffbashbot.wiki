@@ -3,7 +3,7 @@ Find links to different topics on the side bar to the right.
 
 
 ### Willkommen zum mffbashbot Wiki
-Artikiel zu verschiedenen Themen finden sich im rechten Navigationsbereich.
+Artikel zu verschiedenen Themen finden sich im rechten Navigationsbereich.
 ***
 
 This software uses among other things [@Stephen Dolan](https://github.com/stedolan)'s excellent [jq](https://stedolan.github.io/jq/) and Twitter's [Bootstrap](https://getbootstrap.com/)<br>
