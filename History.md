@@ -2,7 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
-| HB | when it's done | 2.96.4 | leaner language files, few language specific error messages |
+| HB | when it's done | 2.96.4 | leaner language files, few localised error messages |
 | HB | 22.12.2024 | 2.96.3 | fix handling of sheep collection point bonus (thanks Niknak), handling of certain spice house customers, more efficient handling of event garden plants |
 | HB | 05.12.2024 | 2.96.2 | new plants for event field |
 | HB | 01.11.2024 | 2.96.1 | spice house oven & mill, new plants for event field |
