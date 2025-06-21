@@ -29,7 +29,8 @@
 Grundsätzlich tut der Bot erst dann etwas, wenn der Spieler vorher etwas
 gestartet hat. Die Idee dahinter ist, dass der Bot **eine Arbeitserleichterung**
 sein soll; so dass der Spieler das Spiel genießen kann, indem er etwa 10 bis
-30 Minuten pro Tag investiert.
+30 Minuten pro Tag investiert. Der Bot ist **nicht** dafür gedacht, das ganze
+Spiel komplett zu automatisieren.
 
 Der Bot ist nur schwer aus der Ruhe zu bringen. Damit ist gemeint, dass wenn
 es ein Problem bei der Abarbeitung von Vorgängen gibt, der Bot i.d.R. nicht
