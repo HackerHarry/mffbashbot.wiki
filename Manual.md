@@ -210,6 +210,13 @@ The options allow you to place one dish from each category on a plate. The bot
 will try and keep that dish available on one plate so customers can help
 themselves. Fully served customers are automatically cashed out. [\[To top\]](#)
 ### Spice house
+Spice house customers are served, after the corresponding option is selected
+**along with** the option `Send spice house customers away, who cannot be served`.
+This feature is intended for players who have completed quest serial six.
+Prior to serving customers, the bot makes sure to hold back crop for three
+fields. This means crop, that can be planted on farm 10. **All other items**
+will be served to customers, for as long as there's enough items in stock.
+
 Use the pull-down menus under `More options...` to tell the bot what to put into
 the oven. Remember to start the oven manually once. Slots are filled to their
 maximum capacity and with the selected spice only. Filling different crops in
