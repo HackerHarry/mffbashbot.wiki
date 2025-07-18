@@ -216,6 +216,14 @@ Teller zu legen. Der Bot versucht dafür zu sorgen, dass dieses Gericht immer
 auf genau einem Teller zu finden ist, damit Kunden sich daran bedienen können.
 Vollständig bediente Kunden werden automatisch abkassiert. [\[Nach oben\]](#)
 #### Gewürzhaus
+Gewürzhaus-Kunden werden nach Auswahl der entsprechenden Option bedient, sofern
+die Option `Nicht bedienbare Gewürzhaus-Kunden wegschicken` **ebenfalls**
+aktiviert ist. Die automatische Bedienung von Gewürzhaus-Kunden ist für Spieler
+gedacht, die Questreihe sechs bereits abgeschlossen haben.
+Vor der Bedienung wird sichergestellt, daß Saatgut, welches auf Farm 10 angebaut
+werden kann, für drei volle Felder zurückgehalten wird. **Alle anderen** zur
+Bedienung eingesetzten Dinge werden ausgegeben, solange genug Ware im Lager ist.
+
 Der Ofen des Gewürzhauses kann über die Pull-Down Menüs unter `Mehr Optionen...`
 befüllt werden. Wie gewohnt, übernimmt der Bot nachdem der Ofen einmalig
 angestartet wurde. Der Bot füllt einen Slot ausschließlich mit der gewählten
