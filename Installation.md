@@ -1,7 +1,7 @@
-[Windows using Cygwin](https://github.com/HackerHarry/mffbashbot/wiki/Installation#Windows-using-Cygwin)<br>
-[Debian-based GNU/Linux distributions](https://github.com/HackerHarry/mffbashbot/wiki/Installation#Debian-based-GNULinux-distributions)<br>
-[Windows 10 Subsystem for Linux](https://github.com/HackerHarry/mffbashbot/wiki/Installation#Windows-10-Subsystem-for-Linux)<br>
-[Android using Termux](https://github.com/HackerHarry/mffbashbot/wiki/Installation#Android-using-Termux)
+* [Windows using Cygwin](https://github.com/HackerHarry/mffbashbot/wiki/Installation#Windows-using-Cygwin)<br>
+* [Debian-based GNU/Linux distributions](https://github.com/HackerHarry/mffbashbot/wiki/Installation#Debian-based-GNULinux-distributions)<br>
+* [Windows 10 Subsystem for Linux](https://github.com/HackerHarry/mffbashbot/wiki/Installation#Windows-10-Subsystem-for-Linux)<br>
+* [Android using Termux](https://github.com/HackerHarry/mffbashbot/wiki/Installation#Android-using-Termux)
 
 ### Windows using Cygwin
 Tested on Windows 7 SP1 x86 and Windows 10 x64
