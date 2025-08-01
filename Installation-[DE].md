@@ -112,8 +112,7 @@ nun einige Pakete.
 apt-get update && apt-get upgrade
 apt-get -qq install wget sudo dialog apt-utils
 ```
-Jetzt fügst Du mit `adduser bot` einen neuen Benutzer hinzu. Den Namen des 
-neuen Benutzers halten wir absichtlich kurz. Dazu später mehr.
+Jetzt fügst Du mit `adduser bot` einen neuen Benutzer hinzu. 
 Jetzt genehmigst Du dem neuen Benutzer großzügige `sudo` Rechte.
 `echo "bot       ALL= NOPASSWD: ALL">/etc/sudoers.d/bot-no-sudo-password`
 Dann führst Du `hash -r` aus und verlässt die Debian-Umgebung mit `exit`.
