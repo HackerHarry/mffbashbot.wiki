@@ -104,8 +104,7 @@ Within this ..well.. Debian emulation you can update and install a few packages.
 apt-get update && apt-get upgrade
 apt-get -qq install wget sudo dialog apt-utils
 ```
-Add a new user: `adduser bot`. We are keeping the username short on purpose. 
-More on that later.
+Add a new user: `adduser bot`. 
 The new user receives comprehensive `sudo` rights.
 `echo "bot       ALL= NOPASSWD: ALL">/etc/sudoers.d/bot-no-sudo-password`
 Run `hash -r` afterwards and leave the Debian environment by typing `exit`.
