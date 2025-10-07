@@ -2,7 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
-| HB | when it's done | 2.96.6 | collect worker bee points ponus, basic train handling, code cosmetics |
+| HB | when it's done | 2.96.6 | collect worker bee points ponus, basic train handling, code cosmetics, update Polish translation (thanks [@IGrzesi](https://github.com/IGrzesi)) |
 | HB | 18.07.2025 | 2.96.5 | serve spice house customers, code cosmetics |
 | HB | 22.02.2025 | 2.96.4 | leaner language files, few localised error messages, code cosmetics |
 | HB | 22.12.2024 | 2.96.3 | fix handling of sheep collection point bonus (thanks Niknak), handling of certain spice house customers, more efficient handling of event garden plants |
