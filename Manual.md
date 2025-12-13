@@ -22,6 +22,7 @@
     - [Fishing shack](#fishing-shack)
     - [Roadside Stands](#roadside-stands)
     - [Insect hotel](#insect-hotel)
+    - [Freight Terminal](#freight-terminal)
     - [Other](#other)
 
 ## Basics
@@ -43,7 +44,8 @@ down a building and build a new one on that very spot, it's recommended to clear
 out the associated queue in order to avoid problems. [\[To top\]](#)
 ### Misc
 If a station has multiple slots, only those will be served that aren't rented
-using coins. Exceptions are the speed eating, the wind mill and the pony farm.
+using coins. Exceptions are the speed eating, the wind mill, the pony farm and
+the freight terminal
 
 Missing or superfluous queues on normal farms can be added or deleted by using
 the `Correct queue numbers once` option.
@@ -244,28 +246,42 @@ Don't forget to activate a slot at least once, so the bot can take over. [\[To t
 If you activate the option to serve the insect hotel the bot will collect the
 cash desk bonus and refill **already present** food in the warehouse if the
 filling level falls below 25%. [\[To top\]](#)
+### Freight Terminal
+In order for the bot to take care of your transports
+* the option `Load and dispatch trains` needs to be checked
+* the player needs to have sent a loaded train on a tour
+* that tour needs to complete **and**
+* the trader must to be ready for the next tour.
+
+The bot will try to send the **same** engine on the **same** track back to
+the trader and will only serve **one trader at max**.
+
+At a station, a sufficient number of **suitable** carriages must be available for
+connected traders to be served. The bot **will not** check if a carriage can
+load a certain product type.
+
+Repairs or replacements will not be handled by the bot.
+If the bot encounters an engine with insufficient durability or energy, the
+train will not be dispatched. Carriages with insufficient durability will be
+skipped by the bot.
+
+If a tour requires multiple trips, the bot will attempt to carry them out
+appropriately, taking into account the goods that have already been delivered.
+
+The bot serves all four slots at the train stations. [\[To top\]](#)
 ### Other
 * You need to reach level four before fields can be cultivated by the bot.
-
 * Rosy will only be sent shopping if all required goods are available in
 sufficient quantity.
-
 * The Lucky Donkey Luke is collected (if selected) upon every bot (re)start,
 and afterwards every 24 hrs.
-
 * The bot determines plucking-readiness of trees only by one single tree:
 The top left one. That's why you can not have the bot plant different trees
 in one go.
-
 * You may activate power-ups in Pondsville using two queues.
-
 * Stock management will only repurchase goods if there is at least one piece of the goods to be repurchased left in stock.
-
 * Auto-planting on the Event Field can be activated via the options. This only works within the events' predefined time frame - outside it, the option will be deactivated. Find the appropriate queue in Pondsville. Mind you, the bot will **not** pruchase goods for the Event Field.
-
 * The farm name has to be unique. This means server independently unique.
-
 * The update handler only looks for a new version upon login from the GUI.
 A re-login every now and then can be helpful.
-
 * If you change a farms' password, make sure to **restart the bot** and **adjust** the `config.ini` for that particular farm. [\[To top\]](#)
