@@ -22,6 +22,7 @@
     - [Angelhütte](#angelhütte)
     - [Obststände](#obststände)
     - [Insektenhotel](#insektenhotel)
+    - [Güterbahnhof](#güterbahnhof)
     - [Verschiedenes](#verschiedenes)
 
 ## Grundsätzliches
@@ -51,7 +52,7 @@ sollte die passende Warteschlange (sofern vorhanden) **geleert** und neu
 befüllt werden. So werden mögliche Probleme vermieden. [\[Nach oben\]](#)
 #### Diverses
 Slots, die durch Coins angemietet sind, werden **nicht bedient**. Ausnahmen bilden
-das Wettmampfen, die Windmühle und der Ponyhof.
+das Wettmampfen, die Windmühle, der Ponyhof und der Güterbahnhof.
 
 Fehlende oder überzählige Warteschlangen auf den Farmen können mithilfe der
 `Anzahl Warteschlangen einmalig korrigieren` Option passend erzeugt bzw.
@@ -254,23 +255,37 @@ Nicht vergessen, einen Slot zu aktivieren, damit der Bot übernehmen kann. [\[Na
 Die Option zur Bedienung des Insektenhotels veranlasst den Bot die Belohnungen
 der Kasse einzusammeln und **vorhandenes** Futter im Futterlager ab einem
 Füllstand von unter 25% nachzufüllen. [\[Nach oben\]](#)
+#### Güterbahnhof
+Der Bot wird hier aktiv,
+* nachdem der Spieler die Option `Züge beladen und abschicken` aktiviert,
+* einen Zug auf eine Tour geschickt hat,
+* diese beendet ist **und**
+* der Händler auf dieser Tour zum erneuten Ankauf von Waren bereit ist.
+
+Der Bash Bot wird versuchen, die **selbe** Zugmaschine auf dem **selben** Gleis
+zum Händler zu schicken. Hierbei wird **maximal ein Händler** angefahren.
+
+Am Bahnhof müssen **passende** Waggons in ausreichender Menge für Touren zu
+angeschlossenen Händlern bereitstehen - der Bot schaut **nicht** nach, mit welchen
+Produkttypen ein Waggon beladen werden kann.
+
+Um Reparatur oder Austausch wird sich der Bot ebenfalls nicht kümmern.
+Wenn der Bot auf eine Zugmaschine ohne ausreichende Haltbarkeit oder Energie
+trifft, wird kein neuer Transport eingeleitet. Waggons ohne ausreichende
+Haltbarkeit werden bei der Auswahl vom Bot übersprungen.
+
+Touren, die mehrere Fahrten erfordern, wird der Bot versuchen passend
+durchführen und dabei die bereits ausgelieferte Ware berücksichtigen.
+
+Der Bot bedient alle vier Slots in den Bahnstationen. [\[Nach oben\]](#)
 #### Verschiedenes
 * Äcker können erst ab Level vier vom Bot bedient werden.
-
 * Rosi wird nur dann einkaufen geschickt, wenn alle geforderten Waren in ausreichender Menge vorhanden sind.
-
 * Waltraud wird, sofern selektiert, bei jedem (Neu)Start des Bots, danach alle 24 Std. aktiviert.
-
 * Ob die Bäume in der Bäumerei fertig sind, stellt der Bot an nur einem einzigen Baum fest - An dem in der oberen linken Ecke. Misch-Anpflanzungen kann der Bot also nicht abhandeln.
-
 * Power-Ups können in Teichlingen über zwei Warteschlangen aktiviert werden.
-
 * Die Lagerverwaltung wird nur dann aktiv, sofern von einer nachzukaufenden Ware noch mindestens ein Stück im Lager vorhanden ist.
-
 * Der Event-Acker kann über die Optionen aktiviert werden. Er wird nur innerhalb des vorgegebenen Anbau-Zeitfensters bedient, außerhalb des Zeitfensters deaktiviert sich die Option selbsttätig. Die passende Warteschlange findet sich in Teichlingen. Der Bot kauft **keine** Pflanzen des Event-Ackers nach.
-
 * Ein Farmname muss für den Bot eindeutig sein; auch über Servergrenzen hinweg.
-
 * Die Update-Funktion schaut _nur_ bei Anmeldung an die GUI nach einer neuen Version. Es schadet also nicht, sich hin und wieder neu anzumelden.
-
 * Wird ein Farm-Passwort geändert ist es erforderlich, das Passwort in der `config.ini` Datei **anzupassen** und den Bot für diese Farm **neu zu starten**. [\[Nach oben\]](#)
