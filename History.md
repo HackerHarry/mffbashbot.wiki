@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
+| HB | when it's done | 2.96.7 | limit wagon type to tour instead of station at freight terminal |
 | HB | 13.12.2025 | 2.96.6 | collect worker bee points ponus, basic train handling, code cosmetics, update Polish translation (thanks [@IGrzesi](https://github.com/IGrzesi)), fix continous point collection from insect hotel |
 | HB | 18.07.2025 | 2.96.5 | serve spice house customers, code cosmetics |
 | HB | 22.02.2025 | 2.96.4 | leaner language files, few localised error messages, code cosmetics |
