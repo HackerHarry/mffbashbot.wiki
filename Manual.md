@@ -253,12 +253,12 @@ In order for the bot to take care of your transports
 * that tour needs to complete **and**
 * the trader must to be ready for the next tour.
 
-The bot will try to send the **same** engine on the **same** track back to
-the trader and will only serve **one trader at max**.
+The bot will try to send the **same** engine on the **same** track back to the
+trader and will only serve **one trader**. Carriages of the type used for the
+first carriage on the previous tour will be used on the next one.
 
-At a station, a sufficient number of **suitable** carriages must be available for
-connected traders to be served. The bot **will not** check if a carriage can
-load a certain product type.
+At a station, a sufficient number of suitable carriages should be made available
+for connected traders to be served.
 
 Repairs or replacements will not be handled by the bot.
 If the bot encounters an engine with insufficient durability or energy, the
