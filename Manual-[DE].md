@@ -263,13 +263,13 @@ Der Bot wird hier aktiv,
 * der Händler auf dieser Tour zum erneuten Ankauf von Waren bereit ist.
 
 Der Bash Bot wird versuchen, die **selbe** Zugmaschine auf dem **selben** Gleis
-zum Händler zu schicken. Hierbei wird **maximal ein Händler** angefahren.
+zum Händler zu schicken. Hierbei wird genau **ein Händler** angefahren und der
+Waggon-Typ des ersten Waggons der vorherigen Tour verwendet.
 
-Am Bahnhof müssen **passende** Waggons in ausreichender Menge für Touren zu
-angeschlossenen Händlern bereitstehen - der Bot schaut **nicht** nach, mit welchen
-Produkttypen ein Waggon beladen werden kann.
+Am Bahnhof sollten passende Waggons in ausreichender Menge für Touren zu
+angeschlossenen Händlern bereitgestellt werden.
 
-Um Reparatur oder Austausch wird sich der Bot ebenfalls nicht kümmern.
+Um Reparatur oder Austausch wird sich der Bot nicht kümmern.
 Wenn der Bot auf eine Zugmaschine ohne ausreichende Haltbarkeit oder Energie
 trifft, wird kein neuer Transport eingeleitet. Waggons ohne ausreichende
 Haltbarkeit werden bei der Auswahl vom Bot übersprungen.
