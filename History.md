@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
+| HB | 07.01.2026 | 2.96.8 | fix issue #142 |
 | HB | 24.12.2025 | 2.96.7 | support multiple carriage types at freight terminal stations |
 | HB | 13.12.2025 | 2.96.6 | collect worker bee points bonus, basic train handling, code cosmetics, update Polish translation (thanks [@IGrzesi](https://github.com/IGrzesi)), fix continous point collection from insect hotel |
 | HB | 18.07.2025 | 2.96.5 | serve spice house customers, code cosmetics |
