@@ -262,8 +262,9 @@ for connected traders to be served.
 
 Repairs or replacements will not be handled by the bot.
 If the bot encounters an engine with insufficient durability or energy, the
-train will not be dispatched. Carriages with insufficient durability will be
-skipped by the bot.
+bot will look for a spare engine of the same type at that station. If this 
+fails, then the train will not be dispatched. Carriages with insufficient 
+durability will be skipped by the bot.
 
 If a tour requires multiple trips, the bot will attempt to carry them out
 appropriately, taking into account the goods that have already been delivered.
