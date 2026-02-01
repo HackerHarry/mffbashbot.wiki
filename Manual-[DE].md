@@ -271,8 +271,9 @@ angeschlossenen Händlern bereitgestellt werden.
 
 Um Reparatur oder Austausch wird sich der Bot nicht kümmern.
 Wenn der Bot auf eine Zugmaschine ohne ausreichende Haltbarkeit oder Energie
-trifft, wird kein neuer Transport eingeleitet. Waggons ohne ausreichende
-Haltbarkeit werden bei der Auswahl vom Bot übersprungen.
+trifft, wird eine Ersatzmaschine des selben Typs an dieser Station verwendet,
+sofern vorhanden. Wenn das fehlschlägt, wird kein neuer Transport eingeleitet.
+Waggons ohne ausreichende Haltbarkeit werden bei der Auswahl vom Bot übersprungen.
 
 Touren, die mehrere Fahrten erfordern, wird der Bot versuchen passend
 durchführen und dabei die bereits ausgelieferte Ware berücksichtigen.
