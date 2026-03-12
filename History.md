@@ -2,6 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
+| HB | 12.03.2026 | 2.96.10 | fix issues #147 and #148, code cosmetics |
 | HB | 01.02.2026 | 2.96.9 | use available spare engines at freight terminal, jam kitchen, updated Bulgarian translation (thanks [@Fauster](https://github.com/Fauster)), code cosmetics |
 | HB | 07.01.2026 | 2.96.8 | fix issue #142 |
 | HB | 24.12.2025 | 2.96.7 | support multiple carriage types at freight terminal stations |
