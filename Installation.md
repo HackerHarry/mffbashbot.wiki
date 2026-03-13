@@ -4,9 +4,10 @@
 * [Android using Termux](https://github.com/HackerHarry/mffbashbot/wiki/Installation#Android-using-Termux)
 
 ### Windows using Cygwin
-Tested on Windows 7 SP1 x86 and Windows 10 x64
+Tested on Windows 7 SP1 x86, Windows 10 x64 and Windows 11 25H2
 
-Donwload and start one of the [setup](https://github.com/HackerHarry/mffbashbot/releases) binaries.
+Donwload and start one of the [setup](https://github.com/HackerHarry/mffbashbot/releases) binaries.<br>
+Since my install packages aren't digitally signed, Windows might pop up a warning. In this case, the warning can be ignored.
 Cygwin, the basis for the bot, will be installed during setup.
 Windows might ask you if it's OK to allow `lighttpd.exe` through your Firewall. **Please permit that**.
 After installation, you can tell the bot which farms to process.<br>
