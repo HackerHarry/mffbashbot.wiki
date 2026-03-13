@@ -4,9 +4,10 @@
 * [Android mit Termux](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Android-mit-Termux)<br>
 
 ### Windows mit Cygwin
-Getestet unter Windows 7 SP1 x86 und Windows 10 x64
+Getestet unter Windows 7 SP1 x86, Windows 10 x64 und Windows 11 25H2
 
 Lade eines der [Setup-Programme](https://github.com/HackerHarry/mffbashbot/releases) herunter und starte es.<br>
+Da mein Installationspaket nicht digital signiert ist, könnte Windows eine Warnung ausgeben, die in diesem Fall ignoriert werden darf.
 Im Verlauf der Installation wird Cygwin, die Basis des Bots, installiert.
 Anschliessend wird der Bot innerhalb Cygwin installiert.
 Windows könnte im Verlauf der Installation danach fragen, ob `lighttpd.exe` durch die Firewall gelassen werden darf. **Dies bitte erlauben**.
