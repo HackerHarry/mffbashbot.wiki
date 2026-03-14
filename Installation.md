@@ -1,6 +1,7 @@
 * [Windows using Cygwin](https://github.com/HackerHarry/mffbashbot/wiki/Installation#Windows-using-Cygwin)<br>
 * [Debian-based GNU/Linux distributions](https://github.com/HackerHarry/mffbashbot/wiki/Installation#Debian-based-GNULinux-distributions)<br>
 * [Windows 10 Subsystem for Linux](https://github.com/HackerHarry/mffbashbot/wiki/Installation#Windows-10-Subsystem-for-Linux)<br>
+* [Windows 11 Subsystem for Linux 2](https://github.com/HackerHarry/mffbashbot/wiki/Installation#Windows-11-Subsystem-for-Linux-2)<br>
 * [Android using Termux](https://github.com/HackerHarry/mffbashbot/wiki/Installation#Android-using-Termux)
 
 ### Windows using Cygwin
@@ -69,6 +70,23 @@ Once WSL is installed, start it and follow the instructions from [here](https://
 Hint: The lighttpd server will not automatically start, if you have to restart
 the Bash shell. You might have to issue a<br>
 `sudo service start lighttpd` command.
+***
+### Windows 11 Subsystem for Linux 2
+
+Tested on Windows 11 25H2 with WSL 2.6.3 & Ubuntu 24.04.4 LTS
+
+My install tests showed no problems under [WSL 2](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux) with Bash Bot v2.96.10.
+Find some info on WSL 2 installation [here](https://learn.microsoft.com/en-us/windows/wsl/).<br>
+Testing went like this in an administrative CMD shell:
+```
+wsl --install
+shutdown -r -t 10
+```
+After the reboot in a new administrative CMD Shell:
+```
+wsl --install Ubuntu
+```
+Once WSL 2 is installed, start it, then continue [here](https://github.com/HackerHarry/mffbashbot/wiki/Installation#Debian-based-GNULinux-distributions).
 ***
 ### Android using Termux
 
