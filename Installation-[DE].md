@@ -1,6 +1,7 @@
 * [Windows mit Cygwin](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#windows-mit-cygwin)<br>
 * [Debian-basierte GNU/Linux Distributionen](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Debian-basierte-GNULinux-Distributionen)<br>
 * [Windows 10 Subsystem für Linux](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Windows-10-Subsystem-für-Linux)<br>
+* [Windows 11 Subsystem für Linux 2](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Windows-11-Subsystem-für-Linux-2)<br>
 * [Android mit Termux](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Android-mit-Termux)<br>
 
 ### Windows mit Cygwin
@@ -75,6 +76,23 @@ Hinweis: Der lighttpd Server startet nicht automatisch zusammen mit der Bash.
 Du mußt also ggf. einen Befehl wie<br>
 `sudo service start lighttpd` absetzen, damit der Webserver gestartet wird.<br>
 Der Webserver stellt die Oberfläche zur Konfiguration im Browser bereit.
+***
+### Windows 11 Subsystem für Linux 2 (WSL 2.6.3 & Ubuntu 24.04.4 LTS)
+
+Getestet unter Windows 11 25H2
+
+Unter dem [WSL 2](https://de.wikipedia.org/wiki/Windows-Subsystem_f%C3%BCr_Linux) lief die Bot-Installation (v2.96.10) in meinen Tests problemfrei.
+Eine brauchbare WSL 2 Installationsanleitung gibt es [hier](https://learn.microsoft.com/de-de/windows/wsl/).<br>
+In meinem Testfall lief die Installation in einer administrativen CMD Shell wie folgt:
+```
+wsl --install
+shutdown -r -t 10
+```
+Dann, nach dem Neustart in einer neuen administrativen CMD Shell:
+```
+wsl --install Ubuntu
+```
+Sobald das WSL 2 mit Ubuntu installiert ist, starte es und fahre fort bei [Debian-basierte GNU/Linux Distributionen](https://github.com/HackerHarry/mffbashbot/wiki/Installation-[DE]#Debian-basierte-GNULinux-Distributionen).
 ***
 ### Android mit Termux
 
