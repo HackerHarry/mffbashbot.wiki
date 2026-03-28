@@ -73,7 +73,7 @@ the Bash shell. You might have to issue a<br>
 ***
 ### Windows 11 Subsystem for Linux 2
 
-Tested on Windows 11 25H2 with WSL 2.6.3 & Ubuntu 24.04.4 LTS
+Tested on Windows 11 25H2 with WSL 2.6.3
 
 My install tests showed no problems under [WSL 2](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux) with Bash Bot v2.96.10.
 Find some info on WSL 2 installation [here](https://learn.microsoft.com/en-us/windows/wsl/).<br>
