@@ -79,7 +79,7 @@ Der Webserver stellt die Oberfläche zur Konfiguration im Browser bereit.
 ***
 ### Windows 11 Subsystem für Linux 2
 
-Getestet unter Windows 11 25H2 mit WSL 2.6.3 & Ubuntu 24.04.4 LTS
+Getestet unter Windows 11 25H2 mit WSL 2.6.3
 
 Unter dem [WSL 2](https://de.wikipedia.org/wiki/Windows-Subsystem_f%C3%BCr_Linux) lief die Bot-Installation (v2.96.10) in meinen Tests problemfrei.
 Eine brauchbare WSL 2 Installationsanleitung gibt es [hier](https://learn.microsoft.com/de-de/windows/wsl/).<br>
