@@ -2,7 +2,7 @@
 
 | who | when | version | what |
 |:---:| :----: |:-------:| ---- |
-| HB | when it's done | 2.96.12 | dynamic user agent version no. |
+| HB | when it's done | 2.96.12 | dynamic user agent version no., fix SSE thread lockup |
 | HB | 07.06.2026 | 2.96.11 | fix user agent version mismatch |
 | HB | 12.03.2026 | 2.96.10 | fix issues #147 and #148, code cosmetics |
 | HB | 01.02.2026 | 2.96.9 | use available spare engines at freight terminal, jam kitchen, updated Bulgarian translation (thanks [@Fauster](https://github.com/Fauster)), code cosmetics |
