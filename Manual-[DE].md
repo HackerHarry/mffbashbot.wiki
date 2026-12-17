@@ -1,29 +1,32 @@
 - [Grundsätzliches](#grundsätzliches)
-    - [Fehlerbehandlung](#fehlerbehandlung)
-    - [Bauliche Veränderungen](#bauliche-veränderungen)
-    - [Diverses](#diverses)
+- [Fehlerbehandlung](#fehlerbehandlung)
+- [Bauliche Veränderungen](#bauliche-veränderungen)
+- [Diverses](#diverses)
 - [Start des Bots](#start-des-bots)
 - [Steuerelemente des Bots (GUI im Browser)](#steuerelemente-des-bots-gui-im-browser)
 - [Arbeitsweise des Bots](#arbeitsweise-des-bots)
-    - [Warteschlangen](#warteschlangen)
-    - [Ponyhof](#ponyhof)
-    - [Automatischer Transport](#automatischer-transport)
-    - [Gestecke](#gestecke)
-    - [Wettmampfen](#wettmampfen)
-    - [Tierklinik](#tierklinik)
-    - [Schmetterlinge](#schmetterlinge)
-    - [Kuhrennen](#kuhrennen)
-    - [Weingut](#weingut)
-    - [Pfadfinder](#pfadfinder)
-    - [Klub-Aufträge](#klub-aufträge)
-    - [Güterhof](#güterhof)
-    - [Sushibar](#sushibar)
-    - [Gewürzhaus](#gewürzhaus)
-    - [Angelhütte](#angelhütte)
-    - [Obststände](#obststände)
-    - [Insektenhotel](#insektenhotel)
-    - [Güterbahnhof](#güterbahnhof)
-    - [Verschiedenes](#verschiedenes)
+- [Warteschlangen](#warteschlangen)
+- [Ponyhof](#ponyhof)
+- [Automatischer Transport](#automatischer-transport)
+- [Gestecke](#gestecke)
+- [Wettmampfen](#wettmampfen)
+- [Tierklinik](#tierklinik)
+- [Schmetterlinge](#schmetterlinge)
+- [Kuhrennen](#kuhrennen)
+- [Weingut](#weingut)
+- [Pfadfinder](#pfadfinder)
+- [Klub-Aufträge](#klub-aufträge)
+- [Güterhof](#güterhof)
+- [Sushibar](#sushibar)
+- [Gewürzhaus](#gewürzhaus)
+- [Angelhütte](#angelhütte)
+- [Obststände](#obststände)
+- [Insektenhotel](#insektenhotel)
+- [Güterbahnhof](#güterbahnhof)
+- [Handwerkerdorf](#handwerkerdorf)
+    - [Steinbruch](#steinbruch)
+    - [Steinmetz](#steinmetz)
+- [Verschiedenes](#verschiedenes)
 
 ## Grundsätzliches
 
@@ -37,20 +40,20 @@ Der Bot ist nur schwer aus der Ruhe zu bringen. Damit ist gemeint, dass wenn
 es ein Problem bei der Abarbeitung von Vorgängen gibt, der Bot i.d.R. nicht
 komplett stehen bleibt. Im Allgemeinen ist dann nur die fehlerhafte Position
 betroffen - alle andere funktionieren weiter. [\[Nach oben\]](#)
-#### Fehlerbehandlung
+## Fehlerbehandlung
 Den Bot interessiert es meist nicht, ob der Benutzer einen Fehler
 bei seinem Spiel macht. Wenn der Spieler beispielsweise einen Acker mit Mais
 bestellen will, er aber keinen Mais mehr im Stock hat, dann wird der Bot dennoch
 versuchen die Aktion ausführen. Diese schlägt dann fehl und die Position
 wird im nächsten Durchlauf nicht mehr bedient, bis der Benutzer seinen Fehler
 korrigiert und die Position neu startet. [\[Nach oben\]](#)
-#### Bauliche Veränderungen
+## Bauliche Veränderungen
 Wenn man auf seiner Farm baulich etwas verändert, ist eine Neuanmeldung (Knopf
 `Anmeldung`) in der GUI **erforderlich**. Die Änderung wird sonst nicht abgebildet.
 Nachdem man ein Gebäude abreißt und am selben Platz ein neues errichtet,
 sollte die passende Warteschlange (sofern vorhanden) **geleert** und neu
 befüllt werden. So werden mögliche Probleme vermieden. [\[Nach oben\]](#)
-#### Diverses
+## Diverses
 Slots, die durch Coins angemietet sind, werden **nicht bedient**. Ausnahmen bilden
 das Wettmampfen, die Windmühle, der Ponyhof und der Güterbahnhof.
 
@@ -112,7 +115,7 @@ Der `GO!` Knopf erzwingt einen (vorzeitigen) Bot-Durchlauf. [\[Nach oben\]](#)
 
 Nochmal zur Sicherheit: Der Bot tut erst dann etwas, wenn der Spieler vorher
 etwas gestartet hat.
-#### Warteschlangen
+## Warteschlangen
 Das Element, welches an oberster Stelle in der Warteschlange steht wird als
 nächstes bearbeitet.<br>
 Trifft der Bot in einer Warteschlange auf ein `Sleep`, wird die Position nicht
@@ -121,11 +124,11 @@ Eine Warteschlange, die nur ein Element enthält, wiederholt sich ständig.<br>
 Eine Warteschlange, die aus zwei oder mehr Elementen besteht, wiederholt sich
 ebenfalls; wobei das oberste Element nach Abarbeitung ganz nach unten in die
 Warteschlange verschoben wird. Verbleibende Elemente rücken eins nach oben. [\[Nach oben\]](#)
-#### Ponyhof
+## Ponyhof
 Der Ponyhof wird von nur einer Warteschlange bedient. Nach einem Ausritt wird
 versucht, den Futterspender komplett zu füllen. Pony-Kraftriegel können über die
 Optionen zugeschaltet werden. Hierbei wird immer die maximale Anzahl an Kraftriegeln eingeworfen. [\[Nach oben\]](#)
-#### Automatischer Transport
+## Automatischer Transport
 Die automatische Transportfunktion weg von den Farmen 5, 6, 8 & 10,
 lässt immer so viel Saatgut zurück, wie zum Anbau auf verfügbaren Äckern
 notwendig wäre. Dieses Verhalten lässt sich ohne Eingriff in den Code nicht
@@ -147,17 +150,17 @@ Das Fahrzeug wird, solange `Sleep` **nicht** das oberste Element in der Wartesch
 Wenn in der Transport-Warteschlange nur ein `Sleep` steht, wir das Fahrzeug
 leer zur Farm 5 bis 10 geschickt.<br>
 ACHTUNG: Wird das Fahrzeug überladen, bleibt es auf Farm eins stehen! [\[Nach oben\]](#)
-#### Gestecke
+## Gestecke
 Ausgestellte Gestecke auf dem Bauernmarkt, werden automatisch gegossen.
 Ausgenommen sind Gestecke, die kein Wasser (mehr) benötigen. [\[Nach oben\]](#)
-#### Wettmampfen
+## Wettmampfen
 Der Bot bedient den Teilnehmer eines (laufenden) Wettmampfens sofern die passende Option gesetzt ist.
 Belohnungen hingegen werden automatisch eingesammelt. Auch die Kassenauswertung erfolgt
 automatisiert. [\[Nach oben\]](#)
-#### Tierklinik
+## Tierklinik
 Tiere in der Tierklinik werden ebenfalls während eines laufenden Behandlungszyklus automatisch geheilt. 
 Hierbei werden nur die Tinkturen verwendet, die die schnellste Heilung bringen und keine Coins kosten. [\[Nach oben\]](#)
-#### Schmetterlinge
+## Schmetterlinge
 Schmetterlinge werden automatisch gefüttert. Stelle sicher, dass genug Futter
 vorhanden ist. Unter dem `Schmetterlinge...` Knopf können Schmetterlingseier zum Kauf
 markiert werden. Der Bot unternimmt pro Durchlauf maximal 10 Kaufversuche pro Slot.
@@ -165,7 +168,7 @@ markiert werden. Der Bot unternimmt pro Durchlauf maximal 10 Kaufversuche pro Sl
 gefüttert bis eine Stufe **vor** der minimalen Blütenausbeute erreicht ist, anschliessend
 wird der Schmetterling ins große Gehege entlassen. Der Bot kauft nur Brennessel oder
 Dschungel-Gurke zur Dekoration ein. [\[Nach oben\]](#)
-#### Kuhrennen
+## Kuhrennen
 Kuh-Trainingsrennen können automatisiert über die Optionen gestartet werden.
 Kühe, die bereits Rang eins erreicht haben, können wahlweise vom Rennen
 ausgeschlossen werden. Dabei werden die Rennbedingungen (Hitze, Regen, Schlamm,
@@ -179,7 +182,7 @@ Der Bot wird frühestens 90 Minuten vor dem Rennen aktiv. Es wird die Kuh ins Re
 geschickt, welche am besten ins bevorstehende Rennen passt. Der Bot wird Deine Kuh dann ausrüsten,
 sofern erforderlich Ausrüstungsgegenstände nachkaufen die keine Coins kosten und die Kuh am Rennen
 anmelden. [\[Nach oben\]](#)
-#### Weingut
+## Weingut
 Die Optionen für das Weingut sind zweigeteilt und unter `Optionen...` sowie unter `Mehr Optionen...` zu finden.
 Der Bot bedient das Weingut nach initialem Start bis zum Abfüllen ins Fass.
 **Obacht**: Die Option `Weinstock neu kaufen bis Wetter sonnig` könnte u. U. teuer werden.
@@ -188,7 +191,7 @@ Auf Wunsch kann der Bot Flaschen abfüllen und verkaufen.
 Wenn bei der Ernte kein Fass frei ist, wird das Fass mit höchstem Reifegrad in
 Flaschen abgefüllt, ggf. ein Fass **des selben Typs** nachgekauft und verkauft wird
 beim Händler bei Bedarf Wein der **niedrigsten** Qualität - unabhängig von der Sorte. [\[Nach oben\]](#)
-#### Pfadfinder
+## Pfadfinder
 Die Produktion für die Pfadfinder findet sich auf dem zweiten Bauernmarkt.
 Die Aufgaben der Pfadfinder lassen sich über `Mehr Optionen...`
 zur Automatisierung ein- und ausschalten. Vorgewählt wird hier das "Futter",
@@ -199,24 +202,24 @@ Zu beachten ist:
 - Er bedient Wohltätigkeits-Aufgaben sofern die Lagersituation es erlaubt
 - Der Bot füllt nur soviel Energie nach, wie zur Erfüllung der Aufgabe erforderlich ist
 - Bei Aufgaben, die mehrere Pfadfinder erfordern, schaut der Bot **nicht** im Vorfeld, ob alle gefüttert werden können [\[Nach oben\]](#)
-#### Klub-Aufträge
+## Klub-Aufträge
 Material, das für Klub-Aufträge hergestellt werden soll, wird vom Bot dann als
 Klub-Auftrag behandelt, wenn vom Spieler zuvor Material für den Klub-Auftrag
 produziert wurde. Der Bot erkennt dann den Klub-Auftragsstatus.
 Der Acker bildet eine Ausnahme - Solange der Spieler einen passenden Beruf
 gewählt hat, wird vom Acker automatisch für den Klub-Auftrag produziert. [\[Nach oben\]](#)
-#### Güterhof
+## Güterhof
 Geforderte Waren auf dem Güterhof werden von links nach rechts abgearbeitet.
 Ein automatisierter Einsatz von Dünge-Maschinen ist nicht vorgesehen.
 Wenn das gewählte Erntegerät aufgebraucht ist, versucht der Bot ein neues
 Gerät der selben Art zu kaufen, solange dieses keine Coins kostet. [\[Nach oben\]](#)
-#### Sushibar
+## Sushibar
 Die Produktion für die Sushibar kann über passende Warteschlangen kontrolliert
 werden. Die Optionen gestatten es, je ein Gericht aus einer Kategorie auf einen
 Teller zu legen. Der Bot versucht dafür zu sorgen, dass dieses Gericht immer
 auf genau einem Teller zu finden ist, damit Kunden sich daran bedienen können.
 Vollständig bediente Kunden werden automatisch abkassiert. [\[Nach oben\]](#)
-#### Gewürzhaus
+## Gewürzhaus
 Gewürzhaus-Kunden werden nach Auswahl der entsprechenden Option bedient, sofern
 die Option `Nicht bedienbare Gewürzhaus-Kunden wegschicken` **ebenfalls**
 aktiviert ist. Die automatische Bedienung von Gewürzhaus-Kunden ist für Spieler
@@ -238,7 +241,7 @@ Die Mühlen werden über Warteschlangen auf Farm 10 bedient. Vorheriges Anstarte
 ist auch hier Pflicht. Auch hier wird versucht, bis zum Maximum einzufüllen.
 Nachgefüllt wird, sobald nichts mehr zum Mahlen übrig ist.
 Der Mühlen-Booster wird vom Bot **nicht** berücksichtigt. [\[Nach oben\]](#)
-#### Angelhütte
+## Angelhütte
 Der Angler kann über die passenden Optionen automatisch angeln geschickt werden.
 Vorgewählte Nicht-Coin Anglerausrüstung wird automatisch nachgekauft.
 Die Optionen erlauben, ein bestimmtes Futter bevorzugt zu produzieren.
@@ -248,14 +251,14 @@ Geprüft in beiden Fällen nur, ob zur Herstellung geforderte Dinge ausreichend 
 Fundkiste vorhanden sind. Dieses Futter wird dann vor allen in der Warteschlange
 stehenden Elementen erzeugt. Die Warteschlange, die übrigens auf Bauernmarkt 2 zu finden ist,
 wird in diesen Fällen **nicht** aktualisiert. [\[Nach oben\]](#)
-#### Obststände
+## Obststände
 Nur Slots, die sich **nicht** anmieten lassen werden bei den Obstständen bedient.
 Nicht vergessen, einen Slot zu aktivieren, damit der Bot übernehmen kann. [\[Nach oben\]](#)
-#### Insektenhotel
+## Insektenhotel
 Die Option zur Bedienung des Insektenhotels veranlasst den Bot die Belohnungen
 der Kasse einzusammeln und **vorhandenes** Futter im Futterlager ab einem
 Füllstand von unter 25% nachzufüllen. [\[Nach oben\]](#)
-#### Güterbahnhof
+## Güterbahnhof
 Der Bot wird hier aktiv,
 * nachdem der Spieler die Option `Züge beladen und abschicken` aktiviert,
 * einen Zug auf eine Tour geschickt hat,
@@ -279,7 +282,12 @@ Touren, die mehrere Fahrten erfordern, wird der Bot versuchen passend
 durchführen und dabei die bereits ausgelieferte Ware berücksichtigen.
 
 Der Bot bedient alle vier Slots in den Bahnstationen. [\[Nach oben\]](#)
-#### Verschiedenes
+## Handwerkerdorf
+### Steinbruch
+[Platzhalter]
+### Steinmetz
+[Platzhalter]
+## Verschiedenes
 * Äcker können erst ab Level vier vom Bot bedient werden.
 * Rosi wird nur dann einkaufen geschickt, wenn alle geforderten Waren in ausreichender Menge vorhanden sind.
 * Waltraud wird, sofern selektiert, bei jedem (Neu)Start des Bots, danach alle 24 Std. aktiviert.
