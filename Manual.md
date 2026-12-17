@@ -1,29 +1,32 @@
 - [Basics](#basics)
-    - [Error handling](#error-handling)
-    - [Structural changes](#Structural-changes)
-    - [Misc](#misc)
+- [Error handling](#error-handling)
+- [Structural changes](#Structural-changes)
+- [Misc](#misc)
 - [Starting the bot](#starting-the-bot)
 - [The bot's control elements (GUI in browser)](#the-bots-control-elements-gui-in-browser)
 - [How the bot works](#how-the-bot-works)
-    - [Queues](#queues)
-    - [Pony farm](#pony-farm)
-    - [Auto-Transport](#auto-transport)
-    - [Flower arrangements](#flower-arrangements)
-    - [Speed eating](#speed-eating)
-    - [Animal hospital](#animal-hospital)
-    - [Butterflies](#butterflies)
-    - [Cow racing](#cow-racing)
-    - [Vineyard](#vineyard)
-    - [Scouts](#scouts)
-    - [Guild jobs](#guild-jobs)
-    - [Mega field](#mega-field)
-    - [Sushi bar](#sushi-bar)
-    - [Spice house](#spice-house)
-    - [Fishing shack](#fishing-shack)
-    - [Roadside Stands](#roadside-stands)
-    - [Insect hotel](#insect-hotel)
-    - [Freight Terminal](#freight-terminal)
-    - [Other](#other)
+- [Queues](#queues)
+- [Pony farm](#pony-farm)
+- [Auto-Transport](#auto-transport)
+- [Flower arrangements](#flower-arrangements)
+- [Speed eating](#speed-eating)
+- [Animal hospital](#animal-hospital)
+- [Butterflies](#butterflies)
+- [Cow racing](#cow-racing)
+- [Vineyard](#vineyard)
+- [Scouts](#scouts)
+- [Guild jobs](#guild-jobs)
+- [Mega field](#mega-field)
+- [Sushi bar](#sushi-bar)
+- [Spice house](#spice-house)
+- [Fishing shack](#fishing-shack)
+- [Roadside Stands](#roadside-stands)
+- [Insect hotel](#insect-hotel)
+- [Freight Terminal](#freight-terminal)
+- [Artisans' Village](#artisans-village)
+    - [Quarry](#quarry)
+    - [Stonemason](#stonemason)
+- [Other](#other)
 
 ## Basics
 
@@ -270,6 +273,11 @@ If a tour requires multiple trips, the bot will attempt to carry them out
 appropriately, taking into account the goods that have already been delivered.
 
 The bot serves all four slots at the train stations. [\[To top\]](#)
+## Artisans' Village
+### Quarry
+[Coming soon]
+### Stonemason
+[Coming soon]
 ### Other
 * You need to reach level four before fields can be cultivated by the bot.
 * Rosy will only be sent shopping if all required goods are available in
