@@ -275,9 +275,35 @@ appropriately, taking into account the goods that have already been delivered.
 The bot serves all four slots at the train stations. [\[To top\]](#)
 ## Artisans' Village
 ### Quarry
-[Coming soon]
+The work in the quarry is kept alive by the bot
+* as long as equipped items' remain durable
+* the worker is ready to deliver the goods after completing his work, and
+* available food has been preselected under `More options....`
+
+The bot will attempt to restart mining in the **same** mine using the previous
+configuration. Equipment with no durability left will make the bot collect
+the mined resources and stop all work at that position.
+
+The bot won't buy or equip any new gear for the workers. As long as their
+equipment is still durable and food has been selected, the bot will send them
+back to the mines to continue working.
+
+Workers will only be given as much food as they need to complete their assigned
+task. [\[To top\]](#)
+
 ### Stonemason
-[Coming soon]
+All four available queue slots are displayed at the stonemason's, even if some
+of them haven't been unlocked yet. However, the bot will only serve slots that
+have been properly unlocked. The Stonemason's queues will be served even if
+nothing was started there beforehand.
+
+Players add the customer items they want worked on to the queue. If the bot
+can't find a customer with the required item, it will keep sending customers
+away until one shows up with the right item.
+
+The bot works on items according to predefined work plans.
+Customer items are only ever processed using chisels that don't cost any coins.
+If the required chisel isn't available, the bot will purchase a pack of 10. [\[To top\]](#)
 ### Other
 * You need to reach level four before fields can be cultivated by the bot.
 * Rosy will only be sent shopping if all required goods are available in
