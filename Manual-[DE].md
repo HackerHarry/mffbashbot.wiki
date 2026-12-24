@@ -284,9 +284,36 @@ durchführen und dabei die bereits ausgelieferte Ware berücksichtigen.
 Der Bot bedient alle vier Slots in den Bahnstationen. [\[Nach oben\]](#)
 ## Handwerkerdorf
 ### Steinbruch
-[Platzhalter]
+Die Arbeit im Steinbruch wird vom Bot fortgeführt,
+* solange angelegte Ausrüstung noch haltbar ist,
+* der Arbeiter nach beendeter Arbeit zur Warenabgabe bereit ist und
+* unter `Mehr Optionen...` verfügbares Futter vorgewählt wurde.
+
+Der Bot wird versuchen, den Abbau in der **selben** Mine mit der vorherigen
+Konfiguration erneut zu starten. Trifft der Bot auf Ausrüstung, welche keine
+Haltbarkeit mehr hat, wird nur der Abbau eingesammelt und die Arbeit dieses
+Arbeiters an dieser Position eingestellt.
+
+Der Bot kauft weder Ausrüstung nach, noch legt er Arbeitern neue Ausrüstung an.
+Solange die Ausrüstung hält und Nahrung vorgewählt ist, schickt der Bot die
+Arbeiter zur Arbeit zurück in die Minen.
+
+Arbeiter werden nur soweit gefüttert, wie es die zu erledigende Aufgabe
+erfordert.
+
 ### Steinmetz
-[Platzhalter]
+Beim Steinmetz werden alle vier möglichen Warteschlangen dargestellt, auch wenn
+die passenden Slots noch nicht freigespielt sind. Bedient werden die Slots
+jedoch erst nachdem sie korrekt freigespielt wurden.
+
+Zu bearbeitende Kundenwerkstücke werden vom Spieler in die Warteschlange
+gesetzt. Findet der Bot das gewünschte Werkstück bei keinem Kunden, schickt er
+so lange Kunden weg, bis einer mit passendem Werkstück auftaucht.
+
+Der Bot bearbeitet Werkstücke nach fest hinterlegten Arbeitsplänen.
+Kundenwerkstücke werden ausschließlich mit Meißeln bearbeitet, die keine Coins
+kosten. Wenn kein passender Meißel im Lager liegt, kauft der Bot einen 10er Pack
+des benötigten Meißels nach.
 ## Verschiedenes
 * Äcker können erst ab Level vier vom Bot bedient werden.
 * Rosi wird nur dann einkaufen geschickt, wenn alle geforderten Waren in ausreichender Menge vorhanden sind.
