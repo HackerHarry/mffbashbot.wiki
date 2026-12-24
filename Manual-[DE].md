@@ -304,7 +304,8 @@ erfordert.
 ### Steinmetz
 Beim Steinmetz werden alle vier möglichen Warteschlangen dargestellt, auch wenn
 die passenden Slots noch nicht freigespielt sind. Bedient werden die Slots
-jedoch erst nachdem sie korrekt freigespielt wurden.
+jedoch erst nachdem sie korrekt freigespielt wurden. Die Warteschlangen des
+Steinmetz werden auch dann abgearbeitet, wenn dort vorher nichts gestartet wurde.
 
 Zu bearbeitende Kundenwerkstücke werden vom Spieler in die Warteschlange
 gesetzt. Findet der Bot das gewünschte Werkstück bei keinem Kunden, schickt er
