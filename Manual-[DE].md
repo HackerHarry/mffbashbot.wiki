@@ -311,7 +311,8 @@ Zu bearbeitende Kundenwerkstücke werden vom Spieler in die Warteschlange
 gesetzt. Findet der Bot das gewünschte Werkstück bei keinem Kunden, schickt er
 so lange Kunden weg, bis einer mit passendem Werkstück auftaucht.
 
-Der Bot bearbeitet Werkstücke nach fest hinterlegten Arbeitsplänen.
+Der Bot bearbeitet Werkstücke nach fest hinterlegten Arbeitsplänen, die ihr
+von außen besser nicht beeinflußt.
 Kundenwerkstücke werden ausschließlich mit Meißeln bearbeitet, die keine Coins
 kosten. Wenn kein passender Meißel im Lager liegt, kauft der Bot einen 10er Pack
 des benötigten Meißels nach.
