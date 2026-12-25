@@ -301,7 +301,8 @@ Players add the customer items they want worked on to the queue. If the bot
 can't find a customer with the required item, it will keep sending customers
 away until one shows up with the right item.
 
-The bot works on items according to predefined work plans.
+The bot works on items according to predefined work plans that you shouldn't
+meddle with from the outside.
 Customer items are only ever processed using chisels that don't cost any coins.
 If the required chisel isn't available, the bot will purchase a pack of 10. [\[To top\]](#)
 ### Other
